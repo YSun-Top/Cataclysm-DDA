@@ -1,0 +1,10 @@
+[
+  {
+    "type": "effect_on_condition",
+    "id": "EOC_STATS_THROUGH_SKILLS_APPLY",
+    "//": "非 global 的 RECURRING EoC 会为 avatar 和每个 NPC 各自排队，因此所有角色都能拿到载体效果。 这里只负责补发效果（例如被清除时重新授予），属性数值本身由附魔 math 实时评估，所以周期不必太短。",
+    "recurrence": [ "10 minutes", "30 minutes" ],
+    "condition": { "not": { "u_has_effect": "effect_stats_through_skills" } },
+    "effect": [ { "u_add_effect": "effect_stats_through_skills", "duration": "PERMANENT" } ]
+  }
+]

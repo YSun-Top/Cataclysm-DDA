@@ -1,0 +1,21 @@
+[
+  {
+    "type": "effect_type",
+    "id": "effect_stats_through_skills",
+    "//": "承载上面四条附魔的载体效果，由 EOC_STATS_THROUGH_SKILLS_APPLY 永久授予角色（NPC 同样生效）。 附魔的 math 会在每回合的 recalculate_enchantment_cache() 中重新求值，因此技能升降时属性加成立即跟着变，无需刷新效果。",
+    "name": [ "技艺强身" ],
+    "desc": [
+      "长年累月的训练与劳作正在改变你的身体：技能越高，你的力量、敏捷、智力和感知就越强。游戏中每10分钟刷新一次属性加成"
+    ],
+    "rating": "good",
+    "apply_message": "",
+    "remove_message": "",
+    "show_in_info": true,
+    "enchantments": [
+      "ench_stats_through_skills_str",
+      "ench_stats_through_skills_dex",
+      "ench_stats_through_skills_int",
+      "ench_stats_through_skills_per"
+    ]
+  }
+]

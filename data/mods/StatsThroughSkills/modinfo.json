@@ -1,0 +1,11 @@
+[
+  {
+    "type": "MOD_INFO",
+    "id": "StatsThroughSkills",
+    "name": "技能提升属性",
+    "authors": [ "Ryan \"DeNarr\" Saige", "Kevin Granade", "YSun-Top" ],
+    "description": "让你的属性随技能成长。对应技能等级总和越高，力量、敏捷、智力、感知越强，公式与 Bright Nights 原版一致：floor( ( 技能总和 - 3 ) ^ 0.4 )。",
+    "category": "rebalance",
+    "dependencies": [ "dda" ]
+  }
+]
