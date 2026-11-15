@@ -1,0 +1,77 @@
+[
+  {
+    "type": "effect_on_condition",
+    "id": "EOC_rpg_bionic_symbiote",
+    "//": "Ported from BN rpg_system RPG_TRAIT_BIONIC_SYMBIOTE.  BN regenerates floor(level * 2) kJ of bionic power every 5 minutes.  u_val('power') is measured in millijoules, hence energy('2 kJ') per level.",
+    "recurrence": "5 minutes",
+    "condition": { "u_has_trait": "perk_rpg_trait_bionic_symbiote" },
+    "effect": [
+      {
+        "math": [
+          "u_val('power') = min( u_val('power_max'), u_val('power') + u_current_level * energy('2 kJ') )"
+        ]
+      }
+    ]
+  },
+  {
+    "type": "effect_on_condition",
+    "id": "EOC_rpg_vital_essence",
+    "//": "Ported from BN rpg_system RPG_TRAIT_VITAL_ESSENCE.  BN adds 0.02 health per level every 5 minutes, capped at 100.  CDDA health is an integer, so the fraction is banked in u_rpg_essence_remainder until it is worth at least one point.",
+    "recurrence": "5 minutes",
+    "condition": { "u_has_trait": "perk_rpg_trait_vital_essence" },
+    "effect": [
+      { "math": [ "u_rpg_essence_remainder += u_current_level * 0.02" ] },
+      {
+        "if": { "math": [ "u_rpg_essence_remainder >= 1" ] },
+        "then": [
+          { "math": [ "u_rpg_essence_gain = floor( u_rpg_essence_remainder )" ] },
+          { "math": [ "u_rpg_essence_remainder -= u_rpg_essence_gain" ] },
+          { "math": [ "u_health() = min( 100, u_health() + u_rpg_essence_gain )" ] }
+        ]
+      }
+    ]
+  },
+  {
+    "type": "effect_on_condition",
+    "id": "EOC_rpg_radioactive_blood",
+    "//": "Ported from BN rpg_system RPG_TRAIT_RADIOACTIVE_BLOOD.  BN subtracts floor(level * 0.5) rads every 5 minutes;  ceil is used here so that the rounding always favours the player, and the result is clamped at zero.",
+    "recurrence": "5 minutes",
+    "condition": { "u_has_trait": "perk_rpg_trait_radioactive_blood" },
+    "effect": [
+      {
+        "math": [
+          "u_val('rad') = max( 0, u_val('rad') - ceil( u_current_level * 0.5 ) )"
+        ]
+      }
+    ]
+  },
+  {
+    "type": "effect_on_condition",
+    "id": "EOC_rpg_clotting_factor",
+    "//": "Ported from BN rpg_system RPG_TRAIT_CLOTTING_FACTOR.  bleed_resist has no CDDA equivalent, so on top of the BLEED_STOP_BONUS enchantment any bleeding is forcibly stopped once a minute.",
+    "recurrence": "1 minutes",
+    "condition": { "u_has_trait": "perk_rpg_trait_clotting_factor" },
+    "effect": [ { "u_lose_effect": "bleed", "target_part": "ALL" } ]
+  },
+  {
+    "type": "effect_on_condition",
+    "id": "EOC_rpg_vampiric",
+    "//": "Ported from BN rpg_system RPG_TRAIT_VAMPIRIC.  BN heals max(1, floor(monster_max_hp * level / 200)) on every body part when you kill something.  The dying monster is the beta talker of character_kills_monster, so n_hp_max() reads its template hit points and the port is exact.",
+    "eoc_type": "EVENT",
+    "required_event": "character_kills_monster",
+    "condition": { "u_has_trait": "perk_rpg_trait_vampiric" },
+    "effect": [
+      {
+        "math": [
+          "u_rpg_vampiric_heal = max( 1, floor( n_hp_max('torso') * u_current_level / 200 ) )"
+        ]
+      },
+      { "math": [ "u_hp('head') = min( u_hp_max('head'), u_hp('head') + u_rpg_vampiric_heal )" ] },
+      { "math": [ "u_hp('torso') = min( u_hp_max('torso'), u_hp('torso') + u_rpg_vampiric_heal )" ] },
+      { "math": [ "u_hp('arm_l') = min( u_hp_max('arm_l'), u_hp('arm_l') + u_rpg_vampiric_heal )" ] },
+      { "math": [ "u_hp('arm_r') = min( u_hp_max('arm_r'), u_hp('arm_r') + u_rpg_vampiric_heal )" ] },
+      { "math": [ "u_hp('leg_l') = min( u_hp_max('leg_l'), u_hp('leg_l') + u_rpg_vampiric_heal )" ] },
+      { "math": [ "u_hp('leg_r') = min( u_hp_max('leg_r'), u_hp('leg_r') + u_rpg_vampiric_heal )" ] }
+    ]
+  }
+]

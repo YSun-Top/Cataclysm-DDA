@@ -5,6 +5,11 @@
     "dynamic_line": "Lifestyle Perks:\nLevel <u_val:current_level>.\n<u_val:num_perks> perk points to spend.\nCurrent EXP: <u_val:available_exp>.\nEXP to next level: <u_val:exp_to_perk>.",
     "responses": [
       {
+        "//": "Ported from the BN rpg_system mod:  class perks and passive traits that scale with your perk level.",
+        "text": "RPG系统特质",
+        "topic": "TALK_PERK_MENU_RPG"
+      },
+      {
         "condition": { "and": [ { "not": { "u_has_trait": "perk_STR_UP" } }, { "not": { "u_has_trait": "perk_STR_UP_2" } } ] },
         "text": "Gain [<trait_name:perk_STR_UP>]",
         "effect": [
@@ -2048,8 +2053,955 @@
   },
   {
     "type": "talk_topic",
+    "id": "TALK_PERK_MENU_RPG",
+    "dynamic_line": "RPG系统特权：\n等级为<u_val:current_level>。\n可消耗<u_val:num_perks>点特权点数。\n当前经验值：<u_val:available_exp>。\n升入下一等级所需经验值：<u_val:exp_to_perk>。",
+    "responses": [
+      { "text": "RPG角色职业", "topic": "TALK_PERK_MENU_RPG_CLASS" },
+      { "text": "RPG特质", "topic": "TALK_PERK_MENU_RPG_TRAIT" },
+      { "text": "Back", "topic": "TALK_PERK_MENU_MAIN" },
+      { "text": "Settings", "topic": "TALK_PERK_MENU_CONFIG" },
+      { "text": "Quit.", "topic": "TALK_DONE" }
+    ]
+  },
+  {
+    "type": "talk_topic",
+    "id": "TALK_PERK_MENU_RPG_CLASS",
+    "dynamic_line": "RPG职业：\n等级为<u_val:current_level]。\n可消耗<u_val:num_perks>点天赋点。\n当前经验值：<u_val:available_exp]。\n升入下一等级所需经验值：<u_val:exp_to_perk]。\n选择基础职业会锁定其他基础职业，其尊贵职业则替代基础职业的奖励。",
+    "responses": [
+      {
+        "condition": {
+          "and": [
+            { "not": { "u_has_trait": "perk_rpg_warrior" } },
+            { "not": { "u_has_trait": "perk_rpg_mage" } },
+            { "not": { "u_has_trait": "perk_rpg_rogue" } },
+            { "not": { "u_has_trait": "perk_rpg_scout" } }
+          ]
+        },
+        "text": "Gain [<trait_name:perk_rpg_warrior>]",
+        "effect": [
+          { "set_string_var": "<trait_name:perk_rpg_warrior>", "target_var": { "context_val": "trait_name" } },
+          { "set_string_var": "<trait_description:perk_rpg_warrior>", "target_var": { "context_val": "trait_description" } },
+          { "set_string_var": "perk_rpg_warrior", "target_var": { "context_val": "trait_id" } },
+          {
+            "set_string_var": "需要力量 8",
+            "target_var": { "context_val": "trait_requirement_description" },
+            "i18n": true
+          },
+          { "set_condition": "perk_condition", "condition": { "math": [ "u_val('strength_base') + u_val('strength_bonus') >= 8" ] } }
+        ],
+        "topic": "TALK_PERK_MENU_SELECT"
+      },
+      {
+        "condition": {
+          "and": [
+            { "not": { "u_has_trait": "perk_rpg_berserker" } },
+            { "not": { "u_has_trait": "perk_rpg_guardian" } },
+            { "u_has_trait": "perk_rpg_warrior" }
+          ]
+        },
+        "text": "Gain [<trait_name:perk_rpg_berserker>]",
+        "effect": [
+          { "set_string_var": "<trait_name:perk_rpg_berserker>", "target_var": { "context_val": "trait_name" } },
+          { "set_string_var": "<trait_description:perk_rpg_berserker>", "target_var": { "context_val": "trait_description" } },
+          { "set_string_var": "perk_rpg_berserker", "target_var": { "context_val": "trait_id" } },
+          {
+            "set_string_var": "需要战士职业、等级 10、力量 12、敏捷 8、近战 6、徒手 5",
+            "target_var": { "context_val": "trait_requirement_description" },
+            "i18n": true
+          },
+          {
+            "set_condition": "perk_condition",
+            "condition": {
+              "and": [
+                { "math": [ "u_current_level >= 10" ] },
+                { "math": [ "u_val('strength_base') + u_val('strength_bonus') >= 12" ] },
+                { "math": [ "u_val('dexterity_base') + u_val('dexterity_bonus') >= 8" ] },
+                { "math": [ "u_skill('melee') >= 6" ] },
+                { "math": [ "u_skill('unarmed') >= 5" ] }
+              ]
+            }
+          }
+        ],
+        "topic": "TALK_PERK_MENU_SELECT"
+      },
+      {
+        "condition": {
+          "and": [
+            { "not": { "u_has_trait": "perk_rpg_berserker" } },
+            { "not": { "u_has_trait": "perk_rpg_guardian" } },
+            { "u_has_trait": "perk_rpg_warrior" }
+          ]
+        },
+        "text": "Gain [<trait_name:perk_rpg_guardian>]",
+        "effect": [
+          { "set_string_var": "<trait_name:perk_rpg_guardian>", "target_var": { "context_val": "trait_name" } },
+          { "set_string_var": "<trait_description:perk_rpg_guardian>", "target_var": { "context_val": "trait_description" } },
+          { "set_string_var": "perk_rpg_guardian", "target_var": { "context_val": "trait_id" } },
+          {
+            "set_string_var": "需要战士职业、等级 10、力量 12、感知 8、闪避 6、急救 4",
+            "target_var": { "context_val": "trait_requirement_description" },
+            "i18n": true
+          },
+          {
+            "set_condition": "perk_condition",
+            "condition": {
+              "and": [
+                { "math": [ "u_current_level >= 10" ] },
+                { "math": [ "u_val('strength_base') + u_val('strength_bonus') >= 12" ] },
+                { "math": [ "u_val('perception_base') + u_val('perception_bonus') >= 8" ] },
+                { "math": [ "u_skill('dodge') >= 6" ] },
+                { "math": [ "u_skill('firstaid') >= 4" ] }
+              ]
+            }
+          }
+        ],
+        "topic": "TALK_PERK_MENU_SELECT"
+      },
+      {
+        "condition": {
+          "and": [
+            { "mod_is_loaded": "magiclysm" },
+            { "not": { "u_has_trait": "perk_rpg_warrior" } },
+            { "not": { "u_has_trait": "perk_rpg_mage" } },
+            { "not": { "u_has_trait": "perk_rpg_rogue" } },
+            { "not": { "u_has_trait": "perk_rpg_scout" } }
+          ]
+        },
+        "text": "Gain [<trait_name:perk_rpg_mage>]",
+        "effect": [
+          { "set_string_var": "<trait_name:perk_rpg_mage>", "target_var": { "context_val": "trait_name" } },
+          { "set_string_var": "<trait_description:perk_rpg_mage>", "target_var": { "context_val": "trait_description" } },
+          { "set_string_var": "perk_rpg_mage", "target_var": { "context_val": "trait_id" } },
+          {
+            "set_string_var": "需要智力 8（仅当启用 Magiclysm 时可用）",
+            "target_var": { "context_val": "trait_requirement_description" },
+            "i18n": true
+          },
+          { "set_condition": "perk_condition", "condition": { "math": [ "u_val('intelligence_base') + u_val('intelligence_bonus') >= 8" ] } }
+        ],
+        "topic": "TALK_PERK_MENU_SELECT"
+      },
+      {
+        "condition": {
+          "and": [
+            { "mod_is_loaded": "magiclysm" },
+            { "not": { "u_has_trait": "perk_rpg_scholar" } },
+            { "not": { "u_has_trait": "perk_rpg_mystic" } },
+            { "u_has_trait": "perk_rpg_mage" }
+          ]
+        },
+        "text": "Gain [<trait_name:perk_rpg_scholar>]",
+        "effect": [
+          { "set_string_var": "<trait_name:perk_rpg_scholar>", "target_var": { "context_val": "trait_name" } },
+          { "set_string_var": "<trait_description:perk_rpg_scholar>", "target_var": { "context_val": "trait_description" } },
+          { "set_string_var": "perk_rpg_scholar", "target_var": { "context_val": "trait_id" } },
+          {
+            "set_string_var": "需要法师职业、等级 10、智力 12、感知 8、电脑 6",
+            "target_var": { "context_val": "trait_requirement_description" },
+            "i18n": true
+          },
+          {
+            "set_condition": "perk_condition",
+            "condition": {
+              "and": [
+                { "math": [ "u_current_level >= 10" ] },
+                { "math": [ "u_val('intelligence_base') + u_val('intelligence_bonus') >= 12" ] },
+                { "math": [ "u_val('perception_base') + u_val('perception_bonus') >= 8" ] },
+                { "math": [ "u_skill('computer') >= 6" ] }
+              ]
+            }
+          }
+        ],
+        "topic": "TALK_PERK_MENU_SELECT"
+      },
+      {
+        "condition": {
+          "and": [
+            { "mod_is_loaded": "magiclysm" },
+            { "not": { "u_has_trait": "perk_rpg_scholar" } },
+            { "not": { "u_has_trait": "perk_rpg_mystic" } },
+            { "u_has_trait": "perk_rpg_mage" }
+          ]
+        },
+        "text": "Gain [<trait_name:perk_rpg_mystic>]",
+        "effect": [
+          { "set_string_var": "<trait_name:perk_rpg_mystic>", "target_var": { "context_val": "trait_name" } },
+          { "set_string_var": "<trait_description:perk_rpg_mystic>", "target_var": { "context_val": "trait_description" } },
+          { "set_string_var": "perk_rpg_mystic", "target_var": { "context_val": "trait_id" } },
+          {
+            "set_string_var": "需要法师职业、等级 10、智力 12、感知 8、魔法 6",
+            "target_var": { "context_val": "trait_requirement_description" },
+            "i18n": true
+          },
+          {
+            "set_condition": "perk_condition",
+            "condition": {
+              "and": [
+                { "math": [ "u_current_level >= 10" ] },
+                { "math": [ "u_val('intelligence_base') + u_val('intelligence_bonus') >= 12" ] },
+                { "math": [ "u_val('perception_base') + u_val('perception_bonus') >= 8" ] },
+                { "math": [ "u_skill('spellcraft') >= 6" ] }
+              ]
+            }
+          }
+        ],
+        "topic": "TALK_PERK_MENU_SELECT"
+      },
+      {
+        "condition": {
+          "and": [
+            { "not": { "u_has_trait": "perk_rpg_warrior" } },
+            { "not": { "u_has_trait": "perk_rpg_mage" } },
+            { "not": { "u_has_trait": "perk_rpg_rogue" } },
+            { "not": { "u_has_trait": "perk_rpg_scout" } }
+          ]
+        },
+        "text": "Gain [<trait_name:perk_rpg_rogue>]",
+        "effect": [
+          { "set_string_var": "<trait_name:perk_rpg_rogue>", "target_var": { "context_val": "trait_name" } },
+          { "set_string_var": "<trait_description:perk_rpg_rogue>", "target_var": { "context_val": "trait_description" } },
+          { "set_string_var": "perk_rpg_rogue", "target_var": { "context_val": "trait_id" } },
+          {
+            "set_string_var": "需要敏捷 8",
+            "target_var": { "context_val": "trait_requirement_description" },
+            "i18n": true
+          },
+          { "set_condition": "perk_condition", "condition": { "math": [ "u_val('dexterity_base') + u_val('dexterity_bonus') >= 8" ] } }
+        ],
+        "topic": "TALK_PERK_MENU_SELECT"
+      },
+      {
+        "condition": {
+          "and": [
+            { "not": { "u_has_trait": "perk_rpg_warrior" } },
+            { "not": { "u_has_trait": "perk_rpg_mage" } },
+            { "not": { "u_has_trait": "perk_rpg_rogue" } },
+            { "not": { "u_has_trait": "perk_rpg_scout" } }
+          ]
+        },
+        "text": "Gain [<trait_name:perk_rpg_scout>]",
+        "effect": [
+          { "set_string_var": "<trait_name:perk_rpg_scout>", "target_var": { "context_val": "trait_name" } },
+          { "set_string_var": "<trait_description:perk_rpg_scout>", "target_var": { "context_val": "trait_description" } },
+          { "set_string_var": "perk_rpg_scout", "target_var": { "context_val": "trait_id" } },
+          {
+            "set_string_var": "需要感知 8",
+            "target_var": { "context_val": "trait_requirement_description" },
+            "i18n": true
+          },
+          { "set_condition": "perk_condition", "condition": { "math": [ "u_val('perception_base') + u_val('perception_bonus') >= 8" ] } }
+        ],
+        "topic": "TALK_PERK_MENU_SELECT"
+      },
+      {
+        "condition": {
+          "and": [
+            { "not": { "u_has_trait": "perk_rpg_acrobat" } },
+            { "not": { "u_has_trait": "perk_rpg_assassin" } },
+            { "u_has_trait": "perk_rpg_rogue" }
+          ]
+        },
+        "text": "Gain [<trait_name:perk_rpg_acrobat>]",
+        "effect": [
+          { "set_string_var": "<trait_name:perk_rpg_acrobat>", "target_var": { "context_val": "trait_name" } },
+          { "set_string_var": "<trait_description:perk_rpg_acrobat>", "target_var": { "context_val": "trait_description" } },
+          { "set_string_var": "perk_rpg_acrobat", "target_var": { "context_val": "trait_id" } },
+          {
+            "set_string_var": "需要盗贼职业、等级 10、敏捷 12、感知 8、闪避 6、近战 5",
+            "target_var": { "context_val": "trait_requirement_description" },
+            "i18n": true
+          },
+          {
+            "set_condition": "perk_condition",
+            "condition": {
+              "and": [
+                { "math": [ "u_current_level >= 10" ] },
+                { "math": [ "u_val('dexterity_base') + u_val('dexterity_bonus') >= 12" ] },
+                { "math": [ "u_val('perception_base') + u_val('perception_bonus') >= 8" ] },
+                { "math": [ "u_skill('dodge') >= 6" ] },
+                { "math": [ "u_skill('melee') >= 5" ] }
+              ]
+            }
+          }
+        ],
+        "topic": "TALK_PERK_MENU_SELECT"
+      },
+      {
+        "condition": {
+          "and": [
+            { "not": { "u_has_trait": "perk_rpg_acrobat" } },
+            { "not": { "u_has_trait": "perk_rpg_assassin" } },
+            { "u_has_trait": "perk_rpg_rogue" }
+          ]
+        },
+        "text": "Gain [<trait_name:perk_rpg_assassin>]",
+        "effect": [
+          { "set_string_var": "<trait_name:perk_rpg_assassin>", "target_var": { "context_val": "trait_name" } },
+          { "set_string_var": "<trait_description:perk_rpg_assassin>", "target_var": { "context_val": "trait_description" } },
+          { "set_string_var": "perk_rpg_assassin", "target_var": { "context_val": "trait_id" } },
+          {
+            "set_string_var": "需要盗贼职业、等级 10、敏捷 12、智力 8、投掷 5、烹饪 4",
+            "target_var": { "context_val": "trait_requirement_description" },
+            "i18n": true
+          },
+          {
+            "set_condition": "perk_condition",
+            "condition": {
+              "and": [
+                { "math": [ "u_current_level >= 10" ] },
+                { "math": [ "u_val('dexterity_base') + u_val('dexterity_bonus') >= 12" ] },
+                { "math": [ "u_val('intelligence_base') + u_val('intelligence_bonus') >= 8" ] },
+                { "math": [ "u_skill('throw') >= 5" ] },
+                { "math": [ "u_skill('cooking') >= 4" ] }
+              ]
+            }
+          }
+        ],
+        "topic": "TALK_PERK_MENU_SELECT"
+      },
+      {
+        "condition": { "and": [ { "not": { "u_has_trait": "perk_rpg_ranger" } }, { "u_has_trait": "perk_rpg_scout" } ] },
+        "text": "Gain [<trait_name:perk_rpg_ranger>]",
+        "effect": [
+          { "set_string_var": "<trait_name:perk_rpg_ranger>", "target_var": { "context_val": "trait_name" } },
+          { "set_string_var": "<trait_description:perk_rpg_ranger>", "target_var": { "context_val": "trait_description" } },
+          { "set_string_var": "perk_rpg_ranger", "target_var": { "context_val": "trait_id" } },
+          {
+            "set_string_var": "需要侦察兵职业、等级 10、感知 12、敏捷 10、弓箭 6、生存 5",
+            "target_var": { "context_val": "trait_requirement_description" },
+            "i18n": true
+          },
+          {
+            "set_condition": "perk_condition",
+            "condition": {
+              "and": [
+                { "math": [ "u_current_level >= 10" ] },
+                { "math": [ "u_val('perception_base') + u_val('perception_bonus') >= 12" ] },
+                { "math": [ "u_val('dexterity_base') + u_val('dexterity_bonus') >= 10" ] },
+                { "math": [ "u_skill('archery') >= 6" ] },
+                { "math": [ "u_skill('survival') >= 5" ] }
+              ]
+            }
+          }
+        ],
+        "topic": "TALK_PERK_MENU_SELECT"
+      },
+      { "text": "Back", "topic": "TALK_PERK_MENU_RPG" },
+      { "text": "Lifestyle Perks", "topic": "TALK_PERK_MENU_MAIN" },
+      { "text": "Settings", "topic": "TALK_PERK_MENU_CONFIG" },
+      { "text": "Quit.", "topic": "TALK_DONE" }
+    ]
+  },
+  {
+    "type": "talk_topic",
+    "id": "TALK_PERK_MENU_RPG_TRAIT",
+    "dynamic_line": "RPG特性：\n等级：<u_val:current_level>。\n可消耗的特权点数：<u_val:num_perks>点。\n当前经验值：<u_val:available_exp>。\n升级到下一等级所需的经验值：<u_val:exp_to_perk>。",
+    "responses": [
+      {
+        "condition": { "not": { "u_has_trait": "perk_rpg_trait_bionic_symbiote" } },
+        "text": "Gain [<trait_name:perk_rpg_trait_bionic_symbiote>]",
+        "effect": [
+          { "set_string_var": "<trait_name:perk_rpg_trait_bionic_symbiote>", "target_var": { "context_val": "trait_name" } },
+          {
+            "set_string_var": "<trait_description:perk_rpg_trait_bionic_symbiote>",
+            "target_var": { "context_val": "trait_description" }
+          },
+          { "set_string_var": "perk_rpg_trait_bionic_symbiote", "target_var": { "context_val": "trait_id" } },
+          {
+            "set_string_var": "需要智力 10",
+            "target_var": { "context_val": "trait_requirement_description" },
+            "i18n": true
+          },
+          {
+            "set_condition": "perk_condition",
+            "condition": { "math": [ "u_val('intelligence_base') + u_val('intelligence_bonus') >= 10" ] }
+          }
+        ],
+        "topic": "TALK_PERK_MENU_SELECT"
+      },
+      {
+        "condition": { "not": { "u_has_trait": "perk_rpg_trait_vital_essence" } },
+        "text": "Gain [<trait_name:perk_rpg_trait_vital_essence>]",
+        "effect": [
+          { "set_string_var": "<trait_name:perk_rpg_trait_vital_essence>", "target_var": { "context_val": "trait_name" } },
+          {
+            "set_string_var": "<trait_description:perk_rpg_trait_vital_essence>",
+            "target_var": { "context_val": "trait_description" }
+          },
+          { "set_string_var": "perk_rpg_trait_vital_essence", "target_var": { "context_val": "trait_id" } },
+          {
+            "set_string_var": "需要等级 5、感知 12",
+            "target_var": { "context_val": "trait_requirement_description" },
+            "i18n": true
+          },
+          {
+            "set_condition": "perk_condition",
+            "condition": {
+              "and": [
+                { "math": [ "u_current_level >= 5" ] },
+                { "math": [ "u_val('perception_base') + u_val('perception_bonus') >= 12" ] }
+              ]
+            }
+          }
+        ],
+        "topic": "TALK_PERK_MENU_SELECT"
+      },
+      {
+        "condition": { "not": { "u_has_trait": "perk_rpg_trait_radioactive_blood" } },
+        "text": "Gain [<trait_name:perk_rpg_trait_radioactive_blood>]",
+        "effect": [
+          { "set_string_var": "<trait_name:perk_rpg_trait_radioactive_blood>", "target_var": { "context_val": "trait_name" } },
+          {
+            "set_string_var": "<trait_description:perk_rpg_trait_radioactive_blood>",
+            "target_var": { "context_val": "trait_description" }
+          },
+          { "set_string_var": "perk_rpg_trait_radioactive_blood", "target_var": { "context_val": "trait_id" } },
+          {
+            "set_string_var": "无特殊要求",
+            "target_var": { "context_val": "trait_requirement_description" },
+            "i18n": true
+          },
+          { "set_condition": "perk_condition", "condition": { "math": [ "0 == 0" ] } }
+        ],
+        "topic": "TALK_PERK_MENU_SELECT"
+      },
+      {
+        "condition": { "not": { "u_has_trait": "perk_rpg_trait_iron_hide" } },
+        "text": "Gain [<trait_name:perk_rpg_trait_iron_hide>]",
+        "effect": [
+          { "set_string_var": "<trait_name:perk_rpg_trait_iron_hide>", "target_var": { "context_val": "trait_name" } },
+          { "set_string_var": "<trait_description:perk_rpg_trait_iron_hide>", "target_var": { "context_val": "trait_description" } },
+          { "set_string_var": "perk_rpg_trait_iron_hide", "target_var": { "context_val": "trait_id" } },
+          {
+            "set_string_var": "需要等级 5、力量 12",
+            "target_var": { "context_val": "trait_requirement_description" },
+            "i18n": true
+          },
+          {
+            "set_condition": "perk_condition",
+            "condition": {
+              "and": [
+                { "math": [ "u_current_level >= 5" ] },
+                { "math": [ "u_val('strength_base') + u_val('strength_bonus') >= 12" ] }
+              ]
+            }
+          }
+        ],
+        "topic": "TALK_PERK_MENU_SELECT"
+      },
+      {
+        "condition": { "not": { "u_has_trait": "perk_rpg_trait_lightweight" } },
+        "text": "Gain [<trait_name:perk_rpg_trait_lightweight>]",
+        "effect": [
+          { "set_string_var": "<trait_name:perk_rpg_trait_lightweight>", "target_var": { "context_val": "trait_name" } },
+          { "set_string_var": "<trait_description:perk_rpg_trait_lightweight>", "target_var": { "context_val": "trait_description" } },
+          { "set_string_var": "perk_rpg_trait_lightweight", "target_var": { "context_val": "trait_id" } },
+          {
+            "set_string_var": "需要等级 5、敏捷 12",
+            "target_var": { "context_val": "trait_requirement_description" },
+            "i18n": true
+          },
+          {
+            "set_condition": "perk_condition",
+            "condition": {
+              "and": [
+                { "math": [ "u_current_level >= 5" ] },
+                { "math": [ "u_val('dexterity_base') + u_val('dexterity_bonus') >= 12" ] }
+              ]
+            }
+          }
+        ],
+        "topic": "TALK_PERK_MENU_SELECT"
+      },
+      {
+        "condition": { "not": { "u_has_trait": "perk_rpg_trait_pack_mule" } },
+        "text": "Gain [<trait_name:perk_rpg_trait_pack_mule>]",
+        "effect": [
+          { "set_string_var": "<trait_name:perk_rpg_trait_pack_mule>", "target_var": { "context_val": "trait_name" } },
+          { "set_string_var": "<trait_description:perk_rpg_trait_pack_mule>", "target_var": { "context_val": "trait_description" } },
+          { "set_string_var": "perk_rpg_trait_pack_mule", "target_var": { "context_val": "trait_id" } },
+          {
+            "set_string_var": "需要等级 5、力量 14",
+            "target_var": { "context_val": "trait_requirement_description" },
+            "i18n": true
+          },
+          {
+            "set_condition": "perk_condition",
+            "condition": {
+              "and": [
+                { "math": [ "u_current_level >= 5" ] },
+                { "math": [ "u_val('strength_base') + u_val('strength_bonus') >= 14" ] }
+              ]
+            }
+          }
+        ],
+        "topic": "TALK_PERK_MENU_SELECT"
+      },
+      {
+        "condition": { "not": { "u_has_trait": "perk_rpg_trait_tireless" } },
+        "text": "Gain [<trait_name:perk_rpg_trait_tireless>]",
+        "effect": [
+          { "set_string_var": "<trait_name:perk_rpg_trait_tireless>", "target_var": { "context_val": "trait_name" } },
+          { "set_string_var": "<trait_description:perk_rpg_trait_tireless>", "target_var": { "context_val": "trait_description" } },
+          { "set_string_var": "perk_rpg_trait_tireless", "target_var": { "context_val": "trait_id" } },
+          {
+            "set_string_var": "需要力量 10",
+            "target_var": { "context_val": "trait_requirement_description" },
+            "i18n": true
+          },
+          { "set_condition": "perk_condition", "condition": { "math": [ "u_val('strength_base') + u_val('strength_bonus') >= 10" ] } }
+        ],
+        "topic": "TALK_PERK_MENU_SELECT"
+      },
+      {
+        "condition": { "and": [ { "not": { "u_has_trait": "perk_rpg_trait_mana_font" } }, { "mod_is_loaded": "magiclysm" } ] },
+        "text": "Gain [<trait_name:perk_rpg_trait_mana_font>]",
+        "effect": [
+          { "set_string_var": "<trait_name:perk_rpg_trait_mana_font>", "target_var": { "context_val": "trait_name" } },
+          { "set_string_var": "<trait_description:perk_rpg_trait_mana_font>", "target_var": { "context_val": "trait_description" } },
+          { "set_string_var": "perk_rpg_trait_mana_font", "target_var": { "context_val": "trait_id" } },
+          {
+            "set_string_var": "需要等级 5、智力 14（仅当启用 Magiclysm 时可用）",
+            "target_var": { "context_val": "trait_requirement_description" },
+            "i18n": true
+          },
+          {
+            "set_condition": "perk_condition",
+            "condition": {
+              "and": [
+                { "math": [ "u_current_level >= 5" ] },
+                { "math": [ "u_val('intelligence_base') + u_val('intelligence_bonus') >= 14" ] }
+              ]
+            }
+          }
+        ],
+        "topic": "TALK_PERK_MENU_SELECT"
+      },
+      {
+        "condition": { "not": { "u_has_trait": "perk_rpg_trait_blink_step" } },
+        "text": "Gain [<trait_name:perk_rpg_trait_blink_step>]",
+        "effect": [
+          { "set_string_var": "<trait_name:perk_rpg_trait_blink_step>", "target_var": { "context_val": "trait_name" } },
+          { "set_string_var": "<trait_description:perk_rpg_trait_blink_step>", "target_var": { "context_val": "trait_description" } },
+          { "set_string_var": "perk_rpg_trait_blink_step", "target_var": { "context_val": "trait_id" } },
+          {
+            "set_string_var": "需要等级 5、敏捷 14",
+            "target_var": { "context_val": "trait_requirement_description" },
+            "i18n": true
+          },
+          {
+            "set_condition": "perk_condition",
+            "condition": {
+              "and": [
+                { "math": [ "u_current_level >= 5" ] },
+                { "math": [ "u_val('dexterity_base') + u_val('dexterity_bonus') >= 14" ] }
+              ]
+            }
+          }
+        ],
+        "topic": "TALK_PERK_MENU_SELECT"
+      },
+      {
+        "condition": { "not": { "u_has_trait": "perk_rpg_trait_natural_healer" } },
+        "text": "Gain [<trait_name:perk_rpg_trait_natural_healer>]",
+        "effect": [
+          { "set_string_var": "<trait_name:perk_rpg_trait_natural_healer>", "target_var": { "context_val": "trait_name" } },
+          {
+            "set_string_var": "<trait_description:perk_rpg_trait_natural_healer>",
+            "target_var": { "context_val": "trait_description" }
+          },
+          { "set_string_var": "perk_rpg_trait_natural_healer", "target_var": { "context_val": "trait_id" } },
+          {
+            "set_string_var": "需要等级 5、感知 12",
+            "target_var": { "context_val": "trait_requirement_description" },
+            "i18n": true
+          },
+          {
+            "set_condition": "perk_condition",
+            "condition": {
+              "and": [
+                { "math": [ "u_current_level >= 5" ] },
+                { "math": [ "u_val('perception_base') + u_val('perception_bonus') >= 12" ] }
+              ]
+            }
+          }
+        ],
+        "topic": "TALK_PERK_MENU_SELECT"
+      },
+      {
+        "condition": { "not": { "u_has_trait": "perk_rpg_trait_adaptive_biology" } },
+        "text": "Gain [<trait_name:perk_rpg_trait_adaptive_biology>]",
+        "effect": [
+          { "set_string_var": "<trait_name:perk_rpg_trait_adaptive_biology>", "target_var": { "context_val": "trait_name" } },
+          {
+            "set_string_var": "<trait_description:perk_rpg_trait_adaptive_biology>",
+            "target_var": { "context_val": "trait_description" }
+          },
+          { "set_string_var": "perk_rpg_trait_adaptive_biology", "target_var": { "context_val": "trait_id" } },
+          {
+            "set_string_var": "无特殊要求",
+            "target_var": { "context_val": "trait_requirement_description" },
+            "i18n": true
+          },
+          { "set_condition": "perk_condition", "condition": { "math": [ "0 == 0" ] } }
+        ],
+        "topic": "TALK_PERK_MENU_SELECT"
+      },
+      {
+        "condition": { "not": { "u_has_trait": "perk_rpg_trait_glass_cannon" } },
+        "text": "Gain [<trait_name:perk_rpg_trait_glass_cannon>]",
+        "effect": [
+          { "set_string_var": "<trait_name:perk_rpg_trait_glass_cannon>", "target_var": { "context_val": "trait_name" } },
+          { "set_string_var": "<trait_description:perk_rpg_trait_glass_cannon>", "target_var": { "context_val": "trait_description" } },
+          { "set_string_var": "perk_rpg_trait_glass_cannon", "target_var": { "context_val": "trait_id" } },
+          {
+            "set_string_var": "需要等级 10、敏捷 16",
+            "target_var": { "context_val": "trait_requirement_description" },
+            "i18n": true
+          },
+          {
+            "set_condition": "perk_condition",
+            "condition": {
+              "and": [
+                { "math": [ "u_current_level >= 10" ] },
+                { "math": [ "u_val('dexterity_base') + u_val('dexterity_bonus') >= 16" ] }
+              ]
+            }
+          }
+        ],
+        "topic": "TALK_PERK_MENU_SELECT"
+      },
+      {
+        "condition": { "not": { "u_has_trait": "perk_rpg_trait_juggernaut" } },
+        "text": "Gain [<trait_name:perk_rpg_trait_juggernaut>]",
+        "effect": [
+          { "set_string_var": "<trait_name:perk_rpg_trait_juggernaut>", "target_var": { "context_val": "trait_name" } },
+          { "set_string_var": "<trait_description:perk_rpg_trait_juggernaut>", "target_var": { "context_val": "trait_description" } },
+          { "set_string_var": "perk_rpg_trait_juggernaut", "target_var": { "context_val": "trait_id" } },
+          {
+            "set_string_var": "需要等级 10、力量 18",
+            "target_var": { "context_val": "trait_requirement_description" },
+            "i18n": true
+          },
+          {
+            "set_condition": "perk_condition",
+            "condition": {
+              "and": [
+                { "math": [ "u_current_level >= 10" ] },
+                { "math": [ "u_val('strength_base') + u_val('strength_bonus') >= 18" ] }
+              ]
+            }
+          }
+        ],
+        "topic": "TALK_PERK_MENU_SELECT"
+      },
+      {
+        "condition": { "and": [ { "not": { "u_has_trait": "perk_rpg_trait_arcane_battery" } }, { "mod_is_loaded": "magiclysm" } ] },
+        "text": "Gain [<trait_name:perk_rpg_trait_arcane_battery>]",
+        "effect": [
+          { "set_string_var": "<trait_name:perk_rpg_trait_arcane_battery>", "target_var": { "context_val": "trait_name" } },
+          { "set_string_var": "<trait_description:perk_rpg_trait_arcane_battery>", "target_var": { "context_val": "trait_description" } },
+          { "set_string_var": "perk_rpg_trait_arcane_battery", "target_var": { "context_val": "trait_id" } },
+          {
+            "set_string_var": "需要等级 10、智力 16（仅当启用 Magiclysm 时可用）",
+            "target_var": { "context_val": "trait_requirement_description" },
+            "i18n": true
+          },
+          {
+            "set_condition": "perk_condition",
+            "condition": {
+              "and": [
+                { "math": [ "u_current_level >= 10" ] },
+                { "math": [ "u_val('intelligence_base') + u_val('intelligence_bonus') >= 16" ] }
+              ]
+            }
+          }
+        ],
+        "topic": "TALK_PERK_MENU_SELECT"
+      },
+      {
+        "condition": { "not": { "u_has_trait": "perk_rpg_trait_iron_fists" } },
+        "text": "Gain [<trait_name:perk_rpg_trait_iron_fists>]",
+        "effect": [
+          { "set_string_var": "<trait_name:perk_rpg_trait_iron_fists>", "target_var": { "context_val": "trait_name" } },
+          { "set_string_var": "<trait_description:perk_rpg_trait_iron_fists>", "target_var": { "context_val": "trait_description" } },
+          { "set_string_var": "perk_rpg_trait_iron_fists", "target_var": { "context_val": "trait_id" } },
+          {
+            "set_string_var": "需要等级 5、力量 12",
+            "target_var": { "context_val": "trait_requirement_description" },
+            "i18n": true
+          },
+          {
+            "set_condition": "perk_condition",
+            "condition": {
+              "and": [
+                { "math": [ "u_current_level >= 5" ] },
+                { "math": [ "u_val('strength_base') + u_val('strength_bonus') >= 12" ] }
+              ]
+            }
+          }
+        ],
+        "topic": "TALK_PERK_MENU_SELECT"
+      },
+      {
+        "condition": { "not": { "u_has_trait": "perk_rpg_trait_efficient_metabolism" } },
+        "text": "Gain [<trait_name:perk_rpg_trait_efficient_metabolism>]",
+        "effect": [
+          { "set_string_var": "<trait_name:perk_rpg_trait_efficient_metabolism>", "target_var": { "context_val": "trait_name" } },
+          {
+            "set_string_var": "<trait_description:perk_rpg_trait_efficient_metabolism>",
+            "target_var": { "context_val": "trait_description" }
+          },
+          { "set_string_var": "perk_rpg_trait_efficient_metabolism", "target_var": { "context_val": "trait_id" } },
+          {
+            "set_string_var": "无特殊要求",
+            "target_var": { "context_val": "trait_requirement_description" },
+            "i18n": true
+          },
+          { "set_condition": "perk_condition", "condition": { "math": [ "0 == 0" ] } }
+        ],
+        "topic": "TALK_PERK_MENU_SELECT"
+      },
+      {
+        "condition": { "not": { "u_has_trait": "perk_rpg_trait_combat_reflexes" } },
+        "text": "Gain [<trait_name:perk_rpg_trait_combat_reflexes>]",
+        "effect": [
+          { "set_string_var": "<trait_name:perk_rpg_trait_combat_reflexes>", "target_var": { "context_val": "trait_name" } },
+          {
+            "set_string_var": "<trait_description:perk_rpg_trait_combat_reflexes>",
+            "target_var": { "context_val": "trait_description" }
+          },
+          { "set_string_var": "perk_rpg_trait_combat_reflexes", "target_var": { "context_val": "trait_id" } },
+          {
+            "set_string_var": "需要等级 5、敏捷 12",
+            "target_var": { "context_val": "trait_requirement_description" },
+            "i18n": true
+          },
+          {
+            "set_condition": "perk_condition",
+            "condition": {
+              "and": [
+                { "math": [ "u_current_level >= 5" ] },
+                { "math": [ "u_val('dexterity_base') + u_val('dexterity_bonus') >= 12" ] }
+              ]
+            }
+          }
+        ],
+        "topic": "TALK_PERK_MENU_SELECT"
+      },
+      {
+        "condition": { "not": { "u_has_trait": "perk_rpg_trait_acrobat" } },
+        "text": "Gain [<trait_name:perk_rpg_trait_acrobat>]",
+        "effect": [
+          { "set_string_var": "<trait_name:perk_rpg_trait_acrobat>", "target_var": { "context_val": "trait_name" } },
+          { "set_string_var": "<trait_description:perk_rpg_trait_acrobat>", "target_var": { "context_val": "trait_description" } },
+          { "set_string_var": "perk_rpg_trait_acrobat", "target_var": { "context_val": "trait_id" } },
+          {
+            "set_string_var": "需要等级 5、敏捷 14",
+            "target_var": { "context_val": "trait_requirement_description" },
+            "i18n": true
+          },
+          {
+            "set_condition": "perk_condition",
+            "condition": {
+              "and": [
+                { "math": [ "u_current_level >= 5" ] },
+                { "math": [ "u_val('dexterity_base') + u_val('dexterity_bonus') >= 14" ] }
+              ]
+            }
+          }
+        ],
+        "topic": "TALK_PERK_MENU_SELECT"
+      },
+      {
+        "condition": { "not": { "u_has_trait": "perk_rpg_trait_tireless_worker" } },
+        "text": "Gain [<trait_name:perk_rpg_trait_tireless_worker>]",
+        "effect": [
+          { "set_string_var": "<trait_name:perk_rpg_trait_tireless_worker>", "target_var": { "context_val": "trait_name" } },
+          { "set_string_var": "<trait_description:perk_rpg_trait_tireless_worker>", "target_var": { "context_val": "trait_description" } },
+          { "set_string_var": "perk_rpg_trait_tireless_worker", "target_var": { "context_val": "trait_id" } },
+          {
+            "set_string_var": "需要力量 10",
+            "target_var": { "context_val": "trait_requirement_description" },
+            "i18n": true
+          },
+          { "set_condition": "perk_condition", "condition": { "math": [ "u_val('strength_base') + u_val('strength_bonus') >= 10" ] } }
+        ],
+        "topic": "TALK_PERK_MENU_SELECT"
+      },
+      {
+        "condition": { "not": { "u_has_trait": "perk_rpg_trait_rapid_metabolism" } },
+        "text": "Gain [<trait_name:perk_rpg_trait_rapid_metabolism>]",
+        "effect": [
+          { "set_string_var": "<trait_name:perk_rpg_trait_rapid_metabolism>", "target_var": { "context_val": "trait_name" } },
+          {
+            "set_string_var": "<trait_description:perk_rpg_trait_rapid_metabolism>",
+            "target_var": { "context_val": "trait_description" }
+          },
+          { "set_string_var": "perk_rpg_trait_rapid_metabolism", "target_var": { "context_val": "trait_id" } },
+          {
+            "set_string_var": "需要等级 5、力量 12",
+            "target_var": { "context_val": "trait_requirement_description" },
+            "i18n": true
+          },
+          {
+            "set_condition": "perk_condition",
+            "condition": {
+              "and": [
+                { "math": [ "u_current_level >= 5" ] },
+                { "math": [ "u_val('strength_base') + u_val('strength_bonus') >= 12" ] }
+              ]
+            }
+          }
+        ],
+        "topic": "TALK_PERK_MENU_SELECT"
+      },
+      {
+        "condition": { "not": { "u_has_trait": "perk_rpg_trait_scentless" } },
+        "text": "Gain [<trait_name:perk_rpg_trait_scentless>]",
+        "effect": [
+          { "set_string_var": "<trait_name:perk_rpg_trait_scentless>", "target_var": { "context_val": "trait_name" } },
+          { "set_string_var": "<trait_description:perk_rpg_trait_scentless>", "target_var": { "context_val": "trait_description" } },
+          { "set_string_var": "perk_rpg_trait_scentless", "target_var": { "context_val": "trait_id" } },
+          {
+            "set_string_var": "需要感知 10",
+            "target_var": { "context_val": "trait_requirement_description" },
+            "i18n": true
+          },
+          { "set_condition": "perk_condition", "condition": { "math": [ "u_val('perception_base') + u_val('perception_bonus') >= 10" ] } }
+        ],
+        "topic": "TALK_PERK_MENU_SELECT"
+      },
+      {
+        "condition": { "not": { "u_has_trait": "perk_rpg_trait_clotting_factor" } },
+        "text": "Gain [<trait_name:perk_rpg_trait_clotting_factor>]",
+        "effect": [
+          { "set_string_var": "<trait_name:perk_rpg_trait_clotting_factor>", "target_var": { "context_val": "trait_name" } },
+          { "set_string_var": "<trait_description:perk_rpg_trait_clotting_factor>", "target_var": { "context_val": "trait_description" } },
+          { "set_string_var": "perk_rpg_trait_clotting_factor", "target_var": { "context_val": "trait_id" } },
+          {
+            "set_string_var": "需要力量 10",
+            "target_var": { "context_val": "trait_requirement_description" },
+            "i18n": true
+          },
+          { "set_condition": "perk_condition", "condition": { "math": [ "u_val('strength_base') + u_val('strength_bonus') >= 10" ] } }
+        ],
+        "topic": "TALK_PERK_MENU_SELECT"
+      },
+      {
+        "condition": { "not": { "u_has_trait": "perk_rpg_trait_regenerator" } },
+        "text": "Gain [<trait_name:perk_rpg_trait_regenerator>]",
+        "effect": [
+          { "set_string_var": "<trait_name:perk_rpg_trait_regenerator>", "target_var": { "context_val": "trait_name" } },
+          { "set_string_var": "<trait_description:perk_rpg_trait_regenerator>", "target_var": { "context_val": "trait_description" } },
+          { "set_string_var": "perk_rpg_trait_regenerator", "target_var": { "context_val": "trait_id" } },
+          {
+            "set_string_var": "需要等级 5、力量 14、感知 10",
+            "target_var": { "context_val": "trait_requirement_description" },
+            "i18n": true
+          },
+          {
+            "set_condition": "perk_condition",
+            "condition": {
+              "and": [
+                { "math": [ "u_current_level >= 5" ] },
+                { "math": [ "u_val('strength_base') + u_val('strength_bonus') >= 14" ] },
+                { "math": [ "u_val('perception_base') + u_val('perception_bonus') >= 10" ] }
+              ]
+            }
+          }
+        ],
+        "topic": "TALK_PERK_MENU_SELECT"
+      },
+      {
+        "condition": { "not": { "u_has_trait": "perk_rpg_trait_master_craftsman" } },
+        "text": "Gain [<trait_name:perk_rpg_trait_master_craftsman>]",
+        "effect": [
+          { "set_string_var": "<trait_name:perk_rpg_trait_master_craftsman>", "target_var": { "context_val": "trait_name" } },
+          {
+            "set_string_var": "<trait_description:perk_rpg_trait_master_craftsman>",
+            "target_var": { "context_val": "trait_description" }
+          },
+          { "set_string_var": "perk_rpg_trait_master_craftsman", "target_var": { "context_val": "trait_id" } },
+          {
+            "set_string_var": "需要等级 5、智力 12、敏捷 12",
+            "target_var": { "context_val": "trait_requirement_description" },
+            "i18n": true
+          },
+          {
+            "set_condition": "perk_condition",
+            "condition": {
+              "and": [
+                { "math": [ "u_current_level >= 5" ] },
+                { "math": [ "u_val('intelligence_base') + u_val('intelligence_bonus') >= 12" ] },
+                { "math": [ "u_val('dexterity_base') + u_val('dexterity_bonus') >= 12" ] }
+              ]
+            }
+          }
+        ],
+        "topic": "TALK_PERK_MENU_SELECT"
+      },
+      {
+        "condition": { "not": { "u_has_trait": "perk_rpg_trait_natural_butcher" } },
+        "text": "Gain [<trait_name:perk_rpg_trait_natural_butcher>]",
+        "effect": [
+          { "set_string_var": "<trait_name:perk_rpg_trait_natural_butcher>", "target_var": { "context_val": "trait_name" } },
+          {
+            "set_string_var": "<trait_description:perk_rpg_trait_natural_butcher>",
+            "target_var": { "context_val": "trait_description" }
+          },
+          { "set_string_var": "perk_rpg_trait_natural_butcher", "target_var": { "context_val": "trait_id" } },
+          {
+            "set_string_var": "需要敏捷 10、感知 10、生存 2",
+            "target_var": { "context_val": "trait_requirement_description" },
+            "i18n": true
+          },
+          {
+            "set_condition": "perk_condition",
+            "condition": {
+              "and": [
+                { "math": [ "u_val('dexterity_base') + u_val('dexterity_bonus') >= 10" ] },
+                { "math": [ "u_val('perception_base') + u_val('perception_bonus') >= 10" ] },
+                { "math": [ "u_skill('survival') >= 2" ] }
+              ]
+            }
+          }
+        ],
+        "topic": "TALK_PERK_MENU_SELECT"
+      },
+      {
+        "condition": { "not": { "u_has_trait": "perk_rpg_trait_vampiric" } },
+        "text": "Gain [<trait_name:perk_rpg_trait_vampiric>]",
+        "effect": [
+          { "set_string_var": "<trait_name:perk_rpg_trait_vampiric>", "target_var": { "context_val": "trait_name" } },
+          { "set_string_var": "<trait_description:perk_rpg_trait_vampiric>", "target_var": { "context_val": "trait_description" } },
+          { "set_string_var": "perk_rpg_trait_vampiric", "target_var": { "context_val": "trait_id" } },
+          {
+            "set_string_var": "需要等级 10、感知 16",
+            "target_var": { "context_val": "trait_requirement_description" },
+            "i18n": true
+          },
+          {
+            "set_condition": "perk_condition",
+            "condition": {
+              "and": [
+                { "math": [ "u_current_level >= 10" ] },
+                { "math": [ "u_val('perception_base') + u_val('perception_bonus') >= 16" ] }
+              ]
+            }
+          }
+        ],
+        "topic": "TALK_PERK_MENU_SELECT"
+      },
+      { "text": "Back", "topic": "TALK_PERK_MENU_RPG" },
+      { "text": "Settings", "topic": "TALK_PERK_MENU_CONFIG" },
+      { "text": "Quit.", "topic": "TALK_DONE" }
+    ]
+  },
+  {
+    "type": "talk_topic",
     "id": "TALK_PERK_MENU_FAIL",
-    "dynamic_line": "You don't have a perk point, or meet the prerequisites for this perk.",
+    "dynamic_line": "你没有该特权点，也不满足该特权的前置条件。",
     "responses": [ { "text": "Go Back.", "topic": "TALK_PERK_MENU_MAIN" }, { "text": "Quit.", "topic": "TALK_DONE" } ]
   },
   {
@@ -2084,7 +3036,7 @@
   {
     "type": "talk_topic",
     "id": "TALK_PERK_MENU_SELECT_PLAYSTYLE",
-    "dynamic_line": "<context_val:trait_name>: \"<context_val:trait_description>\"\nCosts <u_val:playstyle_cost> + 1 perk points, <context_val:trait_requirement_description>.\n<context_val:trait_additional_details>",
+    "dynamic_line": "<context_val:trait_name>: \"<context_val:trait_description>\" 成本：<u_val:playstyle_cost> + 1点专长点，<context_val:trait_requirement_description>。\n<context_val:trait_additional_details>",
     "responses": [
       {
         "text": "Select Perk.",

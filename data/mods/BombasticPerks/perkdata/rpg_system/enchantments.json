@@ -1,0 +1,319 @@
+[
+  {
+    "type": "enchantment",
+    "id": "rpg_ench_warrior",
+    "//": "Ported from BN rpg_system RPG_WARRIOR.  The per-level stat bonuses scale with the Bombastic Perks level stored in u_current_level.  The condition suppresses this base class enchantment once a warrior prestige class has been picked, so tier 2 replaces tier 1 instead of stacking with it.",
+    "condition": {
+      "and": [
+        { "not": { "u_has_trait": "perk_rpg_berserker" } },
+        { "not": { "u_has_trait": "perk_rpg_guardian" } }
+      ]
+    },
+    "values": [
+      { "value": "STRENGTH", "add": { "math": [ "u_current_level * 0.55" ] } },
+      { "value": "DEXTERITY", "add": { "math": [ "u_current_level * 0.2" ] } },
+      { "value": "INTELLIGENCE", "add": { "math": [ "u_current_level * 0.1" ] } },
+      { "value": "PERCEPTION", "add": { "math": [ "u_current_level * 0.15" ] } },
+      { "value": "REGEN_STAMINA", "add": { "math": [ "u_current_level * 3" ] } }
+    ]
+  },
+  {
+    "type": "enchantment",
+    "id": "rpg_ench_berserker",
+    "//": "Ported from BN rpg_system RPG_BERSERKER.  attackcost_modifier 0.85 becomes a -15% ATTACK_SPEED multiplier.",
+    "condition": "ALWAYS",
+    "values": [
+      { "value": "STRENGTH", "add": { "math": [ "u_current_level * 0.75" ] } },
+      { "value": "DEXTERITY", "add": { "math": [ "u_current_level * 0.45" ] } },
+      { "value": "INTELLIGENCE", "add": { "math": [ "u_current_level * 0.1" ] } },
+      { "value": "PERCEPTION", "add": { "math": [ "u_current_level * 0.2" ] } },
+      { "value": "REGEN_STAMINA", "add": { "math": [ "u_current_level * 3" ] } },
+      { "value": "ATTACK_SPEED", "multiply": -0.15 }
+    ]
+  },
+  {
+    "type": "enchantment",
+    "id": "rpg_ench_guardian",
+    "//": "Ported from BN rpg_system RPG_GUARDIAN.  The +4 physical armor lives on the mutation itself as native 'armor' resistances.",
+    "condition": "ALWAYS",
+    "values": [
+      { "value": "STRENGTH", "add": { "math": [ "u_current_level * 0.6" ] } },
+      { "value": "DEXTERITY", "add": { "math": [ "u_current_level * 0.15" ] } },
+      { "value": "INTELLIGENCE", "add": { "math": [ "u_current_level * 0.15" ] } },
+      { "value": "PERCEPTION", "add": { "math": [ "u_current_level * 0.6" ] } },
+      { "value": "REGEN_STAMINA", "add": { "math": [ "u_current_level * 3" ] } }
+    ]
+  },
+  {
+    "type": "enchantment",
+    "id": "rpg_ench_mage",
+    "//": "Ported from BN rpg_system RPG_MAGE.  mana_modifier/mana_regen_multiplier map onto the core MAX_MANA/REGEN_MANA enchantment values.",
+    "condition": {
+      "and": [
+        { "not": { "u_has_trait": "perk_rpg_scholar" } },
+        { "not": { "u_has_trait": "perk_rpg_mystic" } }
+      ]
+    },
+    "values": [
+      { "value": "STRENGTH", "add": { "math": [ "u_current_level * 0.1" ] } },
+      { "value": "DEXTERITY", "add": { "math": [ "u_current_level * 0.05" ] } },
+      { "value": "INTELLIGENCE", "add": { "math": [ "u_current_level * 0.55" ] } },
+      { "value": "PERCEPTION", "add": { "math": [ "u_current_level * 0.3" ] } },
+      { "value": "MAX_MANA", "add": 1000 },
+      { "value": "REGEN_MANA", "multiply": 0.25 }
+    ]
+  },
+  {
+    "type": "enchantment",
+    "id": "rpg_ench_scholar",
+    "//": "Ported from BN rpg_system RPG_SCHOLAR.  reading_speed_multiplier 0.5 means half the reading time, i.e. -50% READING_SPEED_MULTIPLIER.",
+    "condition": "ALWAYS",
+    "values": [
+      { "value": "STRENGTH", "add": { "math": [ "u_current_level * 0.05" ] } },
+      { "value": "DEXTERITY", "add": { "math": [ "u_current_level * 0.15" ] } },
+      { "value": "INTELLIGENCE", "add": { "math": [ "u_current_level * 0.8" ] } },
+      { "value": "PERCEPTION", "add": { "math": [ "u_current_level * 0.5" ] } },
+      { "value": "MAX_MANA", "add": 800 },
+      { "value": "REGEN_MANA", "multiply": 0.2 },
+      { "value": "READING_SPEED_MULTIPLIER", "multiply": -0.5 }
+    ]
+  },
+  {
+    "type": "enchantment",
+    "id": "rpg_ench_mystic",
+    "//": "Ported from BN rpg_system RPG_MYSTIC.  The hand glow is native 'lumination' on the mutation.",
+    "condition": "ALWAYS",
+    "values": [
+      { "value": "STRENGTH", "add": { "math": [ "u_current_level * 0.1" ] } },
+      { "value": "DEXTERITY", "add": { "math": [ "u_current_level * 0.2" ] } },
+      { "value": "INTELLIGENCE", "add": { "math": [ "u_current_level * 0.75" ] } },
+      { "value": "PERCEPTION", "add": { "math": [ "u_current_level * 0.45" ] } },
+      { "value": "MAX_MANA", "add": 2500 },
+      { "value": "REGEN_MANA", "multiply": 0.5 }
+    ]
+  },
+  {
+    "type": "enchantment",
+    "id": "rpg_ench_rogue",
+    "//": "Ported from BN rpg_system RPG_ROGUE.",
+    "condition": {
+      "and": [
+        { "not": { "u_has_trait": "perk_rpg_acrobat" } },
+        { "not": { "u_has_trait": "perk_rpg_assassin" } }
+      ]
+    },
+    "values": [
+      { "value": "STRENGTH", "add": { "math": [ "u_current_level * 0.1" ] } },
+      { "value": "DEXTERITY", "add": { "math": [ "u_current_level * 0.55" ] } },
+      { "value": "INTELLIGENCE", "add": { "math": [ "u_current_level * 0.15" ] } },
+      { "value": "PERCEPTION", "add": { "math": [ "u_current_level * 0.2" ] } }
+    ]
+  },
+  {
+    "type": "enchantment",
+    "id": "rpg_ench_scout",
+    "//": "Ported from BN rpg_system RPG_SCOUT.  movecost_modifier 0.95 becomes a -5% MOVE_COST multiplier.",
+    "condition": { "not": { "u_has_trait": "perk_rpg_ranger" } },
+    "values": [
+      { "value": "STRENGTH", "add": { "math": [ "u_current_level * 0.15" ] } },
+      { "value": "DEXTERITY", "add": { "math": [ "u_current_level * 0.3" ] } },
+      { "value": "INTELLIGENCE", "add": { "math": [ "u_current_level * 0.05" ] } },
+      { "value": "PERCEPTION", "add": { "math": [ "u_current_level * 0.5" ] } },
+      { "value": "SPEED", "add": { "math": [ "u_current_level * 1" ] } },
+      { "value": "MOVE_COST", "multiply": -0.05 }
+    ]
+  },
+  {
+    "type": "enchantment",
+    "id": "rpg_ench_acrobat",
+    "//": "Ported from BN rpg_system RPG_ACROBAT.  dodge_modifier 6 is translated to DODGE_CHANCE, whose core reference point is +2 for a whole mutation.",
+    "condition": "ALWAYS",
+    "values": [
+      { "value": "STRENGTH", "add": { "math": [ "u_current_level * 0.1" ] } },
+      { "value": "DEXTERITY", "add": { "math": [ "u_current_level * 0.8" ] } },
+      { "value": "INTELLIGENCE", "add": { "math": [ "u_current_level * 0.2" ] } },
+      { "value": "PERCEPTION", "add": { "math": [ "u_current_level * 0.4" ] } },
+      { "value": "SPEED", "add": { "math": [ "u_current_level * 1.5" ] } },
+      { "value": "MOVE_COST", "multiply": -0.08 },
+      { "value": "DODGE_CHANCE", "add": 3 }
+    ]
+  },
+  {
+    "type": "enchantment",
+    "id": "rpg_ench_assassin",
+    "//": "Ported from BN rpg_system RPG_ASSASSIN.  stealth_modifier 1.5 becomes a flat -50% visibility via STEALTH_MODIFIER.",
+    "condition": "ALWAYS",
+    "values": [
+      { "value": "STRENGTH", "add": { "math": [ "u_current_level * 0.1" ] } },
+      { "value": "DEXTERITY", "add": { "math": [ "u_current_level * 0.75" ] } },
+      { "value": "INTELLIGENCE", "add": { "math": [ "u_current_level * 0.35" ] } },
+      { "value": "PERCEPTION", "add": { "math": [ "u_current_level * 0.3" ] } },
+      { "value": "SPEED", "add": { "math": [ "u_current_level * 1.5" ] } },
+      { "value": "MOVE_COST", "multiply": -0.08 },
+      { "value": "HEARING_MULT", "multiply": 0.3 },
+      { "value": "FOOTSTEP_NOISE", "multiply": -0.4 },
+      { "value": "ATTACK_NOISE", "multiply": -0.4 },
+      { "value": "STEALTH_MODIFIER", "add": 50 }
+    ]
+  },
+  {
+    "type": "enchantment",
+    "id": "rpg_ench_ranger",
+    "//": "Ported from BN rpg_system RPG_RANGER.  night_vision_range 20 is a NIGHT_VIS add on top of the per/3 base.  The thirst requirement is handled as a rate reduction so that level 10 halves it and level 20 removes it, as the description promises.",
+    "condition": "ALWAYS",
+    "values": [
+      { "value": "STRENGTH", "add": { "math": [ "u_current_level * 0.15" ] } },
+      { "value": "DEXTERITY", "add": { "math": [ "u_current_level * 0.45" ] } },
+      { "value": "INTELLIGENCE", "add": { "math": [ "u_current_level * 0.1" ] } },
+      { "value": "PERCEPTION", "add": { "math": [ "u_current_level * 0.8" ] } },
+      { "value": "SPEED", "add": { "math": [ "u_current_level * 1" ] } },
+      { "value": "MOVE_COST", "multiply": -0.05 },
+      { "value": "NIGHT_VIS", "add": 16 },
+      { "value": "THIRST", "multiply": { "math": [ "-min(1, u_current_level * 0.05)" ] } }
+    ]
+  },
+  {
+    "type": "enchantment",
+    "id": "rpg_ench_lightweight",
+    "//": "Ported from BN rpg_system RPG_TRAIT_LIGHTWEIGHT.",
+    "condition": "ALWAYS",
+    "values": [
+      { "value": "MOVE_COST", "multiply": -0.25 },
+      { "value": "CARRY_WEIGHT", "multiply": -0.25 }
+    ]
+  },
+  {
+    "type": "enchantment",
+    "id": "rpg_ench_pack_mule",
+    "//": "Ported from BN rpg_system RPG_TRAIT_PACK_MULE.",
+    "condition": "ALWAYS",
+    "values": [ { "value": "CARRY_WEIGHT", "multiply": 0.4 } ]
+  },
+  {
+    "type": "enchantment",
+    "id": "rpg_ench_tireless",
+    "//": "Ported from BN rpg_system RPG_TRAIT_TIRELESS.",
+    "condition": "ALWAYS",
+    "values": [ { "value": "MAX_STAMINA", "multiply": 0.5 } ]
+  },
+  {
+    "type": "enchantment",
+    "id": "rpg_ench_mana_font",
+    "//": "Ported from BN rpg_system RPG_TRAIT_MANA_FONT.  The 12.5% mana_multiplier (spell effect strength) has no enchantment equivalent and is dropped.",
+    "condition": "ALWAYS",
+    "values": [ { "value": "MAX_MANA", "add": 1250 }, { "value": "REGEN_MANA", "multiply": 0.25 } ]
+  },
+  {
+    "type": "enchantment",
+    "id": "rpg_ench_blink_step",
+    "//": "Ported from BN rpg_system RPG_TRAIT_BLINK_STEP.",
+    "condition": "ALWAYS",
+    "values": [ { "value": "MOVE_COST", "multiply": -0.25 } ]
+  },
+  {
+    "type": "enchantment",
+    "id": "rpg_ench_natural_healer",
+    "//": "Ported from BN rpg_system RPG_TRAIT_NATURAL_HEALER.  REGEN_HP multiplies the resting healing rate (+100%);  awake healing is normally zero, so REGEN_HP_AWAKE add 0.5 grants half a healing rate while upright.",
+    "condition": "ALWAYS",
+    "values": [ { "value": "REGEN_HP", "multiply": 1.0 }, { "value": "REGEN_HP_AWAKE", "add": 0.5 } ]
+  },
+  {
+    "type": "enchantment",
+    "id": "rpg_ench_glass_cannon",
+    "//": "Ported from BN rpg_system RPG_TRAIT_GLASS_CANNON.  The -2 physical armor is native 'armor' resistances on the mutation.",
+    "condition": "ALWAYS",
+    "values": [ { "value": "SPEED", "multiply": 0.2 } ]
+  },
+  {
+    "type": "enchantment",
+    "id": "rpg_ench_juggernaut",
+    "//": "Ported from BN rpg_system RPG_TRAIT_JUGGERNAUT.  The +8 physical armor is native 'armor' resistances on the mutation.",
+    "condition": "ALWAYS",
+    "values": [
+      { "value": "CARRY_WEIGHT", "multiply": 1.0 },
+      { "value": "MOVE_COST", "multiply": 0.3 },
+      { "value": "SPEED", "multiply": -0.15 }
+    ]
+  },
+  {
+    "type": "enchantment",
+    "id": "rpg_ench_arcane_battery",
+    "//": "Ported from BN rpg_system RPG_TRAIT_ARCANE_BATTERY.",
+    "condition": "ALWAYS",
+    "values": [ { "value": "MAX_MANA", "add": 5000 }, { "value": "REGEN_MANA", "multiply": -0.5 } ]
+  },
+  {
+    "type": "enchantment",
+    "id": "rpg_ench_iron_fists",
+    "//": "Ported from BN rpg_system RPG_TRAIT_IRON_FISTS.  Only applies with empty hands.",
+    "condition": { "not": "u_has_weapon" },
+    "melee_damage_bonus": [
+      { "type": "bash", "add": 6 },
+      { "type": "cut", "add": 4 },
+      { "type": "stab", "add": 3 }
+    ]
+  },
+  {
+    "type": "enchantment",
+    "id": "rpg_ench_efficient_metabolism",
+    "//": "Ported from BN rpg_system RPG_TRAIT_EFFICIENT_METABOLISM.",
+    "condition": "ALWAYS",
+    "values": [ { "value": "METABOLISM", "multiply": -0.4 }, { "value": "SLEEPINESS", "multiply": -0.3 } ]
+  },
+  {
+    "type": "enchantment",
+    "id": "rpg_ench_combat_reflexes",
+    "//": "Ported from BN rpg_system RPG_TRAIT_COMBAT_REFLEXES.  dodge_modifier 3 scaled down to the core DODGE_CHANCE range.",
+    "condition": "ALWAYS",
+    "values": [ { "value": "DODGE_CHANCE", "add": 2 } ]
+  },
+  {
+    "type": "enchantment",
+    "id": "rpg_ench_trait_acrobat",
+    "//": "Ported from BN rpg_system RPG_TRAIT_ACROBAT.  falling_damage_multiplier 0.05 becomes a -95% FALL_DAMAGE multiplier.",
+    "condition": "ALWAYS",
+    "values": [ { "value": "FALL_DAMAGE", "multiply": -0.95 }, { "value": "DODGE_CHANCE", "add": 1 } ]
+  },
+  {
+    "type": "enchantment",
+    "id": "rpg_ench_tireless_worker",
+    "//": "Ported from BN rpg_system RPG_TRAIT_TIRELESS_WORKER.  SLEEPINESS_REGEN is multiplied against a base of 1.",
+    "condition": "ALWAYS",
+    "values": [ { "value": "SLEEPINESS", "multiply": -0.5 }, { "value": "SLEEPINESS_REGEN", "multiply": 0.8 } ]
+  },
+  {
+    "type": "enchantment",
+    "id": "rpg_ench_rapid_metabolism",
+    "//": "Ported from BN rpg_system RPG_TRAIT_RAPID_METABOLISM.  STAMINA_REGEN_MOD is added to a base multiplier of 1, so 1.0 doubles stamina recovery.",
+    "condition": "ALWAYS",
+    "values": [ { "value": "STAMINA_REGEN_MOD", "add": 1.0 }, { "value": "METABOLISM", "multiply": 0.4 } ]
+  },
+  {
+    "type": "enchantment",
+    "id": "rpg_ench_scentless",
+    "//": "Ported from BN rpg_system RPG_TRAIT_SCENTLESS.  scent_modifier 0.1 becomes a -90% SCENT_MASK.",
+    "condition": "ALWAYS",
+    "values": [ { "value": "SCENT_MASK", "multiply": -0.9 } ]
+  },
+  {
+    "type": "enchantment",
+    "id": "rpg_ench_clotting_factor",
+    "//": "Ported from BN rpg_system RPG_TRAIT_CLOTTING_FACTOR.  bleed_resist has no direct equivalent;  a large BLEED_STOP_BONUS plus EOC_rpg_clotting_factor approximates it.",
+    "condition": "ALWAYS",
+    "values": [ { "value": "BLEED_STOP_BONUS", "add": 5 } ]
+  },
+  {
+    "type": "enchantment",
+    "id": "rpg_ench_regenerator",
+    "//": "Ported from BN rpg_system RPG_TRAIT_REGENERATOR.  mending_modifier 2.0 means twice the healing factor, i.e. +100%.",
+    "condition": "ALWAYS",
+    "values": [ { "value": "MENDING_MODIFIER", "multiply": 1.0 } ]
+  },
+  {
+    "type": "enchantment",
+    "id": "rpg_ench_master_craftsman",
+    "//": "Ported from BN rpg_system RPG_TRAIT_MASTER_CRAFTSMAN.  CRAFTING_SPEED_MULTIPLIER only covers crafting;  construction speed has no enchantment value, see the docs.",
+    "condition": "ALWAYS",
+    "values": [ { "value": "CRAFTING_SPEED_MULTIPLIER", "multiply": 0.2 } ]
+  }
+]
