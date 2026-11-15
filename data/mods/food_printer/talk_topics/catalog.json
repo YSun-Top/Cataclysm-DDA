@@ -5,7 +5,7 @@
     "dynamic_line": "生鲜原料 ·  余额 <global_val:food_printer_points> 点\n机器能耗最贵的一档： 打印按标称热量收费， 而生食回收时只按七成五折算。",
     "responses": [
       {
-        "text": "打印 · 肉块（标称 402 点/份）",
+        "text": "肉块（标称 402 点/份）",
         "effect": [
           {
             "run_eocs": "EOC_FOOD_PRINTER_PRINT",
@@ -19,21 +19,7 @@
         "topic": "FOOD_PRINTER_CATALOG_RAW"
       },
       {
-        "text": "回收 · 肉块（按实际热量结算）",
-        "effect": [
-          {
-            "run_eocs": "EOC_FOOD_PRINTER_RECYCLE",
-            "variables": {
-              "fp_id": "meat",
-              "fp_price": "402",
-              "fp_name": "肉块"
-            }
-          }
-        ],
-        "topic": "FOOD_PRINTER_CATALOG_RAW"
-      },
-      {
-        "text": "打印 · 禽肉块（标称 220 点/份）",
+        "text": "禽肉块（标称 220 点/份）",
         "effect": [
           {
             "run_eocs": "EOC_FOOD_PRINTER_PRINT",
@@ -47,21 +33,7 @@
         "topic": "FOOD_PRINTER_CATALOG_RAW"
       },
       {
-        "text": "回收 · 禽肉块（按实际热量结算）",
-        "effect": [
-          {
-            "run_eocs": "EOC_FOOD_PRINTER_RECYCLE",
-            "variables": {
-              "fp_id": "poultry",
-              "fp_price": "220",
-              "fp_name": "禽肉块"
-            }
-          }
-        ],
-        "topic": "FOOD_PRINTER_CATALOG_RAW"
-      },
-      {
-        "text": "打印 · 鱼片（标称 260 点/份）",
+        "text": "鱼片（标称 260 点/份）",
         "effect": [
           {
             "run_eocs": "EOC_FOOD_PRINTER_PRINT",
@@ -75,21 +47,7 @@
         "topic": "FOOD_PRINTER_CATALOG_RAW"
       },
       {
-        "text": "回收 · 鱼片（按实际热量结算）",
-        "effect": [
-          {
-            "run_eocs": "EOC_FOOD_PRINTER_RECYCLE",
-            "variables": {
-              "fp_id": "fish",
-              "fp_price": "260",
-              "fp_name": "鱼片"
-            }
-          }
-        ],
-        "topic": "FOOD_PRINTER_CATALOG_RAW"
-      },
-      {
-        "text": "打印 · 鸡蛋（标称 71 点/份）",
+        "text": "鸡蛋（标称 71 点/份）",
         "effect": [
           {
             "run_eocs": "EOC_FOOD_PRINTER_PRINT",
@@ -103,21 +61,7 @@
         "topic": "FOOD_PRINTER_CATALOG_RAW"
       },
       {
-        "text": "回收 · 鸡蛋（按实际热量结算）",
-        "effect": [
-          {
-            "run_eocs": "EOC_FOOD_PRINTER_RECYCLE",
-            "variables": {
-              "fp_id": "egg_chicken",
-              "fp_price": "71",
-              "fp_name": "鸡蛋"
-            }
-          }
-        ],
-        "topic": "FOOD_PRINTER_CATALOG_RAW"
-      },
-      {
-        "text": "打印 · 马铃薯（标称 164 点/份）",
+        "text": "马铃薯（标称 164 点/份）",
         "effect": [
           {
             "run_eocs": "EOC_FOOD_PRINTER_PRINT",
@@ -131,21 +75,7 @@
         "topic": "FOOD_PRINTER_CATALOG_RAW"
       },
       {
-        "text": "回收 · 马铃薯（按实际热量结算）",
-        "effect": [
-          {
-            "run_eocs": "EOC_FOOD_PRINTER_RECYCLE",
-            "variables": {
-              "fp_id": "potato",
-              "fp_price": "164",
-              "fp_name": "马铃薯"
-            }
-          }
-        ],
-        "topic": "FOOD_PRINTER_CATALOG_RAW"
-      },
-      {
-        "text": "打印 · 玉米棒（标称 132 点/份）",
+        "text": "玉米棒（标称 132 点/份）",
         "effect": [
           {
             "run_eocs": "EOC_FOOD_PRINTER_PRINT",
@@ -159,21 +89,7 @@
         "topic": "FOOD_PRINTER_CATALOG_RAW"
       },
       {
-        "text": "回收 · 玉米棒（按实际热量结算）",
-        "effect": [
-          {
-            "run_eocs": "EOC_FOOD_PRINTER_RECYCLE",
-            "variables": {
-              "fp_id": "corn",
-              "fp_price": "132",
-              "fp_name": "玉米棒"
-            }
-          }
-        ],
-        "topic": "FOOD_PRINTER_CATALOG_RAW"
-      },
-      {
-        "text": "打印 · 面粉（标称 45 点/份）",
+        "text": "面粉（标称 45 点/份）",
         "effect": [
           {
             "run_eocs": "EOC_FOOD_PRINTER_PRINT",
@@ -187,38 +103,10 @@
         "topic": "FOOD_PRINTER_CATALOG_RAW"
       },
       {
-        "text": "回收 · 面粉（按实际热量结算）",
-        "effect": [
-          {
-            "run_eocs": "EOC_FOOD_PRINTER_RECYCLE",
-            "variables": {
-              "fp_id": "flour",
-              "fp_price": "45",
-              "fp_name": "面粉"
-            }
-          }
-        ],
-        "topic": "FOOD_PRINTER_CATALOG_RAW"
-      },
-      {
-        "text": "打印 · 糖（标称 19 点/份）",
+        "text": "糖（标称 19 点/份）",
         "effect": [
           {
             "run_eocs": "EOC_FOOD_PRINTER_PRINT",
-            "variables": {
-              "fp_id": "sugar",
-              "fp_price": "19",
-              "fp_name": "糖"
-            }
-          }
-        ],
-        "topic": "FOOD_PRINTER_CATALOG_RAW"
-      },
-      {
-        "text": "回收 · 糖（按实际热量结算）",
-        "effect": [
-          {
-            "run_eocs": "EOC_FOOD_PRINTER_RECYCLE",
             "variables": {
               "fp_id": "sugar",
               "fp_price": "19",
@@ -244,7 +132,7 @@
     "dynamic_line": "熟食主菜 ·  余额 <global_val:food_printer_points> 点\n已经做熟的菜式， 打印出来就能直接吃。",
     "responses": [
       {
-        "text": "打印 · 熟肉块（标称 402 点/份）",
+        "text": "熟肉块（标称 402 点/份）",
         "effect": [
           {
             "run_eocs": "EOC_FOOD_PRINTER_PRINT",
@@ -258,21 +146,7 @@
         "topic": "FOOD_PRINTER_CATALOG_MAINS"
       },
       {
-        "text": "回收 · 熟肉块（按实际热量结算）",
-        "effect": [
-          {
-            "run_eocs": "EOC_FOOD_PRINTER_RECYCLE",
-            "variables": {
-              "fp_id": "meat_cooked",
-              "fp_price": "402",
-              "fp_name": "熟肉块"
-            }
-          }
-        ],
-        "topic": "FOOD_PRINTER_CATALOG_MAINS"
-      },
-      {
-        "text": "打印 · 熟鱼片（标称 260 点/份）",
+        "text": "熟鱼片（标称 260 点/份）",
         "effect": [
           {
             "run_eocs": "EOC_FOOD_PRINTER_PRINT",
@@ -286,21 +160,7 @@
         "topic": "FOOD_PRINTER_CATALOG_MAINS"
       },
       {
-        "text": "回收 · 熟鱼片（按实际热量结算）",
-        "effect": [
-          {
-            "run_eocs": "EOC_FOOD_PRINTER_RECYCLE",
-            "variables": {
-              "fp_id": "fish_cooked",
-              "fp_price": "260",
-              "fp_name": "熟鱼片"
-            }
-          }
-        ],
-        "topic": "FOOD_PRINTER_CATALOG_MAINS"
-      },
-      {
-        "text": "打印 · 炸鸡（标称 440 点/份）",
+        "text": "炸鸡（标称 440 点/份）",
         "effect": [
           {
             "run_eocs": "EOC_FOOD_PRINTER_PRINT",
@@ -314,21 +174,7 @@
         "topic": "FOOD_PRINTER_CATALOG_MAINS"
       },
       {
-        "text": "回收 · 炸鸡（按实际热量结算）",
-        "effect": [
-          {
-            "run_eocs": "EOC_FOOD_PRINTER_RECYCLE",
-            "variables": {
-              "fp_id": "chicken_fried",
-              "fp_price": "440",
-              "fp_name": "炸鸡"
-            }
-          }
-        ],
-        "topic": "FOOD_PRINTER_CATALOG_MAINS"
-      },
-      {
-        "text": "打印 · 熏香肠（标称 474 点/份）",
+        "text": "熏香肠（标称 474 点/份）",
         "effect": [
           {
             "run_eocs": "EOC_FOOD_PRINTER_PRINT",
@@ -342,21 +188,7 @@
         "topic": "FOOD_PRINTER_CATALOG_MAINS"
       },
       {
-        "text": "回收 · 熏香肠（按实际热量结算）",
-        "effect": [
-          {
-            "run_eocs": "EOC_FOOD_PRINTER_RECYCLE",
-            "variables": {
-              "fp_id": "sausage",
-              "fp_price": "474",
-              "fp_name": "熏香肠"
-            }
-          }
-        ],
-        "topic": "FOOD_PRINTER_CATALOG_MAINS"
-      },
-      {
-        "text": "打印 · 培根（标称 398 点/份）",
+        "text": "培根（标称 398 点/份）",
         "effect": [
           {
             "run_eocs": "EOC_FOOD_PRINTER_PRINT",
@@ -370,21 +202,7 @@
         "topic": "FOOD_PRINTER_CATALOG_MAINS"
       },
       {
-        "text": "回收 · 培根（按实际热量结算）",
-        "effect": [
-          {
-            "run_eocs": "EOC_FOOD_PRINTER_RECYCLE",
-            "variables": {
-              "fp_id": "bacon",
-              "fp_price": "398",
-              "fp_name": "培根"
-            }
-          }
-        ],
-        "topic": "FOOD_PRINTER_CATALOG_MAINS"
-      },
-      {
-        "text": "打印 · 辣肉酱（标称 299 点/份）",
+        "text": "辣肉酱（标称 299 点/份）",
         "effect": [
           {
             "run_eocs": "EOC_FOOD_PRINTER_PRINT",
@@ -398,21 +216,7 @@
         "topic": "FOOD_PRINTER_CATALOG_MAINS"
       },
       {
-        "text": "回收 · 辣肉酱（按实际热量结算）",
-        "effect": [
-          {
-            "run_eocs": "EOC_FOOD_PRINTER_RECYCLE",
-            "variables": {
-              "fp_id": "chili",
-              "fp_price": "299",
-              "fp_name": "辣肉酱"
-            }
-          }
-        ],
-        "topic": "FOOD_PRINTER_CATALOG_MAINS"
-      },
-      {
-        "text": "打印 · 芝士通心粉（标称 397 点/份）",
+        "text": "芝士通心粉（标称 397 点/份）",
         "effect": [
           {
             "run_eocs": "EOC_FOOD_PRINTER_PRINT",
@@ -426,38 +230,10 @@
         "topic": "FOOD_PRINTER_CATALOG_MAINS"
       },
       {
-        "text": "回收 · 芝士通心粉（按实际热量结算）",
-        "effect": [
-          {
-            "run_eocs": "EOC_FOOD_PRINTER_RECYCLE",
-            "variables": {
-              "fp_id": "macaroni_cooked",
-              "fp_price": "397",
-              "fp_name": "芝士通心粉"
-            }
-          }
-        ],
-        "topic": "FOOD_PRINTER_CATALOG_MAINS"
-      },
-      {
-        "text": "打印 · 熟米饭（标称 260 点/份）",
+        "text": "熟米饭（标称 260 点/份）",
         "effect": [
           {
             "run_eocs": "EOC_FOOD_PRINTER_PRINT",
-            "variables": {
-              "fp_id": "rice_cooked",
-              "fp_price": "260",
-              "fp_name": "熟米饭"
-            }
-          }
-        ],
-        "topic": "FOOD_PRINTER_CATALOG_MAINS"
-      },
-      {
-        "text": "回收 · 熟米饭（按实际热量结算）",
-        "effect": [
-          {
-            "run_eocs": "EOC_FOOD_PRINTER_RECYCLE",
             "variables": {
               "fp_id": "rice_cooked",
               "fp_price": "260",
@@ -483,7 +259,7 @@
     "dynamic_line": "快餐速食 ·  余额 <global_val:food_printer_points> 点\n包装食品的味道， 但胜在快。",
     "responses": [
       {
-        "text": "打印 · 汉堡包（标称 258 点/份）",
+        "text": "汉堡包（标称 258 点/份）",
         "effect": [
           {
             "run_eocs": "EOC_FOOD_PRINTER_PRINT",
@@ -497,21 +273,7 @@
         "topic": "FOOD_PRINTER_CATALOG_FAST"
       },
       {
-        "text": "回收 · 汉堡包（按实际热量结算）",
-        "effect": [
-          {
-            "run_eocs": "EOC_FOOD_PRINTER_RECYCLE",
-            "variables": {
-              "fp_id": "hamburger",
-              "fp_price": "258",
-              "fp_name": "汉堡包"
-            }
-          }
-        ],
-        "topic": "FOOD_PRINTER_CATALOG_FAST"
-      },
-      {
-        "text": "打印 · 芝士汉堡（标称 380 点/份）",
+        "text": "芝士汉堡（标称 380 点/份）",
         "effect": [
           {
             "run_eocs": "EOC_FOOD_PRINTER_PRINT",
@@ -525,21 +287,7 @@
         "topic": "FOOD_PRINTER_CATALOG_FAST"
       },
       {
-        "text": "回收 · 芝士汉堡（按实际热量结算）",
-        "effect": [
-          {
-            "run_eocs": "EOC_FOOD_PRINTER_RECYCLE",
-            "variables": {
-              "fp_id": "cheeseburger",
-              "fp_price": "380",
-              "fp_name": "芝士汉堡"
-            }
-          }
-        ],
-        "topic": "FOOD_PRINTER_CATALOG_FAST"
-      },
-      {
-        "text": "打印 · 肉三明治（标称 433 点/份）",
+        "text": "肉三明治（标称 433 点/份）",
         "effect": [
           {
             "run_eocs": "EOC_FOOD_PRINTER_PRINT",
@@ -553,21 +301,7 @@
         "topic": "FOOD_PRINTER_CATALOG_FAST"
       },
       {
-        "text": "回收 · 肉三明治（按实际热量结算）",
-        "effect": [
-          {
-            "run_eocs": "EOC_FOOD_PRINTER_RECYCLE",
-            "variables": {
-              "fp_id": "sandwich_t",
-              "fp_price": "433",
-              "fp_name": "肉三明治"
-            }
-          }
-        ],
-        "topic": "FOOD_PRINTER_CATALOG_FAST"
-      },
-      {
-        "text": "打印 · 超级披萨（标称 641 点/份）",
+        "text": "超级披萨（标称 641 点/份）",
         "effect": [
           {
             "run_eocs": "EOC_FOOD_PRINTER_PRINT",
@@ -581,21 +315,7 @@
         "topic": "FOOD_PRINTER_CATALOG_FAST"
       },
       {
-        "text": "回收 · 超级披萨（按实际热量结算）",
-        "effect": [
-          {
-            "run_eocs": "EOC_FOOD_PRINTER_RECYCLE",
-            "variables": {
-              "fp_id": "pizza_supreme",
-              "fp_price": "641",
-              "fp_name": "超级披萨"
-            }
-          }
-        ],
-        "topic": "FOOD_PRINTER_CATALOG_FAST"
-      },
-      {
-        "text": "打印 · 蔬菜披萨（标称 391 点/份）",
+        "text": "蔬菜披萨（标称 391 点/份）",
         "effect": [
           {
             "run_eocs": "EOC_FOOD_PRINTER_PRINT",
@@ -609,21 +329,7 @@
         "topic": "FOOD_PRINTER_CATALOG_FAST"
       },
       {
-        "text": "回收 · 蔬菜披萨（按实际热量结算）",
-        "effect": [
-          {
-            "run_eocs": "EOC_FOOD_PRINTER_RECYCLE",
-            "variables": {
-              "fp_id": "pizza_veggy",
-              "fp_price": "391",
-              "fp_name": "蔬菜披萨"
-            }
-          }
-        ],
-        "topic": "FOOD_PRINTER_CATALOG_FAST"
-      },
-      {
-        "text": "打印 · 薯条（标称 229 点/份）",
+        "text": "薯条（标称 229 点/份）",
         "effect": [
           {
             "run_eocs": "EOC_FOOD_PRINTER_PRINT",
@@ -637,21 +343,7 @@
         "topic": "FOOD_PRINTER_CATALOG_FAST"
       },
       {
-        "text": "回收 · 薯条（按实际热量结算）",
-        "effect": [
-          {
-            "run_eocs": "EOC_FOOD_PRINTER_RECYCLE",
-            "variables": {
-              "fp_id": "fries",
-              "fp_price": "229",
-              "fp_name": "薯条"
-            }
-          }
-        ],
-        "topic": "FOOD_PRINTER_CATALOG_FAST"
-      },
-      {
-        "text": "打印 · 墨西哥卷饼（标称 210 点/份）",
+        "text": "墨西哥卷饼（标称 210 点/份）",
         "effect": [
           {
             "run_eocs": "EOC_FOOD_PRINTER_PRINT",
@@ -665,38 +357,10 @@
         "topic": "FOOD_PRINTER_CATALOG_FAST"
       },
       {
-        "text": "回收 · 墨西哥卷饼（按实际热量结算）",
-        "effect": [
-          {
-            "run_eocs": "EOC_FOOD_PRINTER_RECYCLE",
-            "variables": {
-              "fp_id": "taco",
-              "fp_price": "210",
-              "fp_name": "墨西哥卷饼"
-            }
-          }
-        ],
-        "topic": "FOOD_PRINTER_CATALOG_FAST"
-      },
-      {
-        "text": "打印 · 速食面（标称 356 点/份）",
+        "text": "速食面（标称 356 点/份）",
         "effect": [
           {
             "run_eocs": "EOC_FOOD_PRINTER_PRINT",
-            "variables": {
-              "fp_id": "noodles_fast",
-              "fp_price": "356",
-              "fp_name": "速食面"
-            }
-          }
-        ],
-        "topic": "FOOD_PRINTER_CATALOG_FAST"
-      },
-      {
-        "text": "回收 · 速食面（按实际热量结算）",
-        "effect": [
-          {
-            "run_eocs": "EOC_FOOD_PRINTER_RECYCLE",
             "variables": {
               "fp_id": "noodles_fast",
               "fp_price": "356",
@@ -722,7 +386,7 @@
     "dynamic_line": "果蔬 ·  余额 <global_val:food_printer_points> 点\n打印出来的是新鲜果蔬， 会慢慢腐坏； 腐坏之后回收只按剩余热量折价。",
     "responses": [
       {
-        "text": "打印 · 苹果（标称 94 点/份）",
+        "text": "苹果（标称 94 点/份）",
         "effect": [
           {
             "run_eocs": "EOC_FOOD_PRINTER_PRINT",
@@ -736,21 +400,7 @@
         "topic": "FOOD_PRINTER_CATALOG_PRODUCE"
       },
       {
-        "text": "回收 · 苹果（按实际热量结算）",
-        "effect": [
-          {
-            "run_eocs": "EOC_FOOD_PRINTER_RECYCLE",
-            "variables": {
-              "fp_id": "apple",
-              "fp_price": "94",
-              "fp_name": "苹果"
-            }
-          }
-        ],
-        "topic": "FOOD_PRINTER_CATALOG_PRODUCE"
-      },
-      {
-        "text": "打印 · 香蕉（标称 105 点/份）",
+        "text": "香蕉（标称 105 点/份）",
         "effect": [
           {
             "run_eocs": "EOC_FOOD_PRINTER_PRINT",
@@ -764,21 +414,7 @@
         "topic": "FOOD_PRINTER_CATALOG_PRODUCE"
       },
       {
-        "text": "回收 · 香蕉（按实际热量结算）",
-        "effect": [
-          {
-            "run_eocs": "EOC_FOOD_PRINTER_RECYCLE",
-            "variables": {
-              "fp_id": "banana",
-              "fp_price": "105",
-              "fp_name": "香蕉"
-            }
-          }
-        ],
-        "topic": "FOOD_PRINTER_CATALOG_PRODUCE"
-      },
-      {
-        "text": "打印 · 橙子（标称 131 点/份）",
+        "text": "橙子（标称 131 点/份）",
         "effect": [
           {
             "run_eocs": "EOC_FOOD_PRINTER_PRINT",
@@ -792,21 +428,7 @@
         "topic": "FOOD_PRINTER_CATALOG_PRODUCE"
       },
       {
-        "text": "回收 · 橙子（按实际热量结算）",
-        "effect": [
-          {
-            "run_eocs": "EOC_FOOD_PRINTER_RECYCLE",
-            "variables": {
-              "fp_id": "orange",
-              "fp_price": "131",
-              "fp_name": "橙子"
-            }
-          }
-        ],
-        "topic": "FOOD_PRINTER_CATALOG_PRODUCE"
-      },
-      {
-        "text": "打印 · 一把葡萄（标称 104 点/份）",
+        "text": "一把葡萄（标称 104 点/份）",
         "effect": [
           {
             "run_eocs": "EOC_FOOD_PRINTER_PRINT",
@@ -820,21 +442,7 @@
         "topic": "FOOD_PRINTER_CATALOG_PRODUCE"
       },
       {
-        "text": "回收 · 一把葡萄（按实际热量结算）",
-        "effect": [
-          {
-            "run_eocs": "EOC_FOOD_PRINTER_RECYCLE",
-            "variables": {
-              "fp_id": "grapes",
-              "fp_price": "104",
-              "fp_name": "一把葡萄"
-            }
-          }
-        ],
-        "topic": "FOOD_PRINTER_CATALOG_PRODUCE"
-      },
-      {
-        "text": "打印 · 哈密瓜（标称 187 点/份）",
+        "text": "哈密瓜（标称 187 点/份）",
         "effect": [
           {
             "run_eocs": "EOC_FOOD_PRINTER_PRINT",
@@ -848,21 +456,7 @@
         "topic": "FOOD_PRINTER_CATALOG_PRODUCE"
       },
       {
-        "text": "回收 · 哈密瓜（按实际热量结算）",
-        "effect": [
-          {
-            "run_eocs": "EOC_FOOD_PRINTER_RECYCLE",
-            "variables": {
-              "fp_id": "melon",
-              "fp_price": "187",
-              "fp_name": "哈密瓜"
-            }
-          }
-        ],
-        "topic": "FOOD_PRINTER_CATALOG_PRODUCE"
-      },
-      {
-        "text": "打印 · 番茄（标称 22 点/份）",
+        "text": "番茄（标称 22 点/份）",
         "effect": [
           {
             "run_eocs": "EOC_FOOD_PRINTER_PRINT",
@@ -876,21 +470,7 @@
         "topic": "FOOD_PRINTER_CATALOG_PRODUCE"
       },
       {
-        "text": "回收 · 番茄（按实际热量结算）",
-        "effect": [
-          {
-            "run_eocs": "EOC_FOOD_PRINTER_RECYCLE",
-            "variables": {
-              "fp_id": "tomato",
-              "fp_price": "22",
-              "fp_name": "番茄"
-            }
-          }
-        ],
-        "topic": "FOOD_PRINTER_CATALOG_PRODUCE"
-      },
-      {
-        "text": "打印 · 西兰花（标称 51 点/份）",
+        "text": "西兰花（标称 51 点/份）",
         "effect": [
           {
             "run_eocs": "EOC_FOOD_PRINTER_PRINT",
@@ -904,38 +484,10 @@
         "topic": "FOOD_PRINTER_CATALOG_PRODUCE"
       },
       {
-        "text": "回收 · 西兰花（按实际热量结算）",
-        "effect": [
-          {
-            "run_eocs": "EOC_FOOD_PRINTER_RECYCLE",
-            "variables": {
-              "fp_id": "broccoli",
-              "fp_price": "51",
-              "fp_name": "西兰花"
-            }
-          }
-        ],
-        "topic": "FOOD_PRINTER_CATALOG_PRODUCE"
-      },
-      {
-        "text": "打印 · 胡萝卜（标称 30 点/份）",
+        "text": "胡萝卜（标称 30 点/份）",
         "effect": [
           {
             "run_eocs": "EOC_FOOD_PRINTER_PRINT",
-            "variables": {
-              "fp_id": "carrot",
-              "fp_price": "30",
-              "fp_name": "胡萝卜"
-            }
-          }
-        ],
-        "topic": "FOOD_PRINTER_CATALOG_PRODUCE"
-      },
-      {
-        "text": "回收 · 胡萝卜（按实际热量结算）",
-        "effect": [
-          {
-            "run_eocs": "EOC_FOOD_PRINTER_RECYCLE",
             "variables": {
               "fp_id": "carrot",
               "fp_price": "30",
@@ -961,7 +513,7 @@
     "dynamic_line": "谷物烘焙 ·  余额 <global_val:food_printer_points> 点\n主食类， 管饱。",
     "responses": [
       {
-        "text": "打印 · 面包（标称 77 点/份）",
+        "text": "面包（标称 77 点/份）",
         "effect": [
           {
             "run_eocs": "EOC_FOOD_PRINTER_PRINT",
@@ -975,21 +527,7 @@
         "topic": "FOOD_PRINTER_CATALOG_BAKERY"
       },
       {
-        "text": "回收 · 面包（按实际热量结算）",
-        "effect": [
-          {
-            "run_eocs": "EOC_FOOD_PRINTER_RECYCLE",
-            "variables": {
-              "fp_id": "bread",
-              "fp_price": "77",
-              "fp_name": "面包"
-            }
-          }
-        ],
-        "topic": "FOOD_PRINTER_CATALOG_BAKERY"
-      },
-      {
-        "text": "打印 · 吐司（标称 77 点/份）",
+        "text": "吐司（标称 77 点/份）",
         "effect": [
           {
             "run_eocs": "EOC_FOOD_PRINTER_PRINT",
@@ -1003,21 +541,7 @@
         "topic": "FOOD_PRINTER_CATALOG_BAKERY"
       },
       {
-        "text": "回收 · 吐司（按实际热量结算）",
-        "effect": [
-          {
-            "run_eocs": "EOC_FOOD_PRINTER_RECYCLE",
-            "variables": {
-              "fp_id": "toast",
-              "fp_price": "77",
-              "fp_name": "吐司"
-            }
-          }
-        ],
-        "topic": "FOOD_PRINTER_CATALOG_BAKERY"
-      },
-      {
-        "text": "打印 · 玉米面包（标称 198 点/份）",
+        "text": "玉米面包（标称 198 点/份）",
         "effect": [
           {
             "run_eocs": "EOC_FOOD_PRINTER_PRINT",
@@ -1031,21 +555,7 @@
         "topic": "FOOD_PRINTER_CATALOG_BAKERY"
       },
       {
-        "text": "回收 · 玉米面包（按实际热量结算）",
-        "effect": [
-          {
-            "run_eocs": "EOC_FOOD_PRINTER_RECYCLE",
-            "variables": {
-              "fp_id": "cornbread",
-              "fp_price": "198",
-              "fp_name": "玉米面包"
-            }
-          }
-        ],
-        "topic": "FOOD_PRINTER_CATALOG_BAKERY"
-      },
-      {
-        "text": "打印 · 椒盐脆饼（标称 237 点/份）",
+        "text": "椒盐脆饼（标称 237 点/份）",
         "effect": [
           {
             "run_eocs": "EOC_FOOD_PRINTER_PRINT",
@@ -1059,21 +569,7 @@
         "topic": "FOOD_PRINTER_CATALOG_BAKERY"
       },
       {
-        "text": "回收 · 椒盐脆饼（按实际热量结算）",
-        "effect": [
-          {
-            "run_eocs": "EOC_FOOD_PRINTER_RECYCLE",
-            "variables": {
-              "fp_id": "pretzels",
-              "fp_price": "237",
-              "fp_name": "椒盐脆饼"
-            }
-          }
-        ],
-        "topic": "FOOD_PRINTER_CATALOG_BAKERY"
-      },
-      {
-        "text": "打印 · 甜麦片（标称 145 点/份）",
+        "text": "甜麦片（标称 145 点/份）",
         "effect": [
           {
             "run_eocs": "EOC_FOOD_PRINTER_PRINT",
@@ -1087,21 +583,7 @@
         "topic": "FOOD_PRINTER_CATALOG_BAKERY"
       },
       {
-        "text": "回收 · 甜麦片（按实际热量结算）",
-        "effect": [
-          {
-            "run_eocs": "EOC_FOOD_PRINTER_RECYCLE",
-            "variables": {
-              "fp_id": "cereal",
-              "fp_price": "145",
-              "fp_name": "甜麦片"
-            }
-          }
-        ],
-        "topic": "FOOD_PRINTER_CATALOG_BAKERY"
-      },
-      {
-        "text": "打印 · 燕麦粥（标称 131 点/份）",
+        "text": "燕麦粥（标称 131 点/份）",
         "effect": [
           {
             "run_eocs": "EOC_FOOD_PRINTER_PRINT",
@@ -1115,21 +597,7 @@
         "topic": "FOOD_PRINTER_CATALOG_BAKERY"
       },
       {
-        "text": "回收 · 燕麦粥（按实际热量结算）",
-        "effect": [
-          {
-            "run_eocs": "EOC_FOOD_PRINTER_RECYCLE",
-            "variables": {
-              "fp_id": "oatmeal",
-              "fp_price": "131",
-              "fp_name": "燕麦粥"
-            }
-          }
-        ],
-        "topic": "FOOD_PRINTER_CATALOG_BAKERY"
-      },
-      {
-        "text": "打印 · 薄烤饼（标称 121 点/份）",
+        "text": "薄烤饼（标称 121 点/份）",
         "effect": [
           {
             "run_eocs": "EOC_FOOD_PRINTER_PRINT",
@@ -1143,38 +611,10 @@
         "topic": "FOOD_PRINTER_CATALOG_BAKERY"
       },
       {
-        "text": "回收 · 薄烤饼（按实际热量结算）",
-        "effect": [
-          {
-            "run_eocs": "EOC_FOOD_PRINTER_RECYCLE",
-            "variables": {
-              "fp_id": "pancakes",
-              "fp_price": "121",
-              "fp_name": "薄烤饼"
-            }
-          }
-        ],
-        "topic": "FOOD_PRINTER_CATALOG_BAKERY"
-      },
-      {
-        "text": "打印 · 华夫饼（标称 458 点/份）",
+        "text": "华夫饼（标称 458 点/份）",
         "effect": [
           {
             "run_eocs": "EOC_FOOD_PRINTER_PRINT",
-            "variables": {
-              "fp_id": "waffles",
-              "fp_price": "458",
-              "fp_name": "华夫饼"
-            }
-          }
-        ],
-        "topic": "FOOD_PRINTER_CATALOG_BAKERY"
-      },
-      {
-        "text": "回收 · 华夫饼（按实际热量结算）",
-        "effect": [
-          {
-            "run_eocs": "EOC_FOOD_PRINTER_RECYCLE",
             "variables": {
               "fp_id": "waffles",
               "fp_price": "458",
@@ -1197,10 +637,10 @@
   {
     "type": "talk_topic",
     "id": "FOOD_PRINTER_CATALOG_DRINKS",
-    "dynamic_line": "饮品 ·  余额 <global_val:food_printer_points> 点\n液体按份堆叠， 回收时整堆一起结算。",
+    "dynamic_line": "饮品 ·  余额 <global_val:food_printer_points> 点\n液体按份堆叠。",
     "responses": [
       {
-        "text": "打印 · 牛奶（标称 132 点/份）",
+        "text": "牛奶（标称 132 点/份）",
         "effect": [
           {
             "run_eocs": "EOC_FOOD_PRINTER_PRINT",
@@ -1214,21 +654,7 @@
         "topic": "FOOD_PRINTER_CATALOG_DRINKS"
       },
       {
-        "text": "回收 · 牛奶（按实际热量结算）",
-        "effect": [
-          {
-            "run_eocs": "EOC_FOOD_PRINTER_RECYCLE",
-            "variables": {
-              "fp_id": "milk",
-              "fp_price": "132",
-              "fp_name": "牛奶"
-            }
-          }
-        ],
-        "topic": "FOOD_PRINTER_CATALOG_DRINKS"
-      },
-      {
-        "text": "打印 · 果汁（标称 32 点/份）",
+        "text": "果汁（标称 32 点/份）",
         "effect": [
           {
             "run_eocs": "EOC_FOOD_PRINTER_PRINT",
@@ -1242,21 +668,7 @@
         "topic": "FOOD_PRINTER_CATALOG_DRINKS"
       },
       {
-        "text": "回收 · 果汁（按实际热量结算）",
-        "effect": [
-          {
-            "run_eocs": "EOC_FOOD_PRINTER_RECYCLE",
-            "variables": {
-              "fp_id": "juice",
-              "fp_price": "32",
-              "fp_name": "果汁"
-            }
-          }
-        ],
-        "topic": "FOOD_PRINTER_CATALOG_DRINKS"
-      },
-      {
-        "text": "打印 · 橙汁（标称 117 点/份）",
+        "text": "橙汁（标称 117 点/份）",
         "effect": [
           {
             "run_eocs": "EOC_FOOD_PRINTER_PRINT",
@@ -1270,21 +682,7 @@
         "topic": "FOOD_PRINTER_CATALOG_DRINKS"
       },
       {
-        "text": "回收 · 橙汁（按实际热量结算）",
-        "effect": [
-          {
-            "run_eocs": "EOC_FOOD_PRINTER_RECYCLE",
-            "variables": {
-              "fp_id": "oj",
-              "fp_price": "117",
-              "fp_name": "橙汁"
-            }
-          }
-        ],
-        "topic": "FOOD_PRINTER_CATALOG_DRINKS"
-      },
-      {
-        "text": "打印 · 可乐（标称 98 点/份）",
+        "text": "可乐（标称 98 点/份）",
         "effect": [
           {
             "run_eocs": "EOC_FOOD_PRINTER_PRINT",
@@ -1298,21 +696,7 @@
         "topic": "FOOD_PRINTER_CATALOG_DRINKS"
       },
       {
-        "text": "回收 · 可乐（按实际热量结算）",
-        "effect": [
-          {
-            "run_eocs": "EOC_FOOD_PRINTER_RECYCLE",
-            "variables": {
-              "fp_id": "cola",
-              "fp_price": "98",
-              "fp_name": "可乐"
-            }
-          }
-        ],
-        "topic": "FOOD_PRINTER_CATALOG_DRINKS"
-      },
-      {
-        "text": "打印 · 啤酒（标称 108 点/份）",
+        "text": "啤酒（标称 108 点/份）",
         "effect": [
           {
             "run_eocs": "EOC_FOOD_PRINTER_PRINT",
@@ -1326,21 +710,7 @@
         "topic": "FOOD_PRINTER_CATALOG_DRINKS"
       },
       {
-        "text": "回收 · 啤酒（按实际热量结算）",
-        "effect": [
-          {
-            "run_eocs": "EOC_FOOD_PRINTER_RECYCLE",
-            "variables": {
-              "fp_id": "beer",
-              "fp_price": "108",
-              "fp_name": "啤酒"
-            }
-          }
-        ],
-        "topic": "FOOD_PRINTER_CATALOG_DRINKS"
-      },
-      {
-        "text": "打印 · 蛋白饮料（标称 100 点/份）",
+        "text": "蛋白饮料（标称 100 点/份）",
         "effect": [
           {
             "run_eocs": "EOC_FOOD_PRINTER_PRINT",
@@ -1354,21 +724,7 @@
         "topic": "FOOD_PRINTER_CATALOG_DRINKS"
       },
       {
-        "text": "回收 · 蛋白饮料（按实际热量结算）",
-        "effect": [
-          {
-            "run_eocs": "EOC_FOOD_PRINTER_RECYCLE",
-            "variables": {
-              "fp_id": "protein_drink",
-              "fp_price": "100",
-              "fp_name": "蛋白饮料"
-            }
-          }
-        ],
-        "topic": "FOOD_PRINTER_CATALOG_DRINKS"
-      },
-      {
-        "text": "打印 · 蛋白奶昔（标称 150 点/份）",
+        "text": "蛋白奶昔（标称 150 点/份）",
         "effect": [
           {
             "run_eocs": "EOC_FOOD_PRINTER_PRINT",
@@ -1382,38 +738,10 @@
         "topic": "FOOD_PRINTER_CATALOG_DRINKS"
       },
       {
-        "text": "回收 · 蛋白奶昔（按实际热量结算）",
-        "effect": [
-          {
-            "run_eocs": "EOC_FOOD_PRINTER_RECYCLE",
-            "variables": {
-              "fp_id": "protein_shake",
-              "fp_price": "150",
-              "fp_name": "蛋白奶昔"
-            }
-          }
-        ],
-        "topic": "FOOD_PRINTER_CATALOG_DRINKS"
-      },
-      {
-        "text": "打印 · 素菜汤（标称 16 点/份）",
+        "text": "素菜汤（标称 16 点/份）",
         "effect": [
           {
             "run_eocs": "EOC_FOOD_PRINTER_PRINT",
-            "variables": {
-              "fp_id": "broth",
-              "fp_price": "16",
-              "fp_name": "素菜汤"
-            }
-          }
-        ],
-        "topic": "FOOD_PRINTER_CATALOG_DRINKS"
-      },
-      {
-        "text": "回收 · 素菜汤（按实际热量结算）",
-        "effect": [
-          {
-            "run_eocs": "EOC_FOOD_PRINTER_RECYCLE",
             "variables": {
               "fp_id": "broth",
               "fp_price": "16",
@@ -1439,7 +767,7 @@
     "dynamic_line": "甜点与调味 ·  余额 <global_val:food_printer_points> 点\n甜蜜， 但不顶饱。",
     "responses": [
       {
-        "text": "打印 · 巧克力块（标称 220 点/份）",
+        "text": "巧克力块（标称 220 点/份）",
         "effect": [
           {
             "run_eocs": "EOC_FOOD_PRINTER_PRINT",
@@ -1453,21 +781,7 @@
         "topic": "FOOD_PRINTER_CATALOG_DESSERT"
       },
       {
-        "text": "回收 · 巧克力块（按实际热量结算）",
-        "effect": [
-          {
-            "run_eocs": "EOC_FOOD_PRINTER_RECYCLE",
-            "variables": {
-              "fp_id": "chocolate",
-              "fp_price": "220",
-              "fp_name": "巧克力块"
-            }
-          }
-        ],
-        "topic": "FOOD_PRINTER_CATALOG_DESSERT"
-      },
-      {
-        "text": "打印 · 花生糖（标称 209 点/份）",
+        "text": "花生糖（标称 209 点/份）",
         "effect": [
           {
             "run_eocs": "EOC_FOOD_PRINTER_PRINT",
@@ -1481,21 +795,7 @@
         "topic": "FOOD_PRINTER_CATALOG_DESSERT"
       },
       {
-        "text": "回收 · 花生糖（按实际热量结算）",
-        "effect": [
-          {
-            "run_eocs": "EOC_FOOD_PRINTER_RECYCLE",
-            "variables": {
-              "fp_id": "candy",
-              "fp_price": "209",
-              "fp_name": "花生糖"
-            }
-          }
-        ],
-        "topic": "FOOD_PRINTER_CATALOG_DESSERT"
-      },
-      {
-        "text": "打印 · 一份冰淇淋（标称 325 点/份）",
+        "text": "一份冰淇淋（标称 325 点/份）",
         "effect": [
           {
             "run_eocs": "EOC_FOOD_PRINTER_PRINT",
@@ -1509,21 +809,7 @@
         "topic": "FOOD_PRINTER_CATALOG_DESSERT"
       },
       {
-        "text": "回收 · 一份冰淇淋（按实际热量结算）",
-        "effect": [
-          {
-            "run_eocs": "EOC_FOOD_PRINTER_RECYCLE",
-            "variables": {
-              "fp_id": "icecream",
-              "fp_price": "325",
-              "fp_name": "一份冰淇淋"
-            }
-          }
-        ],
-        "topic": "FOOD_PRINTER_CATALOG_DESSERT"
-      },
-      {
-        "text": "打印 · 布丁（标称 302 点/份）",
+        "text": "布丁（标称 302 点/份）",
         "effect": [
           {
             "run_eocs": "EOC_FOOD_PRINTER_PRINT",
@@ -1537,21 +823,7 @@
         "topic": "FOOD_PRINTER_CATALOG_DESSERT"
       },
       {
-        "text": "回收 · 布丁（按实际热量结算）",
-        "effect": [
-          {
-            "run_eocs": "EOC_FOOD_PRINTER_RECYCLE",
-            "variables": {
-              "fp_id": "pudding",
-              "fp_price": "302",
-              "fp_name": "布丁"
-            }
-          }
-        ],
-        "topic": "FOOD_PRINTER_CATALOG_DESSERT"
-      },
-      {
-        "text": "打印 · 枫糖浆（标称 54 点/份）",
+        "text": "枫糖浆（标称 54 点/份）",
         "effect": [
           {
             "run_eocs": "EOC_FOOD_PRINTER_PRINT",
@@ -1565,21 +837,7 @@
         "topic": "FOOD_PRINTER_CATALOG_DESSERT"
       },
       {
-        "text": "回收 · 枫糖浆（按实际热量结算）",
-        "effect": [
-          {
-            "run_eocs": "EOC_FOOD_PRINTER_RECYCLE",
-            "variables": {
-              "fp_id": "syrup",
-              "fp_price": "54",
-              "fp_name": "枫糖浆"
-            }
-          }
-        ],
-        "topic": "FOOD_PRINTER_CATALOG_DESSERT"
-      },
-      {
-        "text": "打印 · 坚果酱（标称 190 点/份）",
+        "text": "坚果酱（标称 190 点/份）",
         "effect": [
           {
             "run_eocs": "EOC_FOOD_PRINTER_PRINT",
@@ -1593,21 +851,7 @@
         "topic": "FOOD_PRINTER_CATALOG_DESSERT"
       },
       {
-        "text": "回收 · 坚果酱（按实际热量结算）",
-        "effect": [
-          {
-            "run_eocs": "EOC_FOOD_PRINTER_RECYCLE",
-            "variables": {
-              "fp_id": "peanutbutter",
-              "fp_price": "190",
-              "fp_name": "坚果酱"
-            }
-          }
-        ],
-        "topic": "FOOD_PRINTER_CATALOG_DESSERT"
-      },
-      {
-        "text": "打印 · 蛋黄酱（标称 106 点/份）",
+        "text": "蛋黄酱（标称 106 点/份）",
         "effect": [
           {
             "run_eocs": "EOC_FOOD_PRINTER_PRINT",
@@ -1621,38 +865,10 @@
         "topic": "FOOD_PRINTER_CATALOG_DESSERT"
       },
       {
-        "text": "回收 · 蛋黄酱（按实际热量结算）",
-        "effect": [
-          {
-            "run_eocs": "EOC_FOOD_PRINTER_RECYCLE",
-            "variables": {
-              "fp_id": "mayonnaise",
-              "fp_price": "106",
-              "fp_name": "蛋黄酱"
-            }
-          }
-        ],
-        "topic": "FOOD_PRINTER_CATALOG_DESSERT"
-      },
-      {
-        "text": "打印 · 番茄酱（标称 14 点/份）",
+        "text": "番茄酱（标称 14 点/份）",
         "effect": [
           {
             "run_eocs": "EOC_FOOD_PRINTER_PRINT",
-            "variables": {
-              "fp_id": "ketchup",
-              "fp_price": "14",
-              "fp_name": "番茄酱"
-            }
-          }
-        ],
-        "topic": "FOOD_PRINTER_CATALOG_DESSERT"
-      },
-      {
-        "text": "回收 · 番茄酱（按实际热量结算）",
-        "effect": [
-          {
-            "run_eocs": "EOC_FOOD_PRINTER_RECYCLE",
             "variables": {
               "fp_id": "ketchup",
               "fp_price": "14",

@@ -3,7 +3,7 @@
     "type": "talk_topic",
     "id": "FOOD_PRINTER_MAIN",
     "//": "菜单入口由家具的 examine_action EoC 通过 open_dialogue 打开； 1 点 = 1 千卡。",
-    "dynamic_line": "触摸板亮了起来。\n当前热量点余额： <global_val:food_printer_points> 点（ 1 点 = 1 千卡）。\n打印按价目表的标称热量收费， 回收按食物此刻的实际可得热量结算—— 生食、 腐坏的食物只会换回更少的点， 而没有保质期的东西按全额算。\n先挑一类， 还是整堆塞进去？",
+    "dynamic_line": "触摸板亮了起来。\n当前热量点余额： <global_val:food_printer_points> 点（ 1 点 = 1 千卡）。\n打印按价目表的标称热量收费， 回收按食物此刻的实际可得热量结算—— 生食、 腐坏的食物只会换回更少的点， 而没有保质期的东西按全额算。",
     "responses": [
       { "text": "生鲜原料", "topic": "FOOD_PRINTER_CATALOG_RAW" },
       { "text": "熟食主菜", "topic": "FOOD_PRINTER_CATALOG_MAINS" },
@@ -13,7 +13,7 @@
       { "text": "饮品", "topic": "FOOD_PRINTER_CATALOG_DRINKS" },
       { "text": "甜点与调味", "topic": "FOOD_PRINTER_CATALOG_DESSERT" },
       {
-        "text": "整堆回收 · 从身上随便挑",
+        "text": "回收食物",
         "effect": [ { "run_eocs": "EOC_FOOD_PRINTER_RECYCLE_ANY" } ],
         "topic": "FOOD_PRINTER_MAIN"
       },
