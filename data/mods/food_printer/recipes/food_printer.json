@@ -1,0 +1,29 @@
+[
+  {
+    "type": "recipe",
+    "activity_level": "BRISK_EXERCISE",
+    "result": "food_printer",
+    "category": "CC_ELECTRONIC",
+    "subcategory": "CSC_ELECTRONIC_COMPONENTS",
+    "skill_used": "electronics",
+    "difficulty": 6,
+    "skills_required": [ [ "fabrication", 4 ] ],
+    "time": "90 m",
+    "autolearn": false,
+    "book_learn": [ [ "advanced_electronics", 6 ], [ "manual_electronics", 8 ] ],
+    "proficiencies": [ { "proficiency": "prof_elec_soldering" } ],
+    "qualities": [ { "id": "SCREW", "level": 1 }, { "id": "WRENCH", "level": 1 } ],
+    "using": [ [ "soldering_standard", 20 ] ],
+    "components": [
+      [ [ "sheet_metal", 6 ], [ "mc_steel_chunk", 12 ] ],
+      [ [ "motor_small", 2 ] ],
+      [ [ "amplifier", 1 ], [ "processor", 2 ] ],
+      [ [ "power_supply", 2 ], [ "laptop", 1 ] ],
+      [ [ "circuit", 4 ], [ "e_scrap", 8 ] ],
+      [ [ "cable", 12 ] ],
+      [ [ "RAM", 2 ], [ "pressure_gauge", 2 ] ],
+      [ [ "metal_tank", 1 ], [ "pipe_fittings", 6 ] ],
+      [ [ "plastic_sheet", 4 ], [ "glass_sheet", 2 ] ]
+    ]
+  }
+]

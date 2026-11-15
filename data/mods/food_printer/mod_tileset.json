@@ -1,0 +1,24 @@
+[
+  {
+    "type": "mod_tileset",
+    "//": "本 MOD 专属的贴图覆盖。为什么不直接改共享的 gfx/UltimateCataclysm/tile_config.json：mod_tileset 里 tiles-new 的 sprite 序号是『本文件内的本地序号』（从 0 起），引擎加载完主贴图包后把序号整体往后挪（见 src/cata_tiles.cpp 里 sprite_id_offset = offset），所以本覆盖自包含，不会挤占原版或其它 MOD 的格子，也不会因为上游 tile_config 行号变动而冲突。",
+    "compatibility": [ "UltimateCataclysm", "Alternative Ultica", "Chibi_Ultica", "Cuteclysm", "MshockXottoplus" ],
+    "//compatibility": "列表里填的是各贴图包 tileset.txt 中的 NAME 字段（src/mod_tileset.cpp 只做逐条字符串比对）。只有玩家当前使用的贴图包在列表中时，本覆盖才会被套用；不在列表里的贴图包会被直接跳过（仅在 debug.log 记一行 not compatible），家具回退到 looks_like 指向的 f_washer，折叠物品回退到 looks_like 指向的 food_processor，都不会报错。这里只收 32x32 基准格的方形贴图包，因为素材是按 32 格居中画的；等距贴图包（Ultica_iso、SmashButton_iso）与 48 格的 PenAndPaper 需要另调偏移量，故不列入。",
+    "//verify": "注意：--check-mods 会置 test_mode，跳过 init_interface，因此 tilecontext 为空、load_tileset() 直接返回，本文件和 PNG 都不会被读取；它只能证明本文件的 JSON 结构合法。贴图是否真的生效，只能在游戏里目视确认。",
+    "tiles-new": [
+      {
+        "file": "gfx/food_printer.png",
+        "//file": "路径相对本 MOD 目录解析（tileset_root 就是 mod 目录，见 cata_tiles.cpp: tileset_root = mts.get_base_path()），因此图放在 data/mods/food_printer/gfx/ 下即可。",
+        "//oversize": "源图为 64x64，而上述贴图包的基准格是 32x32。这里声明真实像素尺寸并向左上各偏移 16 像素，把大图居中盖在那一格上——与原版处理 large/giant 素材的写法同理。sprite_width/height 同时决定本文件的切格方式：64 宽 64 高正好把整张图切成 1 格，也就是下面 fg=0 那一个 sprite。",
+        "sprite_width": 64,
+        "sprite_height": 64,
+        "sprite_offset_x": -16,
+        "sprite_offset_y": -16,
+        "//id": "id 数组把同一张图同时绑给展开态家具 f_food_printer 与折叠态物品 food_printer：家具 id 自带 f_ 前缀，物品 id 没有，两者天然不会撞名。rotates 为 false，因为机器没有朝向变化。",
+        "tiles": [
+          { "id": [ "f_food_printer", "food_printer" ], "fg": 0, "rotates": false }
+        ]
+      }
+    ]
+  }
+]

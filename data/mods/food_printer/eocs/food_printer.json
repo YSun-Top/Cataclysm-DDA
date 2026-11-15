@@ -1,0 +1,104 @@
+[
+  {
+    "type": "effect_on_condition",
+    "id": "EOC_FOOD_PRINTER_EXAMINE",
+    "//": "第一次读取未定义的全局变量会得到空字符串， 所以先把热量点池自增 0， 强制它在世界变量里落地成一个数字。",
+    "effect": [
+      { "math": [ "food_printer_points = food_printer_points + 0" ] },
+      { "open_dialogue": { "topic": "FOOD_PRINTER_MAIN" } }
+    ]
+  },
+  {
+    "type": "effect_on_condition",
+    "id": "EOC_FOOD_PRINTER_PRINT",
+    "//:1": "打印按价目表里硬编码的标称热量收费， 回收按 n_calories() 的实际可得热量结算。 标称值恒大于等于实际值， 因此打印再回收只会亏点， 不会凭空造点。",
+    "condition": { "expects_vars": [ "fp_id", "fp_price", "fp_name" ] },
+    "effect": [
+      { "math": [ "_fp_n = num_input( '打印几份？ （输入 0 取消）', 0 )" ] },
+      { "if": { "math": [ "_fp_n <= 0" ] },
+        "then": { "u_message": "你松开了触摸板， 打印任务已取消。" },
+        "else": [
+          { "math": [ "_fp_total = _fp_n * _fp_price" ] },
+          { "if": { "math": [ "food_printer_points < _fp_total" ] },
+            "then": { "u_message": "热量点不足： 这次需要 <context_val:fp_total> 点， 余额只有 <global_val:food_printer_points> 点。 先去投料口塞进点吃的。", "type": "bad" },
+            "else": [
+              { "math": [ "food_printer_points -= _fp_total" ] },
+              { "u_spawn_item": { "context_val": "fp_id" }, "count": { "context_val": "fp_n" }, "suppress_message": true },
+              { "u_message": "重建喷嘴嗡鸣了一阵， 把 <context_val:fp_n> 份<context_val:fp_name>推了出来。 花费 <context_val:fp_total> 点， 余额 <global_val:food_printer_points> 点。", "type": "good" }
+            ] }
+        ] }
+    ]
+  },
+  {
+    "type": "effect_on_condition",
+    "id": "EOC_FOOD_PRINTER_RECYCLE",
+    "//:1": "n_calories() 返回的是所选实例的每份实际可得热量： 生食 RAW 打七五折， 腐坏按腐坏程度线性折价， 没有保质期的食物 get_relative_rot() 为 0 因此按全额结算。",
+    "//:2": "先用 u_item_count 的前后差值算出这一堆实际有几份， 再按份数结算， 这样整堆回收液体饮料也不会被少算； 因为销毁的就是计价的那一件实例， 也无法拿新鲜的报价、腐坏的抵账。",
+    "condition": { "expects_vars": [ "fp_id", "fp_name" ] },
+    "effect": [
+      {
+        "u_run_inv_eocs": "manual",
+        "title": "选择要投入打印机的食物",
+        "search_data": [ { "id": { "context_val": "fp_id" } } ],
+        "false_eocs": [
+          {
+            "id": "EOC_FOOD_PRINTER_RECYCLE_NONE",
+            "effect": { "u_message": "你身上没有那种食物， 投料口空转了两下。", "type": "bad" }
+          }
+        ],
+        "true_eocs": [
+          {
+            "id": "EOC_FOOD_PRINTER_RECYCLE_ONE",
+            "effect": [
+              { "math": [ "_fp_unit = n_calories()" ] },
+              { "if": { "math": [ "_fp_unit <= 0" ] },
+                "then": { "u_message": "那份<context_val:fp_name>已经榨不出任何热量， 被机器原样吐了回来。", "type": "bad" },
+                "else": [
+                  { "math": [ "_fp_before = u_item_count( _fp_id )" ] },
+                  "npc_die",
+                  { "math": [ "_fp_after = u_item_count( _fp_id )" ] },
+                  { "math": [ "_fp_units = clamp( _fp_before - _fp_after, 1, 1000 )" ] },
+                  { "math": [ "_fp_gain = _fp_unit * _fp_units" ] },
+                  { "math": [ "food_printer_points += _fp_gain" ] },
+                  { "u_message": "绞龙抽干了 <context_val:fp_units> 份<context_val:fp_name>， 每份 <context_val:fp_unit> 点， 共 +<context_val:fp_gain> 点， 余额 <global_val:food_printer_points> 点。", "type": "good" }
+                ] }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "type": "effect_on_condition",
+    "id": "EOC_FOOD_PRINTER_RECYCLE_ANY",
+    "//": "整堆回收： 不限种类， 凡是算得出热量的有机物都能投。 每个实例按自己的一份实际热量计价后销毁， 因此成堆计费的液体饮料只会被低估； 想卖满价请走上面的分类目录。",
+    "effect": [
+      { "math": [ "_fp_start = food_printer_points" ] },
+      {
+        "u_run_inv_eocs": "manual_mult",
+        "title": "整堆回收： 选择要投入的食物（可多选）",
+        "search_data": [ { "condition": { "math": [ "n_calories() > 0" ] } } ],
+        "false_eocs": [
+          {
+            "id": "EOC_FOOD_PRINTER_RECYCLE_ANY_NONE",
+            "effect": { "u_message": "你身上没有任何含热量的有机物。", "type": "bad" }
+          }
+        ],
+        "true_eocs": [
+          {
+            "id": "EOC_FOOD_PRINTER_RECYCLE_ANY_ONE",
+            "effect": [
+              { "math": [ "_fp_unit = n_calories()" ] },
+              { "if": { "math": [ "_fp_unit > 0" ] },
+                "then": [ "npc_die", { "math": [ "food_printer_points += _fp_unit" ] } ] }
+            ]
+          }
+        ]
+      },
+      { "math": [ "_fp_gain = food_printer_points - _fp_start" ] },
+      { "if": { "math": [ "_fp_gain > 0" ] },
+        "then": { "u_message": "机器绞碎了选中的有机物， 共 +<context_val:fp_gain> 点， 余额 <global_val:food_printer_points> 点。 成堆的液体只按一份计价， 想卖满价请走分类目录。", "type": "good" },
+        "else": { "u_message": "一件都没投进去。" } }
+    ]
+  }
+]

@@ -1,0 +1,24 @@
+[
+  {
+    "id": "food_printer",
+    "type": "ITEM",
+    "subtypes": [ "TOOL" ],
+    "name": { "str_sp": "食品打印机（折叠式）" },
+    "description": "一台分子级食物打印机，被密封在带提手的防撞金属箱里，折叠状态下像个沉甸甸的手提箱。 激活它就能就地展开成一台可操作的打印机。 机器自带热量点结算系统：投入有机物换取热量点，再用热量点重建食物。 展开后请用拆解命令把它收回箱子里。",
+    "looks_like": "food_processor",
+    "weight": "32 kg",
+    "volume": "25 L",
+    "longest_side": "80 cm",
+    "price": "2800 USD",
+    "price_postapoc": "160 USD",
+    "to_hit": { "grip": "bad", "length": "long", "surface": "any", "balance": "clumsy" },
+    "material": [ "steel", "plastic" ],
+    "symbol": "]",
+    "color": "light_cyan",
+    "category": "tools",
+    "flags": [ "NO_SALVAGE", "ELECTRONIC" ],
+    "faults": [ { "fault_group": "electronic_general" } ],
+    "melee_damage": { "bash": 6 },
+    "use_action": { "type": "deploy_furn", "furn_type": "f_food_printer" }
+  }
+]

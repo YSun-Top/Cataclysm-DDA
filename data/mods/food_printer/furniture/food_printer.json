@@ -1,0 +1,34 @@
+[
+  {
+    "type": "furniture",
+    "id": "f_food_printer",
+    "name": "食品打印机",
+    "description": "展开状态的食品打印机：不锈钢机身上开着一个投料口，旁边是一块沾满指纹的触摸板和一排重建喷嘴。 检查它以打开操作菜单，用热量点打印食物或者回收有机物。 如需收回，使用拆解命令即可把它折叠回手提箱里。",
+    "looks_like": "f_washer",
+    "symbol": "#",
+    "color": "light_cyan",
+    "move_cost_mod": -1,
+    "coverage": 50,
+    "required_str": 10,
+    "max_volume": "20 L",
+    "examine_action": { "type": "effect_on_condition", "effect_on_conditions": [ "EOC_FOOD_PRINTER_EXAMINE" ] },
+    "//": "EASY_DECONSTRUCT + deployed_item 让它可以像 flowerpots_plus 的便携花盆那样被拆回物品形态。",
+    "flags": [ "PLACE_ITEM", "TRANSPARENT", "FLAT_SURF", "EASY_DECONSTRUCT" ],
+    "deployed_item": "food_printer",
+    "deconstruct": { "items": [ { "item": "food_printer", "count": 1 } ] },
+    "bash": {
+      "str_min": 14,
+      "str_max": 42,
+      "sound": "metal screeching!",
+      "sound_fail": "clang!",
+      "items": [
+        { "item": "scrap", "count": [ 4, 10 ] },
+        { "item": "mc_steel_chunk", "count": [ 1, 4 ] },
+        { "item": "sheet_metal_small", "count": [ 4, 8 ] },
+        { "item": "e_scrap", "count": [ 2, 6 ] },
+        { "item": "cable", "charges": [ 1, 8 ] },
+        { "item": "amplifier", "count": [ 0, 1 ] }
+      ]
+    }
+  }
+]

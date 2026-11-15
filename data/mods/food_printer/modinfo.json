@@ -1,0 +1,11 @@
+[
+  {
+    "type": "MOD_INFO",
+    "id": "food_printer",
+    "name": "食品打印机",
+    "authors": [ "Qoder" ],
+    "description": "添加一台可折叠携带的食品打印机。 你可以把有机物投入机器，换取保存在世界全局池里的热量点；再消耗热量点，按硬编码价目表重建各种食物。 回收按食物实例的实际可得热量结算，因此生鲜、腐坏与无保质期的食物都会被正确计价。",
+    "category": "misc_additions",
+    "dependencies": [ "dda" ]
+  }
+]
