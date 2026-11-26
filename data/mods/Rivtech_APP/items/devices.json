@@ -1,0 +1,128 @@
+[
+  {
+    "type": "ITEM",
+    "id": "smart_phone",
+    "copy-from": "smart_phone",
+    "//": "Rivtech_APP 入口。 itype 的 chat_topics 会被 talker_item 当作对话起始话题， 所以 EOC_RIVTECH_APP_ACTIVATE 里的裸 open_dialogue 直接把这台设备交给新对话， 菜单立刻接上。 use_action 是整体替换而非追加， 下面的原有条目必须逐字抄回来。",
+    "chat_topics": [ "TALK_RIVTECH_APP_MAIN" ],
+    "use_action": [
+      "E_FILE_DEVICE",
+      "EBOOKSAVE",
+      "CAMERA",
+      "MP3",
+      "CALORIES_INTAKE_TRACKER",
+      "PORTABLE_GAME",
+      {
+        "target": "smart_phone_flashlight",
+        "msg": "You activate the flashlight app.",
+        "menu_text": "Turn on flashlight",
+        "active": true,
+        "need_charges": 1,
+        "need_charges_msg": "The smartphone's charge is too low.",
+        "type": "transform"
+      },
+      { "type": "link_up", "cable_length": 3, "charge_rate": "20 W" },
+      {
+        "type": "effect_on_conditions",
+        "menu_text": "购物APP",
+        "description": "登录 Rivtech 网购终端， 用信用点买卖目录里的货物。",
+        "effect_on_conditions": [ "EOC_RIVTECH_APP_ACTIVATE" ]
+      }
+    ]
+  },
+  {
+    "type": "ITEM",
+    "id": "smartphone_music",
+    "copy-from": "smart_phone",
+    "//": "正在放歌的智能手机同样能下单； chat_topics 从 smart_phone 继承， 这里只补 use_action 里的入口。",
+    "use_action": [
+      "E_FILE_DEVICE",
+      "EBOOKSAVE",
+      "PORTABLE_GAME",
+      "MP3_DEACTIVATE",
+      { "type": "link_up", "cable_length": 3, "charge_rate": "20 W" },
+      {
+        "type": "effect_on_conditions",
+        "menu_text": "购物APP",
+        "description": "登录 Rivtech 网购终端， 用信用点买卖目录里的货物。",
+        "effect_on_conditions": [ "EOC_RIVTECH_APP_ACTIVATE" ]
+      }
+    ]
+  },
+  {
+    "type": "ITEM",
+    "id": "smart_phone_flashlight",
+    "copy-from": "smart_phone",
+    "use_action": [
+      "E_FILE_DEVICE",
+      "EBOOKSAVE",
+      "PORTABLE_GAME",
+      {
+        "ammo_scale": 0,
+        "target": "smart_phone",
+        "msg": "You deactivate the flashlight app.",
+        "menu_text": "Turn off flashlight",
+        "type": "transform"
+      },
+      { "type": "link_up", "cable_length": 3, "charge_rate": "20 W" },
+      {
+        "type": "effect_on_conditions",
+        "menu_text": "购物APP",
+        "description": "登录 Rivtech 网购终端， 用信用点买卖目录里的货物。",
+        "effect_on_conditions": [ "EOC_RIVTECH_APP_ACTIVATE" ]
+      }
+    ]
+  },
+  {
+    "type": "ITEM",
+    "id": "laptop",
+    "copy-from": "laptop",
+    "//": "笔记本的电池仓容量 200， 比手机经得起更多笔交易。",
+    "chat_topics": [ "TALK_RIVTECH_APP_MAIN" ],
+    "use_action": [
+      "E_FILE_DEVICE",
+      "EBOOKSAVE",
+      "PORTABLE_GAME",
+      {
+        "target": "laptop_screen_lit",
+        "msg": "You light up the screen.",
+        "menu_text": "Light up the screen",
+        "active": true,
+        "need_charges": 1,
+        "need_charges_msg": "The laptop's batteries need more charge.",
+        "type": "transform"
+      },
+      { "type": "link_up", "cable_length": 5, "charge_rate": "140 W" },
+      {
+        "type": "effect_on_conditions",
+        "menu_text": "购物APP",
+        "description": "登录 Rivtech 网购终端， 用信用点买卖目录里的货物。",
+        "effect_on_conditions": [ "EOC_RIVTECH_APP_ACTIVATE" ]
+      }
+    ]
+  },
+  {
+    "type": "ITEM",
+    "id": "laptop_screen_lit",
+    "copy-from": "laptop",
+    "use_action": [
+      "E_FILE_DEVICE",
+      "EBOOKSAVE",
+      "PORTABLE_GAME",
+      {
+        "ammo_scale": 0,
+        "target": "laptop",
+        "msg": "You stop lighting up the screen.",
+        "menu_text": "Turn off",
+        "type": "transform"
+      },
+      { "type": "link_up", "cable_length": 5, "charge_rate": "140 W" },
+      {
+        "type": "effect_on_conditions",
+        "menu_text": "购物APP",
+        "description": "登录 Rivtech 网购终端， 用信用点买卖目录里的货物。",
+        "effect_on_conditions": [ "EOC_RIVTECH_APP_ACTIVATE" ]
+      }
+    ]
+  }
+]

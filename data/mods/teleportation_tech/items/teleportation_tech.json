@@ -1,0 +1,88 @@
+[
+  {
+    "id": "tp_anchor",
+    "type": "ITEM",
+    "subtypes": [ "TOOL" ],
+    "name": { "str": "传送锚点（折叠状态）" },
+    "description": "一台密封在带提手钢箱里的空间信标，折叠状态下像个沉甸甸的手提箱。 激活它就能就地展开成一座锚点，然后检查锚点，把这片 overmap 地块登记进你的传送网络。 想把它拆回箱子的话，记得先在展开状态里取消登记，否则网络里会留下一条失效的传送门。",
+    "looks_like": "teleporter",
+    "weight": "150 kg",
+    "volume": "150 L",
+    "longest_side": "120 cm",
+    "price": "400 USD",
+    "price_postapoc": "50 USD",
+    "to_hit": { "grip": "bad", "length": "long", "surface": "any", "balance": "clumsy" },
+    "material": [ "steel", "plastic" ],
+    "symbol": "]",
+    "color": "yellow",
+    "category": "tools",
+    "flags": [ "NO_SALVAGE", "ELECTRONIC" ],
+    "faults": [ { "fault_group": "electronic_general" } ],
+    "melee_damage": { "bash": 8 },
+    "use_action": { "type": "deploy_furn", "furn_type": "f_tp_anchor" }
+  },
+  {
+    "id": "tp_station",
+    "type": "ITEM",
+    "subtypes": [ "TOOL" ],
+    "name": { "str": "传送基站（折叠状态）" },
+    "description": "一台装在防冲击框架里的大型机柜，折叠起来就是一座沉甸甸的铁山，几乎没法随身带走。 激活它就能就地展开成传送基站：既是网络里最可靠的那扇门，也能不靠遥控器直接把你送出去。 最好在你打算长期驻守的地方再展开它。",
+    "looks_like": "f_MRI",
+    "weight": "400 kg",
+    "volume": "350 L",
+    "longest_side": "200 cm",
+    "price": "1200 USD",
+    "price_postapoc": "100 USD",
+    "to_hit": { "grip": "bad", "length": "long", "surface": "any", "balance": "clumsy" },
+    "material": [ "steel", "plastic" ],
+    "symbol": "]",
+    "color": "yellow",
+    "category": "tools",
+    "flags": [ "NO_SALVAGE", "ELECTRONIC" ],
+    "faults": [ { "fault_group": "electronic_general" } ],
+    "melee_damage": { "bash": 12 },
+    "use_action": { "type": "deploy_furn", "furn_type": "f_tp_station" }
+  },
+  {
+    "id": "tp_remote",
+    "type": "ITEM",
+    "subtypes": [ "TOOL" ],
+    "name": { "str": "传送遥控器" },
+    "description": "带数显屏的手持终端，屏幕上列着你叫得出名字的所有传送门，右侧还有各门与你的距离。 激活它就能挑一个目的地直接跳过去，代价是电池里一大截电量；跳到失效的门会自动把那条记录踢出网络。 它也可以插到载具电池、UPS 或太阳能背包上回血，所以把基地的电源引过来就能无限次使用。",
+    "looks_like": "remotevehcontrol",
+    "weight": "500 g",
+    "volume": "1 L",
+    "longest_side": "25 cm",
+    "price": "40 USD",
+    "price_postapoc": "10 USD",
+    "to_hit": { "grip": "bad", "length": "short", "surface": "any", "balance": "clumsy" },
+    "material": [ "steel", "plastic" ],
+    "symbol": "{",
+    "color": "light_cyan",
+    "category": "tools",
+    "charges_per_use": 20,
+    "tool_ammo": [ "battery" ],
+    "pocket_data": [
+      {
+        "pocket_type": "MAGAZINE_WELL",
+        "rigid": true,
+        "magazine_well": "250 ml",
+        "flag_restriction": [ "BATTERY_MEDIUM", "BATTERY_HEAVY" ],
+        "default_magazine": "medium_battery_cell"
+      }
+    ],
+    "flags": [ "NO_SALVAGE", "ELECTRONIC" ],
+    "faults": [ { "fault_group": "electronic_general" } ],
+    "melee_damage": { "bash": 2 },
+    "use_action": [
+      { "type": "cast_spell", "spell_id": "tp_translocate", "no_fail": true, "level": 10, "mundane": true },
+      {
+        "type": "link_up",
+        "menu_text": "接入电源充电",
+        "cable_length": 4,
+        "charge_rate": "850 W",
+        "targets": [ "no_link", "vehicle_battery", "ups", "solarpack" ]
+      }
+    ]
+  }
+]

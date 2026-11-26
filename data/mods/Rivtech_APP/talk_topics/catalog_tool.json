@@ -1,0 +1,2231 @@
+[
+  {
+    "type": "talk_topic",
+    "id": "TALK_RIVTECH_CAT_TOOL",
+    "dynamic_line": "工具五金的货架。 买入价 = 战后以物易物价值 × 100 信用点， 下单前先看清单位； 账户余额 <u_val:rt_cash> 点， 本机电量 <u_val:rt_power>， 每成交一笔再扣 10 点电。",
+    "responses": [
+      {
+        "text": "买入 <item_name:hammer> —— 100 点/份",
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_BUY",
+            "variables": {
+              "rt_id": "hammer",
+              "rt_cents": "100"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_CAT_TOOL"
+      },
+      {
+        "text": "买入 <item_name:wrench> —— 100 点/份",
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_BUY",
+            "variables": {
+              "rt_id": "wrench",
+              "rt_cents": "100"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_CAT_TOOL"
+      },
+      {
+        "text": "买入 <item_name:pliers> —— 100 点/份",
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_BUY",
+            "variables": {
+              "rt_id": "pliers",
+              "rt_cents": "100"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_CAT_TOOL"
+      },
+      {
+        "text": "买入 <item_name:big_pliers> —— 100 点/份",
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_BUY",
+            "variables": {
+              "rt_id": "big_pliers",
+              "rt_cents": "100"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_CAT_TOOL"
+      },
+      {
+        "text": "买入 <item_name:hacksaw> —— 100 点/份",
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_BUY",
+            "variables": {
+              "rt_id": "hacksaw",
+              "rt_cents": "100"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_CAT_TOOL"
+      },
+      {
+        "text": "买入 <item_name:bow_saw> —— 100 点/份",
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_BUY",
+            "variables": {
+              "rt_id": "bow_saw",
+              "rt_cents": "100"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_CAT_TOOL"
+      },
+      {
+        "text": "买入 <item_name:saw> —— 100 点/份",
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_BUY",
+            "variables": {
+              "rt_id": "saw",
+              "rt_cents": "100"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_CAT_TOOL"
+      },
+      {
+        "text": "买入 <item_name:hand_drill> —— 100 点/份",
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_BUY",
+            "variables": {
+              "rt_id": "hand_drill",
+              "rt_cents": "100"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_CAT_TOOL"
+      },
+      {
+        "text": "买入 <item_name:cordless_drill> —— 250 点/份",
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_BUY",
+            "variables": {
+              "rt_id": "cordless_drill",
+              "rt_cents": "250"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_CAT_TOOL"
+      },
+      {
+        "text": "买入 <item_name:socket_wrench_set> —— 250 点/份",
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_BUY",
+            "variables": {
+              "rt_id": "socket_wrench_set",
+              "rt_cents": "250"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_CAT_TOOL"
+      },
+      {
+        "text": "买入 <item_name:lug_wrench> —— 300 点/份",
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_BUY",
+            "variables": {
+              "rt_id": "lug_wrench",
+              "rt_cents": "300"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_CAT_TOOL"
+      },
+      {
+        "text": "买入 <item_name:hammer_sledge> —— 500 点/份",
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_BUY",
+            "variables": {
+              "rt_id": "hammer_sledge",
+              "rt_cents": "500"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_CAT_TOOL"
+      },
+      {
+        "text": "买入 <item_name:shovel> —— 250 点/份",
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_BUY",
+            "variables": {
+              "rt_id": "shovel",
+              "rt_cents": "250"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_CAT_TOOL"
+      },
+      {
+        "text": "买入 <item_name:pickaxe> —— 1250 点/份",
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_BUY",
+            "variables": {
+              "rt_id": "pickaxe",
+              "rt_cents": "1250"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_CAT_TOOL"
+      },
+      {
+        "text": "买入 <item_name:jackhammer> —— 1000 点/份",
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_BUY",
+            "variables": {
+              "rt_id": "jackhammer",
+              "rt_cents": "1000"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_CAT_TOOL"
+      },
+      {
+        "text": "买入 <item_name:chisel> —— 250 点/份",
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_BUY",
+            "variables": {
+              "rt_id": "chisel",
+              "rt_cents": "250"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_CAT_TOOL"
+      },
+      {
+        "text": "买入 <item_name:welder> —— 750 点/份",
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_BUY",
+            "variables": {
+              "rt_id": "welder",
+              "rt_cents": "750"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_CAT_TOOL"
+      },
+      {
+        "text": "买入 <item_name:propane_torch> —— 750 点/份",
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_BUY",
+            "variables": {
+              "rt_id": "propane_torch",
+              "rt_cents": "750"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_CAT_TOOL"
+      },
+      {
+        "text": "买入 <item_name:multimeter> —— 250 点/份",
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_BUY",
+            "variables": {
+              "rt_id": "multimeter",
+              "rt_cents": "250"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_CAT_TOOL"
+      },
+      {
+        "text": "买入 <item_name:tool_belt> —— 1500 点/份",
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_BUY",
+            "variables": {
+              "rt_id": "tool_belt",
+              "rt_cents": "1500"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_CAT_TOOL"
+      },
+      {
+        "text": "买入 <item_name:magnifying_glass> —— 50 点/份",
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_BUY",
+            "variables": {
+              "rt_id": "magnifying_glass",
+              "rt_cents": "50"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_CAT_TOOL"
+      },
+      {
+        "text": "买入 <item_name:rope_6> —— 10 点/份",
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_BUY",
+            "variables": {
+              "rt_id": "rope_6",
+              "rt_cents": "10"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_CAT_TOOL"
+      },
+      {
+        "text": "买入 <item_name:nail> —— 2 点/份",
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_BUY",
+            "variables": {
+              "rt_id": "nail",
+              "rt_cents": "2"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_CAT_TOOL"
+      },
+      {
+        "text": "买入 <item_name:chainsaw_off> —— 500 点/份",
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_BUY",
+            "variables": {
+              "rt_id": "chainsaw_off",
+              "rt_cents": "500"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_CAT_TOOL"
+      },
+      {
+        "text": "买入 <item_name:circsaw_off> —— 250 点/份",
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_BUY",
+            "variables": {
+              "rt_id": "circsaw_off",
+              "rt_cents": "250"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_CAT_TOOL"
+      },
+      {
+        "text": "买入 <item_name:reciprocating_saw> —— 250 点/份",
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_BUY",
+            "variables": {
+              "rt_id": "reciprocating_saw",
+              "rt_cents": "250"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_CAT_TOOL"
+      },
+      {
+        "text": "买入 <item_name:glasses_safety> —— 250 点/份",
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_BUY",
+            "variables": {
+              "rt_id": "glasses_safety",
+              "rt_cents": "250"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_CAT_TOOL"
+      },
+      {
+        "text": "买入 <item_name:welding_mask> —— 500 点/份",
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_BUY",
+            "variables": {
+              "rt_id": "welding_mask",
+              "rt_cents": "500"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_CAT_TOOL"
+      },
+      {
+        "text": "返回上级",
+        "topic": "TALK_RIVTECH_APP_MAIN"
+      },
+      {
+        "text": "退出 Rivtech_APP",
+        "topic": "TALK_DONE"
+      }
+    ]
+  },
+  {
+    "type": "talk_topic",
+    "id": "TALK_RIVTECH_SELL_TOOL",
+    "dynamic_line": "回收口的工具五金清单， 只显示你身上真有的货物。 回收价 = 价值 ÷ 100 × 件数， 取整入账。",
+    "responses": [
+      {
+        "text": "回收 <item_name:hammer> —— 100 点/件",
+        "condition": {
+          "math": [
+            "u_item_count( 'hammer' ) > 0"
+          ]
+        },
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_SELL",
+            "variables": {
+              "rt_id": "hammer",
+              "rt_cents": "100"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_SELL_TOOL"
+      },
+      {
+        "text": "回收 <item_name:wrench> —— 100 点/件",
+        "condition": {
+          "math": [
+            "u_item_count( 'wrench' ) > 0"
+          ]
+        },
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_SELL",
+            "variables": {
+              "rt_id": "wrench",
+              "rt_cents": "100"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_SELL_TOOL"
+      },
+      {
+        "text": "回收 <item_name:pliers> —— 100 点/件",
+        "condition": {
+          "math": [
+            "u_item_count( 'pliers' ) > 0"
+          ]
+        },
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_SELL",
+            "variables": {
+              "rt_id": "pliers",
+              "rt_cents": "100"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_SELL_TOOL"
+      },
+      {
+        "text": "回收 <item_name:big_pliers> —— 100 点/件",
+        "condition": {
+          "math": [
+            "u_item_count( 'big_pliers' ) > 0"
+          ]
+        },
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_SELL",
+            "variables": {
+              "rt_id": "big_pliers",
+              "rt_cents": "100"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_SELL_TOOL"
+      },
+      {
+        "text": "回收 <item_name:hacksaw> —— 100 点/件",
+        "condition": {
+          "math": [
+            "u_item_count( 'hacksaw' ) > 0"
+          ]
+        },
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_SELL",
+            "variables": {
+              "rt_id": "hacksaw",
+              "rt_cents": "100"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_SELL_TOOL"
+      },
+      {
+        "text": "回收 <item_name:bow_saw> —— 100 点/件",
+        "condition": {
+          "math": [
+            "u_item_count( 'bow_saw' ) > 0"
+          ]
+        },
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_SELL",
+            "variables": {
+              "rt_id": "bow_saw",
+              "rt_cents": "100"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_SELL_TOOL"
+      },
+      {
+        "text": "回收 <item_name:saw> —— 100 点/件",
+        "condition": {
+          "math": [
+            "u_item_count( 'saw' ) > 0"
+          ]
+        },
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_SELL",
+            "variables": {
+              "rt_id": "saw",
+              "rt_cents": "100"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_SELL_TOOL"
+      },
+      {
+        "text": "回收 <item_name:hand_drill> —— 100 点/件",
+        "condition": {
+          "math": [
+            "u_item_count( 'hand_drill' ) > 0"
+          ]
+        },
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_SELL",
+            "variables": {
+              "rt_id": "hand_drill",
+              "rt_cents": "100"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_SELL_TOOL"
+      },
+      {
+        "text": "回收 <item_name:cordless_drill> —— 250 点/件",
+        "condition": {
+          "math": [
+            "u_item_count( 'cordless_drill' ) > 0"
+          ]
+        },
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_SELL",
+            "variables": {
+              "rt_id": "cordless_drill",
+              "rt_cents": "250"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_SELL_TOOL"
+      },
+      {
+        "text": "回收 <item_name:socket_wrench_set> —— 250 点/件",
+        "condition": {
+          "math": [
+            "u_item_count( 'socket_wrench_set' ) > 0"
+          ]
+        },
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_SELL",
+            "variables": {
+              "rt_id": "socket_wrench_set",
+              "rt_cents": "250"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_SELL_TOOL"
+      },
+      {
+        "text": "回收 <item_name:lug_wrench> —— 300 点/件",
+        "condition": {
+          "math": [
+            "u_item_count( 'lug_wrench' ) > 0"
+          ]
+        },
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_SELL",
+            "variables": {
+              "rt_id": "lug_wrench",
+              "rt_cents": "300"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_SELL_TOOL"
+      },
+      {
+        "text": "回收 <item_name:hammer_sledge> —— 500 点/件",
+        "condition": {
+          "math": [
+            "u_item_count( 'hammer_sledge' ) > 0"
+          ]
+        },
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_SELL",
+            "variables": {
+              "rt_id": "hammer_sledge",
+              "rt_cents": "500"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_SELL_TOOL"
+      },
+      {
+        "text": "回收 <item_name:shovel> —— 250 点/件",
+        "condition": {
+          "math": [
+            "u_item_count( 'shovel' ) > 0"
+          ]
+        },
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_SELL",
+            "variables": {
+              "rt_id": "shovel",
+              "rt_cents": "250"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_SELL_TOOL"
+      },
+      {
+        "text": "回收 <item_name:pickaxe> —— 1250 点/件",
+        "condition": {
+          "math": [
+            "u_item_count( 'pickaxe' ) > 0"
+          ]
+        },
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_SELL",
+            "variables": {
+              "rt_id": "pickaxe",
+              "rt_cents": "1250"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_SELL_TOOL"
+      },
+      {
+        "text": "回收 <item_name:jackhammer> —— 1000 点/件",
+        "condition": {
+          "math": [
+            "u_item_count( 'jackhammer' ) > 0"
+          ]
+        },
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_SELL",
+            "variables": {
+              "rt_id": "jackhammer",
+              "rt_cents": "1000"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_SELL_TOOL"
+      },
+      {
+        "text": "回收 <item_name:chisel> —— 250 点/件",
+        "condition": {
+          "math": [
+            "u_item_count( 'chisel' ) > 0"
+          ]
+        },
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_SELL",
+            "variables": {
+              "rt_id": "chisel",
+              "rt_cents": "250"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_SELL_TOOL"
+      },
+      {
+        "text": "回收 <item_name:welder> —— 750 点/件",
+        "condition": {
+          "math": [
+            "u_item_count( 'welder' ) > 0"
+          ]
+        },
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_SELL",
+            "variables": {
+              "rt_id": "welder",
+              "rt_cents": "750"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_SELL_TOOL"
+      },
+      {
+        "text": "回收 <item_name:propane_torch> —— 750 点/件",
+        "condition": {
+          "math": [
+            "u_item_count( 'propane_torch' ) > 0"
+          ]
+        },
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_SELL",
+            "variables": {
+              "rt_id": "propane_torch",
+              "rt_cents": "750"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_SELL_TOOL"
+      },
+      {
+        "text": "回收 <item_name:multimeter> —— 250 点/件",
+        "condition": {
+          "math": [
+            "u_item_count( 'multimeter' ) > 0"
+          ]
+        },
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_SELL",
+            "variables": {
+              "rt_id": "multimeter",
+              "rt_cents": "250"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_SELL_TOOL"
+      },
+      {
+        "text": "回收 <item_name:tool_belt> —— 1500 点/件",
+        "condition": {
+          "math": [
+            "u_item_count( 'tool_belt' ) > 0"
+          ]
+        },
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_SELL",
+            "variables": {
+              "rt_id": "tool_belt",
+              "rt_cents": "1500"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_SELL_TOOL"
+      },
+      {
+        "text": "回收 <item_name:magnifying_glass> —— 50 点/件",
+        "condition": {
+          "math": [
+            "u_item_count( 'magnifying_glass' ) > 0"
+          ]
+        },
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_SELL",
+            "variables": {
+              "rt_id": "magnifying_glass",
+              "rt_cents": "50"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_SELL_TOOL"
+      },
+      {
+        "text": "回收 <item_name:rope_6> —— 10 点/件",
+        "condition": {
+          "math": [
+            "u_item_count( 'rope_6' ) > 0"
+          ]
+        },
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_SELL",
+            "variables": {
+              "rt_id": "rope_6",
+              "rt_cents": "10"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_SELL_TOOL"
+      },
+      {
+        "text": "回收 <item_name:nail> —— 2 点/件",
+        "condition": {
+          "math": [
+            "u_item_count( 'nail' ) > 0"
+          ]
+        },
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_SELL",
+            "variables": {
+              "rt_id": "nail",
+              "rt_cents": "2"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_SELL_TOOL"
+      },
+      {
+        "text": "回收 <item_name:chainsaw_off> —— 500 点/件",
+        "condition": {
+          "math": [
+            "u_item_count( 'chainsaw_off' ) > 0"
+          ]
+        },
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_SELL",
+            "variables": {
+              "rt_id": "chainsaw_off",
+              "rt_cents": "500"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_SELL_TOOL"
+      },
+      {
+        "text": "回收 <item_name:circsaw_off> —— 250 点/件",
+        "condition": {
+          "math": [
+            "u_item_count( 'circsaw_off' ) > 0"
+          ]
+        },
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_SELL",
+            "variables": {
+              "rt_id": "circsaw_off",
+              "rt_cents": "250"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_SELL_TOOL"
+      },
+      {
+        "text": "回收 <item_name:reciprocating_saw> —— 250 点/件",
+        "condition": {
+          "math": [
+            "u_item_count( 'reciprocating_saw' ) > 0"
+          ]
+        },
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_SELL",
+            "variables": {
+              "rt_id": "reciprocating_saw",
+              "rt_cents": "250"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_SELL_TOOL"
+      },
+      {
+        "text": "回收 <item_name:glasses_safety> —— 250 点/件",
+        "condition": {
+          "math": [
+            "u_item_count( 'glasses_safety' ) > 0"
+          ]
+        },
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_SELL",
+            "variables": {
+              "rt_id": "glasses_safety",
+              "rt_cents": "250"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_SELL_TOOL"
+      },
+      {
+        "text": "回收 <item_name:welding_mask> —— 500 点/件",
+        "condition": {
+          "math": [
+            "u_item_count( 'welding_mask' ) > 0"
+          ]
+        },
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_SELL",
+            "variables": {
+              "rt_id": "welding_mask",
+              "rt_cents": "500"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_SELL_TOOL"
+      },
+      {
+        "text": "返回上级",
+        "topic": "TALK_RIVTECH_SELL_MENU"
+      },
+      {
+        "text": "退出 Rivtech_APP",
+        "topic": "TALK_DONE"
+      }
+    ]
+  },
+  {
+    "type": "talk_topic",
+    "id": "TALK_RIVTECH_CAT_ELEC",
+    "dynamic_line": "电子设备的货架。 买入价 = 战后以物易物价值 × 100 信用点， 下单前先看清单位； 账户余额 <u_val:rt_cash> 点， 本机电量 <u_val:rt_power>， 每成交一笔再扣 10 点电。",
+    "responses": [
+      {
+        "text": "买入 <item_name:cell_phone> —— 15 点/份",
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_BUY",
+            "variables": {
+              "rt_id": "cell_phone",
+              "rt_cents": "15"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_CAT_ELEC"
+      },
+      {
+        "text": "买入 <item_name:smart_phone> —— 100 点/份",
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_BUY",
+            "variables": {
+              "rt_id": "smart_phone",
+              "rt_cents": "100"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_CAT_ELEC"
+      },
+      {
+        "text": "买入 <item_name:two_way_radio> —— 750 点/份",
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_BUY",
+            "variables": {
+              "rt_id": "two_way_radio",
+              "rt_cents": "750"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_CAT_ELEC"
+      },
+      {
+        "text": "买入 <item_name:radio> —— 500 点/份",
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_BUY",
+            "variables": {
+              "rt_id": "radio",
+              "rt_cents": "500"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_CAT_ELEC"
+      },
+      {
+        "text": "买入 <item_name:camera> —— 50 点/份",
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_BUY",
+            "variables": {
+              "rt_id": "camera",
+              "rt_cents": "50"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_CAT_ELEC"
+      },
+      {
+        "text": "买入 <item_name:camera_pro> —— 100 点/份",
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_BUY",
+            "variables": {
+              "rt_id": "camera_pro",
+              "rt_cents": "100"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_CAT_ELEC"
+      },
+      {
+        "text": "买入 <item_name:wearable_camera> —— 50 点/份",
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_BUY",
+            "variables": {
+              "rt_id": "wearable_camera",
+              "rt_cents": "50"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_CAT_ELEC"
+      },
+      {
+        "text": "买入 <item_name:mp3> —— 2 点/份",
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_BUY",
+            "variables": {
+              "rt_id": "mp3",
+              "rt_cents": "2"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_CAT_ELEC"
+      },
+      {
+        "text": "买入 <item_name:portable_game> —— 3 点/份",
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_BUY",
+            "variables": {
+              "rt_id": "portable_game",
+              "rt_cents": "3"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_CAT_ELEC"
+      },
+      {
+        "text": "买入 <item_name:laptop> —— 250 点/份",
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_BUY",
+            "variables": {
+              "rt_id": "laptop",
+              "rt_cents": "250"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_CAT_ELEC"
+      },
+      {
+        "text": "买入 <item_name:eink_tablet_pc> —— 1000 点/份",
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_BUY",
+            "variables": {
+              "rt_id": "eink_tablet_pc",
+              "rt_cents": "1000"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_CAT_ELEC"
+      },
+      {
+        "text": "买入 <item_name:memory_card> —— 10 点/份",
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_BUY",
+            "variables": {
+              "rt_id": "memory_card",
+              "rt_cents": "10"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_CAT_ELEC"
+      },
+      {
+        "text": "买入 <item_name:usb_drive> —— 10 点/份",
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_BUY",
+            "variables": {
+              "rt_id": "usb_drive",
+              "rt_cents": "10"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_CAT_ELEC"
+      },
+      {
+        "text": "买入 <item_name:soldering_iron> —— 100 点/份",
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_BUY",
+            "variables": {
+              "rt_id": "soldering_iron",
+              "rt_cents": "100"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_CAT_ELEC"
+      },
+      {
+        "text": "买入 <item_name:radiocontrol> —— 250 点/份",
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_BUY",
+            "variables": {
+              "rt_id": "radiocontrol",
+              "rt_cents": "250"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_CAT_ELEC"
+      },
+      {
+        "text": "买入 <item_name:electronics_controls> —— 250 点/份",
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_BUY",
+            "variables": {
+              "rt_id": "electronics_controls",
+              "rt_cents": "250"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_CAT_ELEC"
+      },
+      {
+        "text": "买入 <item_name:camera_control> —— 1250 点/份",
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_BUY",
+            "variables": {
+              "rt_id": "camera_control",
+              "rt_cents": "1250"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_CAT_ELEC"
+      },
+      {
+        "text": "买入 <item_name:waterproof_smart_phone_case> —— 100 点/份",
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_BUY",
+            "variables": {
+              "rt_id": "waterproof_smart_phone_case",
+              "rt_cents": "100"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_CAT_ELEC"
+      },
+      {
+        "text": "返回上级",
+        "topic": "TALK_RIVTECH_APP_MAIN"
+      },
+      {
+        "text": "退出 Rivtech_APP",
+        "topic": "TALK_DONE"
+      }
+    ]
+  },
+  {
+    "type": "talk_topic",
+    "id": "TALK_RIVTECH_SELL_ELEC",
+    "dynamic_line": "回收口的电子设备清单， 只显示你身上真有的货物。 回收价 = 价值 ÷ 100 × 件数， 取整入账。",
+    "responses": [
+      {
+        "text": "回收 <item_name:cell_phone> —— 15 点/件",
+        "condition": {
+          "math": [
+            "u_item_count( 'cell_phone' ) > 0"
+          ]
+        },
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_SELL",
+            "variables": {
+              "rt_id": "cell_phone",
+              "rt_cents": "15"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_SELL_ELEC"
+      },
+      {
+        "text": "回收 <item_name:smart_phone> —— 100 点/件",
+        "condition": {
+          "math": [
+            "u_item_count( 'smart_phone' ) > 0"
+          ]
+        },
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_SELL",
+            "variables": {
+              "rt_id": "smart_phone",
+              "rt_cents": "100"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_SELL_ELEC"
+      },
+      {
+        "text": "回收 <item_name:two_way_radio> —— 750 点/件",
+        "condition": {
+          "math": [
+            "u_item_count( 'two_way_radio' ) > 0"
+          ]
+        },
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_SELL",
+            "variables": {
+              "rt_id": "two_way_radio",
+              "rt_cents": "750"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_SELL_ELEC"
+      },
+      {
+        "text": "回收 <item_name:radio> —— 500 点/件",
+        "condition": {
+          "math": [
+            "u_item_count( 'radio' ) > 0"
+          ]
+        },
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_SELL",
+            "variables": {
+              "rt_id": "radio",
+              "rt_cents": "500"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_SELL_ELEC"
+      },
+      {
+        "text": "回收 <item_name:camera> —— 50 点/件",
+        "condition": {
+          "math": [
+            "u_item_count( 'camera' ) > 0"
+          ]
+        },
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_SELL",
+            "variables": {
+              "rt_id": "camera",
+              "rt_cents": "50"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_SELL_ELEC"
+      },
+      {
+        "text": "回收 <item_name:camera_pro> —— 100 点/件",
+        "condition": {
+          "math": [
+            "u_item_count( 'camera_pro' ) > 0"
+          ]
+        },
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_SELL",
+            "variables": {
+              "rt_id": "camera_pro",
+              "rt_cents": "100"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_SELL_ELEC"
+      },
+      {
+        "text": "回收 <item_name:wearable_camera> —— 50 点/件",
+        "condition": {
+          "math": [
+            "u_item_count( 'wearable_camera' ) > 0"
+          ]
+        },
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_SELL",
+            "variables": {
+              "rt_id": "wearable_camera",
+              "rt_cents": "50"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_SELL_ELEC"
+      },
+      {
+        "text": "回收 <item_name:mp3> —— 2 点/件",
+        "condition": {
+          "math": [
+            "u_item_count( 'mp3' ) > 0"
+          ]
+        },
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_SELL",
+            "variables": {
+              "rt_id": "mp3",
+              "rt_cents": "2"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_SELL_ELEC"
+      },
+      {
+        "text": "回收 <item_name:portable_game> —— 3 点/件",
+        "condition": {
+          "math": [
+            "u_item_count( 'portable_game' ) > 0"
+          ]
+        },
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_SELL",
+            "variables": {
+              "rt_id": "portable_game",
+              "rt_cents": "3"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_SELL_ELEC"
+      },
+      {
+        "text": "回收 <item_name:laptop> —— 250 点/件",
+        "condition": {
+          "math": [
+            "u_item_count( 'laptop' ) > 0"
+          ]
+        },
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_SELL",
+            "variables": {
+              "rt_id": "laptop",
+              "rt_cents": "250"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_SELL_ELEC"
+      },
+      {
+        "text": "回收 <item_name:eink_tablet_pc> —— 1000 点/件",
+        "condition": {
+          "math": [
+            "u_item_count( 'eink_tablet_pc' ) > 0"
+          ]
+        },
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_SELL",
+            "variables": {
+              "rt_id": "eink_tablet_pc",
+              "rt_cents": "1000"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_SELL_ELEC"
+      },
+      {
+        "text": "回收 <item_name:memory_card> —— 10 点/件",
+        "condition": {
+          "math": [
+            "u_item_count( 'memory_card' ) > 0"
+          ]
+        },
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_SELL",
+            "variables": {
+              "rt_id": "memory_card",
+              "rt_cents": "10"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_SELL_ELEC"
+      },
+      {
+        "text": "回收 <item_name:usb_drive> —— 10 点/件",
+        "condition": {
+          "math": [
+            "u_item_count( 'usb_drive' ) > 0"
+          ]
+        },
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_SELL",
+            "variables": {
+              "rt_id": "usb_drive",
+              "rt_cents": "10"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_SELL_ELEC"
+      },
+      {
+        "text": "回收 <item_name:soldering_iron> —— 100 点/件",
+        "condition": {
+          "math": [
+            "u_item_count( 'soldering_iron' ) > 0"
+          ]
+        },
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_SELL",
+            "variables": {
+              "rt_id": "soldering_iron",
+              "rt_cents": "100"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_SELL_ELEC"
+      },
+      {
+        "text": "回收 <item_name:radiocontrol> —— 250 点/件",
+        "condition": {
+          "math": [
+            "u_item_count( 'radiocontrol' ) > 0"
+          ]
+        },
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_SELL",
+            "variables": {
+              "rt_id": "radiocontrol",
+              "rt_cents": "250"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_SELL_ELEC"
+      },
+      {
+        "text": "回收 <item_name:electronics_controls> —— 250 点/件",
+        "condition": {
+          "math": [
+            "u_item_count( 'electronics_controls' ) > 0"
+          ]
+        },
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_SELL",
+            "variables": {
+              "rt_id": "electronics_controls",
+              "rt_cents": "250"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_SELL_ELEC"
+      },
+      {
+        "text": "回收 <item_name:camera_control> —— 1250 点/件",
+        "condition": {
+          "math": [
+            "u_item_count( 'camera_control' ) > 0"
+          ]
+        },
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_SELL",
+            "variables": {
+              "rt_id": "camera_control",
+              "rt_cents": "1250"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_SELL_ELEC"
+      },
+      {
+        "text": "回收 <item_name:waterproof_smart_phone_case> —— 100 点/件",
+        "condition": {
+          "math": [
+            "u_item_count( 'waterproof_smart_phone_case' ) > 0"
+          ]
+        },
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_SELL",
+            "variables": {
+              "rt_id": "waterproof_smart_phone_case",
+              "rt_cents": "100"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_SELL_ELEC"
+      },
+      {
+        "text": "返回上级",
+        "topic": "TALK_RIVTECH_SELL_MENU"
+      },
+      {
+        "text": "退出 Rivtech_APP",
+        "topic": "TALK_DONE"
+      }
+    ]
+  },
+  {
+    "type": "talk_topic",
+    "id": "TALK_RIVTECH_CAT_LIGHT",
+    "dynamic_line": "照明与储电的货架。 买入价 = 战后以物易物价值 × 100 信用点， 下单前先看清单位； 账户余额 <u_val:rt_cash> 点， 本机电量 <u_val:rt_power>， 每成交一笔再扣 10 点电。",
+    "responses": [
+      {
+        "text": "买入 <item_name:flashlight> —— 15 点/份",
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_BUY",
+            "variables": {
+              "rt_id": "flashlight",
+              "rt_cents": "15"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_CAT_LIGHT"
+      },
+      {
+        "text": "买入 <item_name:heavy_flashlight> —— 200 点/份",
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_BUY",
+            "variables": {
+              "rt_id": "heavy_flashlight",
+              "rt_cents": "200"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_CAT_LIGHT"
+      },
+      {
+        "text": "买入 <item_name:electric_lantern> —— 20 点/份",
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_BUY",
+            "variables": {
+              "rt_id": "electric_lantern",
+              "rt_cents": "20"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_CAT_LIGHT"
+      },
+      {
+        "text": "买入 <item_name:propane_lantern> —— 100 点/份",
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_BUY",
+            "variables": {
+              "rt_id": "propane_lantern",
+              "rt_cents": "100"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_CAT_LIGHT"
+      },
+      {
+        "text": "买入 <item_name:gasoline_lantern> —— 100 点/份",
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_BUY",
+            "variables": {
+              "rt_id": "gasoline_lantern",
+              "rt_cents": "100"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_CAT_LIGHT"
+      },
+      {
+        "text": "买入 <item_name:oil_lamp> —— 100 点/份",
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_BUY",
+            "variables": {
+              "rt_id": "oil_lamp",
+              "rt_cents": "100"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_CAT_LIGHT"
+      },
+      {
+        "text": "买入 <item_name:candle> —— 50 点/份",
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_BUY",
+            "variables": {
+              "rt_id": "candle",
+              "rt_cents": "50"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_CAT_LIGHT"
+      },
+      {
+        "text": "买入 <item_name:candle_small> —— 2 点/份",
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_BUY",
+            "variables": {
+              "rt_id": "candle_small",
+              "rt_cents": "2"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_CAT_LIGHT"
+      },
+      {
+        "text": "买入 <item_name:glowstick> —— 10 点/份",
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_BUY",
+            "variables": {
+              "rt_id": "glowstick",
+              "rt_cents": "10"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_CAT_LIGHT"
+      },
+      {
+        "text": "买入 <item_name:solar_cell> —— 100 点/份",
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_BUY",
+            "variables": {
+              "rt_id": "solar_cell",
+              "rt_cents": "100"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_CAT_LIGHT"
+      },
+      {
+        "text": "买入 <item_name:solar_cell_v2> —— 300 点/份",
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_BUY",
+            "variables": {
+              "rt_id": "solar_cell_v2",
+              "rt_cents": "300"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_CAT_LIGHT"
+      },
+      {
+        "text": "买入 <item_name:battery_charger> —— 100 点/份",
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_BUY",
+            "variables": {
+              "rt_id": "battery_charger",
+              "rt_cents": "100"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_CAT_LIGHT"
+      },
+      {
+        "text": "买入 <item_name:light_battery_cell> —— 3 点/份",
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_BUY",
+            "variables": {
+              "rt_id": "light_battery_cell",
+              "rt_cents": "3"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_CAT_LIGHT"
+      },
+      {
+        "text": "买入 <item_name:medium_battery_cell> —— 6 点/份",
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_BUY",
+            "variables": {
+              "rt_id": "medium_battery_cell",
+              "rt_cents": "6"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_CAT_LIGHT"
+      },
+      {
+        "text": "买入 <item_name:heavy_battery_cell> —— 35 点/份",
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_BUY",
+            "variables": {
+              "rt_id": "heavy_battery_cell",
+              "rt_cents": "35"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_CAT_LIGHT"
+      },
+      {
+        "text": "买入 <item_name:small_storage_battery> —— 500 点/份",
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_BUY",
+            "variables": {
+              "rt_id": "small_storage_battery",
+              "rt_cents": "500"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_CAT_LIGHT"
+      },
+      {
+        "text": "买入 <item_name:medium_storage_battery> —— 750 点/份",
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_BUY",
+            "variables": {
+              "rt_id": "medium_storage_battery",
+              "rt_cents": "750"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_CAT_LIGHT"
+      },
+      {
+        "text": "买入 <item_name:storage_battery> —— 1500 点/份",
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_BUY",
+            "variables": {
+              "rt_id": "storage_battery",
+              "rt_cents": "1500"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_CAT_LIGHT"
+      },
+      {
+        "text": "买入 <item_name:large_storage_battery> —— 2500 点/份",
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_BUY",
+            "variables": {
+              "rt_id": "large_storage_battery",
+              "rt_cents": "2500"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_CAT_LIGHT"
+      },
+      {
+        "text": "买入 <item_name:battery_car> —— 500 点/份",
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_BUY",
+            "variables": {
+              "rt_id": "battery_car",
+              "rt_cents": "500"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_CAT_LIGHT"
+      },
+      {
+        "text": "买入 <item_name:battery_motorbike> —— 250 点/份",
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_BUY",
+            "variables": {
+              "rt_id": "battery_motorbike",
+              "rt_cents": "250"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_CAT_LIGHT"
+      },
+      {
+        "text": "买入 <item_name:wearable_atomic_light> —— 1500 点/份",
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_BUY",
+            "variables": {
+              "rt_id": "wearable_atomic_light",
+              "rt_cents": "1500"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_CAT_LIGHT"
+      },
+      {
+        "text": "买入 <item_name:atomic_lamp> —— 4000 点/份",
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_BUY",
+            "variables": {
+              "rt_id": "atomic_lamp",
+              "rt_cents": "4000"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_CAT_LIGHT"
+      },
+      {
+        "text": "返回上级",
+        "topic": "TALK_RIVTECH_APP_MAIN"
+      },
+      {
+        "text": "退出 Rivtech_APP",
+        "topic": "TALK_DONE"
+      }
+    ]
+  },
+  {
+    "type": "talk_topic",
+    "id": "TALK_RIVTECH_SELL_LIGHT",
+    "dynamic_line": "回收口的照明与储电清单， 只显示你身上真有的货物。 回收价 = 价值 ÷ 100 × 件数， 取整入账。",
+    "responses": [
+      {
+        "text": "回收 <item_name:flashlight> —— 15 点/件",
+        "condition": {
+          "math": [
+            "u_item_count( 'flashlight' ) > 0"
+          ]
+        },
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_SELL",
+            "variables": {
+              "rt_id": "flashlight",
+              "rt_cents": "15"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_SELL_LIGHT"
+      },
+      {
+        "text": "回收 <item_name:heavy_flashlight> —— 200 点/件",
+        "condition": {
+          "math": [
+            "u_item_count( 'heavy_flashlight' ) > 0"
+          ]
+        },
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_SELL",
+            "variables": {
+              "rt_id": "heavy_flashlight",
+              "rt_cents": "200"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_SELL_LIGHT"
+      },
+      {
+        "text": "回收 <item_name:electric_lantern> —— 20 点/件",
+        "condition": {
+          "math": [
+            "u_item_count( 'electric_lantern' ) > 0"
+          ]
+        },
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_SELL",
+            "variables": {
+              "rt_id": "electric_lantern",
+              "rt_cents": "20"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_SELL_LIGHT"
+      },
+      {
+        "text": "回收 <item_name:propane_lantern> —— 100 点/件",
+        "condition": {
+          "math": [
+            "u_item_count( 'propane_lantern' ) > 0"
+          ]
+        },
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_SELL",
+            "variables": {
+              "rt_id": "propane_lantern",
+              "rt_cents": "100"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_SELL_LIGHT"
+      },
+      {
+        "text": "回收 <item_name:gasoline_lantern> —— 100 点/件",
+        "condition": {
+          "math": [
+            "u_item_count( 'gasoline_lantern' ) > 0"
+          ]
+        },
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_SELL",
+            "variables": {
+              "rt_id": "gasoline_lantern",
+              "rt_cents": "100"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_SELL_LIGHT"
+      },
+      {
+        "text": "回收 <item_name:oil_lamp> —— 100 点/件",
+        "condition": {
+          "math": [
+            "u_item_count( 'oil_lamp' ) > 0"
+          ]
+        },
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_SELL",
+            "variables": {
+              "rt_id": "oil_lamp",
+              "rt_cents": "100"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_SELL_LIGHT"
+      },
+      {
+        "text": "回收 <item_name:candle> —— 50 点/件",
+        "condition": {
+          "math": [
+            "u_item_count( 'candle' ) > 0"
+          ]
+        },
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_SELL",
+            "variables": {
+              "rt_id": "candle",
+              "rt_cents": "50"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_SELL_LIGHT"
+      },
+      {
+        "text": "回收 <item_name:candle_small> —— 2 点/件",
+        "condition": {
+          "math": [
+            "u_item_count( 'candle_small' ) > 0"
+          ]
+        },
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_SELL",
+            "variables": {
+              "rt_id": "candle_small",
+              "rt_cents": "2"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_SELL_LIGHT"
+      },
+      {
+        "text": "回收 <item_name:glowstick> —— 10 点/件",
+        "condition": {
+          "math": [
+            "u_item_count( 'glowstick' ) > 0"
+          ]
+        },
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_SELL",
+            "variables": {
+              "rt_id": "glowstick",
+              "rt_cents": "10"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_SELL_LIGHT"
+      },
+      {
+        "text": "回收 <item_name:solar_cell> —— 100 点/件",
+        "condition": {
+          "math": [
+            "u_item_count( 'solar_cell' ) > 0"
+          ]
+        },
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_SELL",
+            "variables": {
+              "rt_id": "solar_cell",
+              "rt_cents": "100"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_SELL_LIGHT"
+      },
+      {
+        "text": "回收 <item_name:solar_cell_v2> —— 300 点/件",
+        "condition": {
+          "math": [
+            "u_item_count( 'solar_cell_v2' ) > 0"
+          ]
+        },
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_SELL",
+            "variables": {
+              "rt_id": "solar_cell_v2",
+              "rt_cents": "300"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_SELL_LIGHT"
+      },
+      {
+        "text": "回收 <item_name:battery_charger> —— 100 点/件",
+        "condition": {
+          "math": [
+            "u_item_count( 'battery_charger' ) > 0"
+          ]
+        },
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_SELL",
+            "variables": {
+              "rt_id": "battery_charger",
+              "rt_cents": "100"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_SELL_LIGHT"
+      },
+      {
+        "text": "回收 <item_name:light_battery_cell> —— 3 点/件",
+        "condition": {
+          "math": [
+            "u_item_count( 'light_battery_cell' ) > 0"
+          ]
+        },
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_SELL",
+            "variables": {
+              "rt_id": "light_battery_cell",
+              "rt_cents": "3"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_SELL_LIGHT"
+      },
+      {
+        "text": "回收 <item_name:medium_battery_cell> —— 6 点/件",
+        "condition": {
+          "math": [
+            "u_item_count( 'medium_battery_cell' ) > 0"
+          ]
+        },
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_SELL",
+            "variables": {
+              "rt_id": "medium_battery_cell",
+              "rt_cents": "6"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_SELL_LIGHT"
+      },
+      {
+        "text": "回收 <item_name:heavy_battery_cell> —— 35 点/件",
+        "condition": {
+          "math": [
+            "u_item_count( 'heavy_battery_cell' ) > 0"
+          ]
+        },
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_SELL",
+            "variables": {
+              "rt_id": "heavy_battery_cell",
+              "rt_cents": "35"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_SELL_LIGHT"
+      },
+      {
+        "text": "回收 <item_name:small_storage_battery> —— 500 点/件",
+        "condition": {
+          "math": [
+            "u_item_count( 'small_storage_battery' ) > 0"
+          ]
+        },
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_SELL",
+            "variables": {
+              "rt_id": "small_storage_battery",
+              "rt_cents": "500"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_SELL_LIGHT"
+      },
+      {
+        "text": "回收 <item_name:medium_storage_battery> —— 750 点/件",
+        "condition": {
+          "math": [
+            "u_item_count( 'medium_storage_battery' ) > 0"
+          ]
+        },
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_SELL",
+            "variables": {
+              "rt_id": "medium_storage_battery",
+              "rt_cents": "750"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_SELL_LIGHT"
+      },
+      {
+        "text": "回收 <item_name:storage_battery> —— 1500 点/件",
+        "condition": {
+          "math": [
+            "u_item_count( 'storage_battery' ) > 0"
+          ]
+        },
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_SELL",
+            "variables": {
+              "rt_id": "storage_battery",
+              "rt_cents": "1500"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_SELL_LIGHT"
+      },
+      {
+        "text": "回收 <item_name:large_storage_battery> —— 2500 点/件",
+        "condition": {
+          "math": [
+            "u_item_count( 'large_storage_battery' ) > 0"
+          ]
+        },
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_SELL",
+            "variables": {
+              "rt_id": "large_storage_battery",
+              "rt_cents": "2500"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_SELL_LIGHT"
+      },
+      {
+        "text": "回收 <item_name:battery_car> —— 500 点/件",
+        "condition": {
+          "math": [
+            "u_item_count( 'battery_car' ) > 0"
+          ]
+        },
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_SELL",
+            "variables": {
+              "rt_id": "battery_car",
+              "rt_cents": "500"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_SELL_LIGHT"
+      },
+      {
+        "text": "回收 <item_name:battery_motorbike> —— 250 点/件",
+        "condition": {
+          "math": [
+            "u_item_count( 'battery_motorbike' ) > 0"
+          ]
+        },
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_SELL",
+            "variables": {
+              "rt_id": "battery_motorbike",
+              "rt_cents": "250"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_SELL_LIGHT"
+      },
+      {
+        "text": "回收 <item_name:wearable_atomic_light> —— 1500 点/件",
+        "condition": {
+          "math": [
+            "u_item_count( 'wearable_atomic_light' ) > 0"
+          ]
+        },
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_SELL",
+            "variables": {
+              "rt_id": "wearable_atomic_light",
+              "rt_cents": "1500"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_SELL_LIGHT"
+      },
+      {
+        "text": "回收 <item_name:atomic_lamp> —— 4000 点/件",
+        "condition": {
+          "math": [
+            "u_item_count( 'atomic_lamp' ) > 0"
+          ]
+        },
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_SELL",
+            "variables": {
+              "rt_id": "atomic_lamp",
+              "rt_cents": "4000"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_SELL_LIGHT"
+      },
+      {
+        "text": "返回上级",
+        "topic": "TALK_RIVTECH_SELL_MENU"
+      },
+      {
+        "text": "退出 Rivtech_APP",
+        "topic": "TALK_DONE"
+      }
+    ]
+  }
+]

@@ -1,0 +1,1178 @@
+[
+  {
+    "type": "talk_topic",
+    "id": "TALK_RIVTECH_CAT_WEAR",
+    "dynamic_line": "服装护具的货架。 买入价 = 战后以物易物价值 × 100 信用点， 下单前先看清单位； 账户余额 <u_val:rt_cash> 点， 本机电量 <u_val:rt_power>， 每成交一笔再扣 10 点电。",
+    "responses": [
+      {
+        "text": "买入 <item_name:socks> —— 50 点/份",
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_BUY",
+            "variables": {
+              "rt_id": "socks",
+              "rt_cents": "50"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_CAT_WEAR"
+      },
+      {
+        "text": "买入 <item_name:tshirt> —— 50 点/份",
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_BUY",
+            "variables": {
+              "rt_id": "tshirt",
+              "rt_cents": "50"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_CAT_WEAR"
+      },
+      {
+        "text": "买入 <item_name:longshirt> —— 50 点/份",
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_BUY",
+            "variables": {
+              "rt_id": "longshirt",
+              "rt_cents": "50"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_CAT_WEAR"
+      },
+      {
+        "text": "买入 <item_name:dress_shirt> —— 50 点/份",
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_BUY",
+            "variables": {
+              "rt_id": "dress_shirt",
+              "rt_cents": "50"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_CAT_WEAR"
+      },
+      {
+        "text": "买入 <item_name:scarf> —— 50 点/份",
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_BUY",
+            "variables": {
+              "rt_id": "scarf",
+              "rt_cents": "50"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_CAT_WEAR"
+      },
+      {
+        "text": "买入 <item_name:pants> —— 100 点/份",
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_BUY",
+            "variables": {
+              "rt_id": "pants",
+              "rt_cents": "100"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_CAT_WEAR"
+      },
+      {
+        "text": "买入 <item_name:jeans> —— 150 点/份",
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_BUY",
+            "variables": {
+              "rt_id": "jeans",
+              "rt_cents": "150"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_CAT_WEAR"
+      },
+      {
+        "text": "买入 <item_name:pants_cargo> —— 250 点/份",
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_BUY",
+            "variables": {
+              "rt_id": "pants_cargo",
+              "rt_cents": "250"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_CAT_WEAR"
+      },
+      {
+        "text": "买入 <item_name:gloves_work> —— 100 点/份",
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_BUY",
+            "variables": {
+              "rt_id": "gloves_work",
+              "rt_cents": "100"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_CAT_WEAR"
+      },
+      {
+        "text": "买入 <item_name:sweater> —— 100 点/份",
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_BUY",
+            "variables": {
+              "rt_id": "sweater",
+              "rt_cents": "100"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_CAT_WEAR"
+      },
+      {
+        "text": "买入 <item_name:gloves_leather> —— 150 点/份",
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_BUY",
+            "variables": {
+              "rt_id": "gloves_leather",
+              "rt_cents": "150"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_CAT_WEAR"
+      },
+      {
+        "text": "买入 <item_name:jacket_light> —— 250 点/份",
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_BUY",
+            "variables": {
+              "rt_id": "jacket_light",
+              "rt_cents": "250"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_CAT_WEAR"
+      },
+      {
+        "text": "买入 <item_name:mask_dust> —— 10 点/份",
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_BUY",
+            "variables": {
+              "rt_id": "mask_dust",
+              "rt_cents": "10"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_CAT_WEAR"
+      },
+      {
+        "text": "买入 <item_name:helmet_ball> —— 250 点/份",
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_BUY",
+            "variables": {
+              "rt_id": "helmet_ball",
+              "rt_cents": "250"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_CAT_WEAR"
+      },
+      {
+        "text": "买入 <item_name:boots> —— 750 点/份",
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_BUY",
+            "variables": {
+              "rt_id": "boots",
+              "rt_cents": "750"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_CAT_WEAR"
+      },
+      {
+        "text": "买入 <item_name:jacket_leather> —— 750 点/份",
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_BUY",
+            "variables": {
+              "rt_id": "jacket_leather",
+              "rt_cents": "750"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_CAT_WEAR"
+      },
+      {
+        "text": "买入 <item_name:coat_winter> —— 750 点/份",
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_BUY",
+            "variables": {
+              "rt_id": "coat_winter",
+              "rt_cents": "750"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_CAT_WEAR"
+      },
+      {
+        "text": "买入 <item_name:cloak> —— 500 点/份",
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_BUY",
+            "variables": {
+              "rt_id": "cloak",
+              "rt_cents": "500"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_CAT_WEAR"
+      },
+      {
+        "text": "买入 <item_name:poncho> —— 750 点/份",
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_BUY",
+            "variables": {
+              "rt_id": "poncho",
+              "rt_cents": "750"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_CAT_WEAR"
+      },
+      {
+        "text": "买入 <item_name:mask_filter> —— 250 点/份",
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_BUY",
+            "variables": {
+              "rt_id": "mask_filter",
+              "rt_cents": "250"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_CAT_WEAR"
+      },
+      {
+        "text": "买入 <item_name:helmet_bike> —— 250 点/份",
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_BUY",
+            "variables": {
+              "rt_id": "helmet_bike",
+              "rt_cents": "250"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_CAT_WEAR"
+      },
+      {
+        "text": "买入 <item_name:kevlar> —— 1250 点/份",
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_BUY",
+            "variables": {
+              "rt_id": "kevlar",
+              "rt_cents": "1250"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_CAT_WEAR"
+      },
+      {
+        "text": "买入 <item_name:ballistic_vest_esapi> —— 1000 点/份",
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_BUY",
+            "variables": {
+              "rt_id": "ballistic_vest_esapi",
+              "rt_cents": "1000"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_CAT_WEAR"
+      },
+      {
+        "text": "返回上级",
+        "topic": "TALK_RIVTECH_APP_MAIN"
+      },
+      {
+        "text": "退出 Rivtech_APP",
+        "topic": "TALK_DONE"
+      }
+    ]
+  },
+  {
+    "type": "talk_topic",
+    "id": "TALK_RIVTECH_SELL_WEAR",
+    "dynamic_line": "回收口的服装护具清单， 只显示你身上真有的货物。 回收价 = 价值 ÷ 100 × 件数， 取整入账。",
+    "responses": [
+      {
+        "text": "回收 <item_name:socks> —— 50 点/件",
+        "condition": {
+          "math": [
+            "u_item_count( 'socks' ) > 0"
+          ]
+        },
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_SELL",
+            "variables": {
+              "rt_id": "socks",
+              "rt_cents": "50"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_SELL_WEAR"
+      },
+      {
+        "text": "回收 <item_name:tshirt> —— 50 点/件",
+        "condition": {
+          "math": [
+            "u_item_count( 'tshirt' ) > 0"
+          ]
+        },
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_SELL",
+            "variables": {
+              "rt_id": "tshirt",
+              "rt_cents": "50"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_SELL_WEAR"
+      },
+      {
+        "text": "回收 <item_name:longshirt> —— 50 点/件",
+        "condition": {
+          "math": [
+            "u_item_count( 'longshirt' ) > 0"
+          ]
+        },
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_SELL",
+            "variables": {
+              "rt_id": "longshirt",
+              "rt_cents": "50"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_SELL_WEAR"
+      },
+      {
+        "text": "回收 <item_name:dress_shirt> —— 50 点/件",
+        "condition": {
+          "math": [
+            "u_item_count( 'dress_shirt' ) > 0"
+          ]
+        },
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_SELL",
+            "variables": {
+              "rt_id": "dress_shirt",
+              "rt_cents": "50"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_SELL_WEAR"
+      },
+      {
+        "text": "回收 <item_name:scarf> —— 50 点/件",
+        "condition": {
+          "math": [
+            "u_item_count( 'scarf' ) > 0"
+          ]
+        },
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_SELL",
+            "variables": {
+              "rt_id": "scarf",
+              "rt_cents": "50"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_SELL_WEAR"
+      },
+      {
+        "text": "回收 <item_name:pants> —— 100 点/件",
+        "condition": {
+          "math": [
+            "u_item_count( 'pants' ) > 0"
+          ]
+        },
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_SELL",
+            "variables": {
+              "rt_id": "pants",
+              "rt_cents": "100"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_SELL_WEAR"
+      },
+      {
+        "text": "回收 <item_name:jeans> —— 150 点/件",
+        "condition": {
+          "math": [
+            "u_item_count( 'jeans' ) > 0"
+          ]
+        },
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_SELL",
+            "variables": {
+              "rt_id": "jeans",
+              "rt_cents": "150"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_SELL_WEAR"
+      },
+      {
+        "text": "回收 <item_name:pants_cargo> —— 250 点/件",
+        "condition": {
+          "math": [
+            "u_item_count( 'pants_cargo' ) > 0"
+          ]
+        },
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_SELL",
+            "variables": {
+              "rt_id": "pants_cargo",
+              "rt_cents": "250"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_SELL_WEAR"
+      },
+      {
+        "text": "回收 <item_name:gloves_work> —— 100 点/件",
+        "condition": {
+          "math": [
+            "u_item_count( 'gloves_work' ) > 0"
+          ]
+        },
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_SELL",
+            "variables": {
+              "rt_id": "gloves_work",
+              "rt_cents": "100"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_SELL_WEAR"
+      },
+      {
+        "text": "回收 <item_name:sweater> —— 100 点/件",
+        "condition": {
+          "math": [
+            "u_item_count( 'sweater' ) > 0"
+          ]
+        },
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_SELL",
+            "variables": {
+              "rt_id": "sweater",
+              "rt_cents": "100"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_SELL_WEAR"
+      },
+      {
+        "text": "回收 <item_name:gloves_leather> —— 150 点/件",
+        "condition": {
+          "math": [
+            "u_item_count( 'gloves_leather' ) > 0"
+          ]
+        },
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_SELL",
+            "variables": {
+              "rt_id": "gloves_leather",
+              "rt_cents": "150"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_SELL_WEAR"
+      },
+      {
+        "text": "回收 <item_name:jacket_light> —— 250 点/件",
+        "condition": {
+          "math": [
+            "u_item_count( 'jacket_light' ) > 0"
+          ]
+        },
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_SELL",
+            "variables": {
+              "rt_id": "jacket_light",
+              "rt_cents": "250"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_SELL_WEAR"
+      },
+      {
+        "text": "回收 <item_name:mask_dust> —— 10 点/件",
+        "condition": {
+          "math": [
+            "u_item_count( 'mask_dust' ) > 0"
+          ]
+        },
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_SELL",
+            "variables": {
+              "rt_id": "mask_dust",
+              "rt_cents": "10"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_SELL_WEAR"
+      },
+      {
+        "text": "回收 <item_name:helmet_ball> —— 250 点/件",
+        "condition": {
+          "math": [
+            "u_item_count( 'helmet_ball' ) > 0"
+          ]
+        },
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_SELL",
+            "variables": {
+              "rt_id": "helmet_ball",
+              "rt_cents": "250"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_SELL_WEAR"
+      },
+      {
+        "text": "回收 <item_name:boots> —— 750 点/件",
+        "condition": {
+          "math": [
+            "u_item_count( 'boots' ) > 0"
+          ]
+        },
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_SELL",
+            "variables": {
+              "rt_id": "boots",
+              "rt_cents": "750"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_SELL_WEAR"
+      },
+      {
+        "text": "回收 <item_name:jacket_leather> —— 750 点/件",
+        "condition": {
+          "math": [
+            "u_item_count( 'jacket_leather' ) > 0"
+          ]
+        },
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_SELL",
+            "variables": {
+              "rt_id": "jacket_leather",
+              "rt_cents": "750"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_SELL_WEAR"
+      },
+      {
+        "text": "回收 <item_name:coat_winter> —— 750 点/件",
+        "condition": {
+          "math": [
+            "u_item_count( 'coat_winter' ) > 0"
+          ]
+        },
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_SELL",
+            "variables": {
+              "rt_id": "coat_winter",
+              "rt_cents": "750"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_SELL_WEAR"
+      },
+      {
+        "text": "回收 <item_name:cloak> —— 500 点/件",
+        "condition": {
+          "math": [
+            "u_item_count( 'cloak' ) > 0"
+          ]
+        },
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_SELL",
+            "variables": {
+              "rt_id": "cloak",
+              "rt_cents": "500"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_SELL_WEAR"
+      },
+      {
+        "text": "回收 <item_name:poncho> —— 750 点/件",
+        "condition": {
+          "math": [
+            "u_item_count( 'poncho' ) > 0"
+          ]
+        },
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_SELL",
+            "variables": {
+              "rt_id": "poncho",
+              "rt_cents": "750"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_SELL_WEAR"
+      },
+      {
+        "text": "回收 <item_name:mask_filter> —— 250 点/件",
+        "condition": {
+          "math": [
+            "u_item_count( 'mask_filter' ) > 0"
+          ]
+        },
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_SELL",
+            "variables": {
+              "rt_id": "mask_filter",
+              "rt_cents": "250"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_SELL_WEAR"
+      },
+      {
+        "text": "回收 <item_name:helmet_bike> —— 250 点/件",
+        "condition": {
+          "math": [
+            "u_item_count( 'helmet_bike' ) > 0"
+          ]
+        },
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_SELL",
+            "variables": {
+              "rt_id": "helmet_bike",
+              "rt_cents": "250"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_SELL_WEAR"
+      },
+      {
+        "text": "回收 <item_name:kevlar> —— 1250 点/件",
+        "condition": {
+          "math": [
+            "u_item_count( 'kevlar' ) > 0"
+          ]
+        },
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_SELL",
+            "variables": {
+              "rt_id": "kevlar",
+              "rt_cents": "1250"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_SELL_WEAR"
+      },
+      {
+        "text": "回收 <item_name:ballistic_vest_esapi> —— 1000 点/件",
+        "condition": {
+          "math": [
+            "u_item_count( 'ballistic_vest_esapi' ) > 0"
+          ]
+        },
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_SELL",
+            "variables": {
+              "rt_id": "ballistic_vest_esapi",
+              "rt_cents": "1000"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_SELL_WEAR"
+      },
+      {
+        "text": "返回上级",
+        "topic": "TALK_RIVTECH_SELL_MENU"
+      },
+      {
+        "text": "退出 Rivtech_APP",
+        "topic": "TALK_DONE"
+      }
+    ]
+  },
+  {
+    "type": "talk_topic",
+    "id": "TALK_RIVTECH_CAT_MED",
+    "dynamic_line": "医疗药品的货架。 买入价 = 战后以物易物价值 × 100 信用点， 下单前先看清单位； 账户余额 <u_val:rt_cash> 点， 本机电量 <u_val:rt_power>， 每成交一笔再扣 10 点电。",
+    "responses": [
+      {
+        "text": "买入 <item_name:cotton_ball> —— 5 点/份",
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_BUY",
+            "variables": {
+              "rt_id": "cotton_ball",
+              "rt_cents": "5"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_CAT_MED"
+      },
+      {
+        "text": "买入 <item_name:bandages> —— 20 点/份",
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_BUY",
+            "variables": {
+              "rt_id": "bandages",
+              "rt_cents": "20"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_CAT_MED"
+      },
+      {
+        "text": "买入 <item_name:aspirin> —— 20 点/份",
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_BUY",
+            "variables": {
+              "rt_id": "aspirin",
+              "rt_cents": "20"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_CAT_MED"
+      },
+      {
+        "text": "买入 <item_name:ibuprofen> —— 30 点/份",
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_BUY",
+            "variables": {
+              "rt_id": "ibuprofen",
+              "rt_cents": "30"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_CAT_MED"
+      },
+      {
+        "text": "买入 <item_name:iodine> —— 100 点/份",
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_BUY",
+            "variables": {
+              "rt_id": "iodine",
+              "rt_cents": "100"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_CAT_MED"
+      },
+      {
+        "text": "买入 <item_name:eyedrops> —— 30 点/份",
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_BUY",
+            "variables": {
+              "rt_id": "eyedrops",
+              "rt_cents": "30"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_CAT_MED"
+      },
+      {
+        "text": "买入 <item_name:naproxen> —— 50 点/份",
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_BUY",
+            "variables": {
+              "rt_id": "naproxen",
+              "rt_cents": "50"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_CAT_MED"
+      },
+      {
+        "text": "买入 <item_name:syringe> —— 10 点/份",
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_BUY",
+            "variables": {
+              "rt_id": "syringe",
+              "rt_cents": "10"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_CAT_MED"
+      },
+      {
+        "text": "买入 <item_name:prozac> —— 50 点/份",
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_BUY",
+            "variables": {
+              "rt_id": "prozac",
+              "rt_cents": "50"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_CAT_MED"
+      },
+      {
+        "text": "买入 <item_name:adderall> —— 7 点/份",
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_BUY",
+            "variables": {
+              "rt_id": "adderall",
+              "rt_cents": "7"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_CAT_MED"
+      },
+      {
+        "text": "买入 <item_name:disinfectant> —— 50 点/份",
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_BUY",
+            "variables": {
+              "rt_id": "disinfectant",
+              "rt_cents": "50"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_CAT_MED"
+      },
+      {
+        "text": "买入 <item_name:tampon> —— 200 点/份",
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_BUY",
+            "variables": {
+              "rt_id": "tampon",
+              "rt_cents": "200"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_CAT_MED"
+      },
+      {
+        "text": "买入 <item_name:adrenaline_injector> —— 1000 点/份",
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_BUY",
+            "variables": {
+              "rt_id": "adrenaline_injector",
+              "rt_cents": "1000"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_CAT_MED"
+      },
+      {
+        "text": "返回上级",
+        "topic": "TALK_RIVTECH_APP_MAIN"
+      },
+      {
+        "text": "退出 Rivtech_APP",
+        "topic": "TALK_DONE"
+      }
+    ]
+  },
+  {
+    "type": "talk_topic",
+    "id": "TALK_RIVTECH_SELL_MED",
+    "dynamic_line": "回收口的医疗药品清单， 只显示你身上真有的货物。 回收价 = 价值 ÷ 100 × 件数， 取整入账。",
+    "responses": [
+      {
+        "text": "回收 <item_name:cotton_ball> —— 5 点/件",
+        "condition": {
+          "math": [
+            "u_item_count( 'cotton_ball' ) > 0"
+          ]
+        },
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_SELL",
+            "variables": {
+              "rt_id": "cotton_ball",
+              "rt_cents": "5"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_SELL_MED"
+      },
+      {
+        "text": "回收 <item_name:bandages> —— 20 点/件",
+        "condition": {
+          "math": [
+            "u_item_count( 'bandages' ) > 0"
+          ]
+        },
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_SELL",
+            "variables": {
+              "rt_id": "bandages",
+              "rt_cents": "20"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_SELL_MED"
+      },
+      {
+        "text": "回收 <item_name:aspirin> —— 20 点/件",
+        "condition": {
+          "math": [
+            "u_item_count( 'aspirin' ) > 0"
+          ]
+        },
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_SELL",
+            "variables": {
+              "rt_id": "aspirin",
+              "rt_cents": "20"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_SELL_MED"
+      },
+      {
+        "text": "回收 <item_name:ibuprofen> —— 30 点/件",
+        "condition": {
+          "math": [
+            "u_item_count( 'ibuprofen' ) > 0"
+          ]
+        },
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_SELL",
+            "variables": {
+              "rt_id": "ibuprofen",
+              "rt_cents": "30"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_SELL_MED"
+      },
+      {
+        "text": "回收 <item_name:iodine> —— 100 点/件",
+        "condition": {
+          "math": [
+            "u_item_count( 'iodine' ) > 0"
+          ]
+        },
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_SELL",
+            "variables": {
+              "rt_id": "iodine",
+              "rt_cents": "100"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_SELL_MED"
+      },
+      {
+        "text": "回收 <item_name:eyedrops> —— 30 点/件",
+        "condition": {
+          "math": [
+            "u_item_count( 'eyedrops' ) > 0"
+          ]
+        },
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_SELL",
+            "variables": {
+              "rt_id": "eyedrops",
+              "rt_cents": "30"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_SELL_MED"
+      },
+      {
+        "text": "回收 <item_name:naproxen> —— 50 点/件",
+        "condition": {
+          "math": [
+            "u_item_count( 'naproxen' ) > 0"
+          ]
+        },
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_SELL",
+            "variables": {
+              "rt_id": "naproxen",
+              "rt_cents": "50"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_SELL_MED"
+      },
+      {
+        "text": "回收 <item_name:syringe> —— 10 点/件",
+        "condition": {
+          "math": [
+            "u_item_count( 'syringe' ) > 0"
+          ]
+        },
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_SELL",
+            "variables": {
+              "rt_id": "syringe",
+              "rt_cents": "10"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_SELL_MED"
+      },
+      {
+        "text": "回收 <item_name:prozac> —— 50 点/件",
+        "condition": {
+          "math": [
+            "u_item_count( 'prozac' ) > 0"
+          ]
+        },
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_SELL",
+            "variables": {
+              "rt_id": "prozac",
+              "rt_cents": "50"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_SELL_MED"
+      },
+      {
+        "text": "回收 <item_name:adderall> —— 7 点/件",
+        "condition": {
+          "math": [
+            "u_item_count( 'adderall' ) > 0"
+          ]
+        },
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_SELL",
+            "variables": {
+              "rt_id": "adderall",
+              "rt_cents": "7"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_SELL_MED"
+      },
+      {
+        "text": "回收 <item_name:disinfectant> —— 50 点/件",
+        "condition": {
+          "math": [
+            "u_item_count( 'disinfectant' ) > 0"
+          ]
+        },
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_SELL",
+            "variables": {
+              "rt_id": "disinfectant",
+              "rt_cents": "50"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_SELL_MED"
+      },
+      {
+        "text": "回收 <item_name:tampon> —— 200 点/件",
+        "condition": {
+          "math": [
+            "u_item_count( 'tampon' ) > 0"
+          ]
+        },
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_SELL",
+            "variables": {
+              "rt_id": "tampon",
+              "rt_cents": "200"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_SELL_MED"
+      },
+      {
+        "text": "回收 <item_name:adrenaline_injector> —— 1000 点/件",
+        "condition": {
+          "math": [
+            "u_item_count( 'adrenaline_injector' ) > 0"
+          ]
+        },
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_SELL",
+            "variables": {
+              "rt_id": "adrenaline_injector",
+              "rt_cents": "1000"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_SELL_MED"
+      },
+      {
+        "text": "返回上级",
+        "topic": "TALK_RIVTECH_SELL_MENU"
+      },
+      {
+        "text": "退出 Rivtech_APP",
+        "topic": "TALK_DONE"
+      }
+    ]
+  }
+]

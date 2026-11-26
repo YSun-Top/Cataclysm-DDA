@@ -1,0 +1,42 @@
+[
+  {
+    "type": "talk_topic",
+    "id": "TALK_RIVTECH_APP_MAIN",
+    "//": "这台对话的 beta 是正在使用的智能手机/笔记本电脑本身（ 由 EOC_RIVTECH_APP_ACTIVATE 的裸 open_dialogue 传下来 ） ， 所以 n_ 前缀仍然指向设备； 余额与电量读的是启动时镜像的角色变量 rt_cash / rt_power。",
+    "dynamic_line": "屏幕亮起， Rivtech 网购终端的登录页闪过一行小字： 欢迎回来， 尊贵的客户。\n\n账户余额： <u_val:rt_cash> 信用点（ 1 点 = 1 美分 ） 。\n本机电量： <u_val:rt_power> 。\n\n买入价 = 物品的战后以物易物价值 × 100， 回收价 = 价值 ÷ 100 × 件数， 也就是说买进卖出要亏一万倍， 指望倒卖发财不如出门搜刮。 每成交一笔再扣 10 点电。",
+    "responses": [
+      { "text": "工具五金", "topic": "TALK_RIVTECH_CAT_TOOL" },
+      { "text": "电子设备", "topic": "TALK_RIVTECH_CAT_ELEC" },
+      { "text": "照明与储电", "topic": "TALK_RIVTECH_CAT_LIGHT" },
+      { "text": "户外露营", "topic": "TALK_RIVTECH_CAT_OUTDOOR" },
+      { "text": "冷兵器", "topic": "TALK_RIVTECH_CAT_MELEE" },
+      { "text": "枪械", "topic": "TALK_RIVTECH_CAT_GUN" },
+      { "text": "弹药", "topic": "TALK_RIVTECH_CAT_AMMO" },
+      { "text": "服装护具", "topic": "TALK_RIVTECH_CAT_WEAR" },
+      { "text": "医疗药品", "topic": "TALK_RIVTECH_CAT_MED" },
+      { "text": "食品饮品", "topic": "TALK_RIVTECH_CAT_FOOD" },
+      { "text": "回收货物", "topic": "TALK_RIVTECH_SELL_MENU" },
+      { "text": "退出 Rivtech_APP", "topic": "TALK_DONE" }
+    ]
+  },
+  {
+    "type": "talk_topic",
+    "id": "TALK_RIVTECH_SELL_MENU",
+    "//": "纯 JSON 拿不到库存里被选中物品的 itype， 也就没有价格可查， 所以回收只开放价目表内的种类； 下面的分类目录会用 u_item_count 过滤， 只显示你身上真有的东西。",
+    "dynamic_line": "回收口打开了。\n\n账户余额： <u_val:rt_cash> 信用点。\n\n回收价 = 价值 ÷ 100 × 件数， 取整入账， 折算下来连 1 点都不到的碎料会被原样退回。 想批量卖出高价货， 就得多攒几件。",
+    "responses": [
+      { "text": "回收 · 工具五金", "topic": "TALK_RIVTECH_SELL_TOOL" },
+      { "text": "回收 · 电子设备", "topic": "TALK_RIVTECH_SELL_ELEC" },
+      { "text": "回收 · 照明与储电", "topic": "TALK_RIVTECH_SELL_LIGHT" },
+      { "text": "回收 · 户外露营", "topic": "TALK_RIVTECH_SELL_OUTDOOR" },
+      { "text": "回收 · 冷兵器", "topic": "TALK_RIVTECH_SELL_MELEE" },
+      { "text": "回收 · 枪械", "topic": "TALK_RIVTECH_SELL_GUN" },
+      { "text": "回收 · 弹药", "topic": "TALK_RIVTECH_SELL_AMMO" },
+      { "text": "回收 · 服装护具", "topic": "TALK_RIVTECH_SELL_WEAR" },
+      { "text": "回收 · 医疗药品", "topic": "TALK_RIVTECH_SELL_MED" },
+      { "text": "回收 · 食品饮品", "topic": "TALK_RIVTECH_SELL_FOOD" },
+      { "text": "返回上级", "topic": "TALK_RIVTECH_APP_MAIN" },
+      { "text": "退出 Rivtech_APP", "topic": "TALK_DONE" }
+    ]
+  }
+]

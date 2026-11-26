@@ -1,0 +1,18 @@
+[
+  {
+    "id": "tp_translocate",
+    "type": "SPELL",
+    "name": "空间置换",
+    "description": "打开你已经登记的传送门列表，把你瞬间送到其中一座门所在的 overmap 地块。 由设备释放时不消耗任何施法者的能量，只吃设备的电量。",
+    "valid_targets": [ "self" ],
+    "effect": "translocate",
+    "shape": "blast",
+    "difficulty": 0,
+    "max_level": 1,
+    "base_casting_time": 200,
+    "base_energy_cost": 0,
+    "energy_source": "NONE",
+    "spell_class": "NONE",
+    "flags": [ "SILENT", "NO_HANDS", "NO_LEGS", "NO_FAIL", "NON_MAGICAL" ]
+  }
+]

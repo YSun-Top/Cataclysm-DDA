@@ -1,0 +1,78 @@
+[
+  {
+    "type": "effect_on_condition",
+    "id": "EOC_RIVTECH_APP_ACTIVATE",
+    "//:1": "由设备 use_action 里的 effect_on_conditions actor 触发： 此时 alpha = 玩家， beta = 被使用的这台设备， 所以 n_ 读写的是设备电量（ 1 点 = 1 毫焦 = 电池仓里的 1 发电池 ） 。",
+    "//:2": "裸 open_dialogue 在 member 为空时会把 beta 原样交给新对话， 于是 itype 的 chat_topics 成为起始话题， 后面的菜单里继续能用 n_val('power') 扣电。",
+    "//:3": "cash 是角色的账户余额（ 美分 ） ， 属于 legacy 属性所以能直接用 u_val('cash') 读写； 但显示用的 <u_val:x> 读的是角色变量表而不是 cash 字段， 所以启动时先把它镜像到角色变量 rt_cash / rt_power。",
+    "condition": { "math": [ "n_val('power') >= 15" ] },
+    "effect": [
+      { "math": [ "n_val('power') -= 1" ] },
+      { "math": [ "u_rt_cash = u_val('cash')" ] },
+      { "math": [ "u_rt_power = n_val('power')" ] },
+      "open_dialogue"
+    ],
+    "false_effect": [
+      { "u_message": "电量太低了， Rivtech_APP 无法启动。", "popup": true, "type": "bad" }
+    ]
+  },
+  {
+    "type": "effect_on_condition",
+    "id": "EOC_RIVTECH_APP_BUY",
+    "//:1": "买入： rt_cents 是目录里硬编码的单价（ Barter value 换算成美分 ， 也就是信用点 ） ， 总价 = 单价 × 份数 ， 等价于需求里的 Barter value(美元) × 100。",
+    "//:2": "math 里读 context 变量必须加下划线前缀 （ 见 src/math_parser.cpp 的 new_var ） ， 不加会被当成全局变量。",
+    "//:3": "num_input 的第二个参数是取消时的返回值 ， 所以取消必须落回 0 ， 否则一按 ESC 也照样成交。",
+    "condition": { "expects_vars": [ "rt_id", "rt_cents" ] },
+    "effect": [
+      { "math": [ "_rt_n = num_input( '要买几份？ （输入 0 取消）', 0 )" ] },
+      { "if": { "math": [ "_rt_n <= 0" ] },
+        "then": { "u_message": "你退回了订单页面， 什么都没买。" },
+        "else": [
+          { "math": [ "_rt_total = _rt_cents * _rt_n" ] },
+          { "if": { "math": [ "u_val('cash') < _rt_total" ] },
+            "then": { "u_message": "信用点不足： <context_val:rt_n> 份<item_name:<context_val:rt_id>>要 <context_val:rt_total> 点， 账户里只有 <u_val:rt_cash> 点。", "type": "bad" },
+            "else": [
+              { "math": [ "u_val('cash') -= _rt_total" ] },
+              { "math": [ "n_val('power') -= 10" ] },
+              { "u_spawn_item": { "context_val": "rt_id" }, "count": { "context_val": "rt_n" }, "suppress_message": true },
+              { "math": [ "u_rt_cash = u_val('cash')" ] },
+              { "math": [ "u_rt_power = n_val('power')" ] },
+              { "u_message": "无人机把 <context_val:rt_n> 份<item_name:<context_val:rt_id>>丢给了你。 花费 <context_val:rt_total> 点， 余额 <u_val:rt_cash> 点， 本机电量 <u_val:rt_power>。", "type": "good" }
+            ] }
+        ] }
+    ]
+  },
+  {
+    "type": "effect_on_condition",
+    "id": "EOC_RIVTECH_APP_SELL",
+    "//:1": "回收： 只认价目表里的物品， 因为纯 JSON 拿不到库存选中项的 itype ， 也就无从定价。 身上件数大于 1 才弹批量提示。",
+    "//:2": "add_value = Barter value(美元) × 数量 ÷ 100 ； 换成以美分为单位的信用点就是 _rt_cents × _rt_n ÷ 10000 。 需求里的 add_value 是 int ， 而信用点账户只能存整数 ， 所以 0.1 点的下限等价于取整后不足 1 点 —— 直接按取整结果判定 ， 免得出现 「 吞了货却入账 0 点 」 。",
+    "condition": { "expects_vars": [ "rt_id", "rt_cents" ] },
+    "effect": [
+      { "math": [ "_rt_have = u_item_count( _rt_id )" ] },
+      { "if": { "math": [ "_rt_have <= 0" ] },
+        "then": { "u_message": "你身上没有<item_name:<context_val:rt_id>>， 回收口空转了两下。", "type": "bad" },
+        "else": [
+          { "if": { "math": [ "_rt_have > 1" ] },
+            "then": { "math": [ "_rt_n = num_input( '回收几件？ （输入 0 取消）', 0 )" ] },
+            "else": { "math": [ "_rt_n = 1" ] } },
+          { "math": [ "_rt_n = clamp( _rt_n, 0, _rt_have )" ] },
+          { "if": { "math": [ "_rt_n <= 0" ] },
+            "then": { "u_message": "你把手里的东西收了回来。" },
+            "else": [
+              { "math": [ "_rt_gain = floor( _rt_cents * _rt_n / 10000 )" ] },
+              { "if": { "math": [ "_rt_gain < 1" ] },
+                "then": { "u_message": "价值太低无法售卖：<context_val:rt_n> 件<item_name:<context_val:rt_id>>折算下来连 1 点都不到， 连运费都不够， 回收口把东西吐了回来。", "type": "bad" },
+                "else": [
+                  { "u_consume_item": { "context_val": "rt_id" }, "count": { "context_val": "rt_n" } },
+                  { "math": [ "u_val('cash') += _rt_gain" ] },
+                  { "math": [ "n_val('power') -= 10" ] },
+                  { "math": [ "u_rt_cash = u_val('cash')" ] },
+                  { "math": [ "u_rt_power = n_val('power')" ] },
+                  { "u_message": "回收口吞下了 <context_val:rt_n> 件<item_name:<context_val:rt_id>>。 入账 <context_val:rt_gain> 点， 余额 <u_val:rt_cash> 点， 本机电量 <u_val:rt_power>。", "type": "good" }
+                ] }
+            ] }
+        ] }
+    ]
+  }
+]

@@ -1,0 +1,11 @@
+[
+  {
+    "type": "MOD_INFO",
+    "id": "teleportation_tech",
+    "name": "传送技术",
+    "authors": [ "Qoder" ],
+    "description": "移植自 BN 的 Teleportation mod：可制造的传送锚点、传送基站与便携遥控器。 把锚点展开在你想要标记的位置，检查一次就能把这片 overmap 地块登记进你的传送网络，之后随时用遥控器跳回来。 遥控器可以插到载具电池、UPS 或太阳能背包上充电。",
+    "category": "misc_additions",
+    "dependencies": [ "dda" ]
+  }
+]

@@ -1,0 +1,14 @@
+[
+  {
+    "id": "schematics_teleportation",
+    "type": "ITEM",
+    "subtypes": [ "BOOK" ],
+    "name": { "str_sp": "传送网络图纸" },
+    "description": "一堆零散的实验记录、便利贴和打印稿，上面写着某些诡异的时空方程和电路图。 仔细读下去，你大致能拼出稳定的点对点传送技术该怎么做：锚点、基站，还有那只遥控器。",
+    "copy-from": "schematics_generic",
+    "required_level": 6,
+    "max_level": 10,
+    "intelligence": 10,
+    "time": "45 m"
+  }
+]

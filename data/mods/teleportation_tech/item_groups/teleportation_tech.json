@@ -1,0 +1,16 @@
+[
+  {
+    "id": "science",
+    "type": "item_group",
+    "//": "扩充原版 science 组：图纸和少量成品遥控器会随实验室战利品出现，和 BN 的掉落思路一致。",
+    "copy-from": "science",
+    "extend": { "items": [ [ "schematics_teleportation", 2 ], [ "tp_remote", 1 ] ] }
+  },
+  {
+    "id": "schematics",
+    "type": "item_group",
+    "//": "扩充原版 schematics 组：图纸本身也归到这一堆图纸里。",
+    "copy-from": "schematics",
+    "extend": { "items": [ [ "schematics_teleportation", 10 ] ] }
+  }
+]

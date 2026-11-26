@@ -1,0 +1,869 @@
+[
+  {
+    "type": "talk_topic",
+    "id": "TALK_RIVTECH_CAT_FOOD",
+    "dynamic_line": "食品饮品的货架。 买入价 = 战后以物易物价值 × 100 信用点， 下单前先看清单位； 账户余额 <u_val:rt_cash> 点， 本机电量 <u_val:rt_power>， 每成交一笔再扣 10 点电。",
+    "responses": [
+      {
+        "text": "买入 <item_name:salt> —— 2 点/份",
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_BUY",
+            "variables": {
+              "rt_id": "salt",
+              "rt_cents": "2"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_CAT_FOOD"
+      },
+      {
+        "text": "买入 <item_name:sugar> —— 4 点/份",
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_BUY",
+            "variables": {
+              "rt_id": "sugar",
+              "rt_cents": "4"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_CAT_FOOD"
+      },
+      {
+        "text": "买入 <item_name:flour> —— 10 点/份",
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_BUY",
+            "variables": {
+              "rt_id": "flour",
+              "rt_cents": "10"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_CAT_FOOD"
+      },
+      {
+        "text": "买入 <item_name:popcorn> —— 6 点/份",
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_BUY",
+            "variables": {
+              "rt_id": "popcorn",
+              "rt_cents": "6"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_CAT_FOOD"
+      },
+      {
+        "text": "买入 <item_name:carrot> —— 8 点/份",
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_BUY",
+            "variables": {
+              "rt_id": "carrot",
+              "rt_cents": "8"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_CAT_FOOD"
+      },
+      {
+        "text": "买入 <item_name:cooking_oil> —— 1 点/份",
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_BUY",
+            "variables": {
+              "rt_id": "cooking_oil",
+              "rt_cents": "1"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_CAT_FOOD"
+      },
+      {
+        "text": "买入 <item_name:apple> —— 40 点/份",
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_BUY",
+            "variables": {
+              "rt_id": "apple",
+              "rt_cents": "40"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_CAT_FOOD"
+      },
+      {
+        "text": "买入 <item_name:cereal> —— 25 点/份",
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_BUY",
+            "variables": {
+              "rt_id": "cereal",
+              "rt_cents": "25"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_CAT_FOOD"
+      },
+      {
+        "text": "买入 <item_name:mashed_potato> —— 30 点/份",
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_BUY",
+            "variables": {
+              "rt_id": "mashed_potato",
+              "rt_cents": "30"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_CAT_FOOD"
+      },
+      {
+        "text": "买入 <item_name:bread> —— 50 点/份",
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_BUY",
+            "variables": {
+              "rt_id": "bread",
+              "rt_cents": "50"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_CAT_FOOD"
+      },
+      {
+        "text": "买入 <item_name:tomato> —— 50 点/份",
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_BUY",
+            "variables": {
+              "rt_id": "tomato",
+              "rt_cents": "50"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_CAT_FOOD"
+      },
+      {
+        "text": "买入 <item_name:cheese> —— 86 点/份",
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_BUY",
+            "variables": {
+              "rt_id": "cheese",
+              "rt_cents": "86"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_CAT_FOOD"
+      },
+      {
+        "text": "买入 <item_name:meat> —— 50 点/份",
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_BUY",
+            "variables": {
+              "rt_id": "meat",
+              "rt_cents": "50"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_CAT_FOOD"
+      },
+      {
+        "text": "买入 <item_name:fish> —— 50 点/份",
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_BUY",
+            "variables": {
+              "rt_id": "fish",
+              "rt_cents": "50"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_CAT_FOOD"
+      },
+      {
+        "text": "买入 <item_name:noodles_fast> —— 100 点/份",
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_BUY",
+            "variables": {
+              "rt_id": "noodles_fast",
+              "rt_cents": "100"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_CAT_FOOD"
+      },
+      {
+        "text": "买入 <item_name:rice_cooked> —— 50 点/份",
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_BUY",
+            "variables": {
+              "rt_id": "rice_cooked",
+              "rt_cents": "50"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_CAT_FOOD"
+      },
+      {
+        "text": "买入 <item_name:coffee> —— 50 点/份",
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_BUY",
+            "variables": {
+              "rt_id": "coffee",
+              "rt_cents": "50"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_CAT_FOOD"
+      },
+      {
+        "text": "买入 <item_name:milk> —— 50 点/份",
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_BUY",
+            "variables": {
+              "rt_id": "milk",
+              "rt_cents": "50"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_CAT_FOOD"
+      },
+      {
+        "text": "买入 <item_name:oj> —— 50 点/份",
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_BUY",
+            "variables": {
+              "rt_id": "oj",
+              "rt_cents": "50"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_CAT_FOOD"
+      },
+      {
+        "text": "买入 <item_name:creamsoda> —— 50 点/份",
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_BUY",
+            "variables": {
+              "rt_id": "creamsoda",
+              "rt_cents": "50"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_CAT_FOOD"
+      },
+      {
+        "text": "买入 <item_name:lemonlime> —— 50 点/份",
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_BUY",
+            "variables": {
+              "rt_id": "lemonlime",
+              "rt_cents": "50"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_CAT_FOOD"
+      },
+      {
+        "text": "买入 <item_name:chips> —— 66 点/份",
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_BUY",
+            "variables": {
+              "rt_id": "chips",
+              "rt_cents": "66"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_CAT_FOOD"
+      },
+      {
+        "text": "买入 <item_name:chocolate> —— 66 点/份",
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_BUY",
+            "variables": {
+              "rt_id": "chocolate",
+              "rt_cents": "66"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_CAT_FOOD"
+      },
+      {
+        "text": "买入 <item_name:crackers> —— 75 点/份",
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_BUY",
+            "variables": {
+              "rt_id": "crackers",
+              "rt_cents": "75"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_CAT_FOOD"
+      },
+      {
+        "text": "买入 <item_name:banana> —— 100 点/份",
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_BUY",
+            "variables": {
+              "rt_id": "banana",
+              "rt_cents": "100"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_CAT_FOOD"
+      },
+      {
+        "text": "买入 <item_name:granola> —— 112 点/份",
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_BUY",
+            "variables": {
+              "rt_id": "granola",
+              "rt_cents": "112"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_CAT_FOOD"
+      },
+      {
+        "text": "买入 <item_name:beer> —— 100 点/份",
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_BUY",
+            "variables": {
+              "rt_id": "beer",
+              "rt_cents": "100"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_CAT_FOOD"
+      },
+      {
+        "text": "返回上级",
+        "topic": "TALK_RIVTECH_APP_MAIN"
+      },
+      {
+        "text": "退出 Rivtech_APP",
+        "topic": "TALK_DONE"
+      }
+    ]
+  },
+  {
+    "type": "talk_topic",
+    "id": "TALK_RIVTECH_SELL_FOOD",
+    "dynamic_line": "回收口的食品饮品清单， 只显示你身上真有的货物。 回收价 = 价值 ÷ 100 × 件数， 取整入账。",
+    "responses": [
+      {
+        "text": "回收 <item_name:salt> —— 2 点/件",
+        "condition": {
+          "math": [
+            "u_item_count( 'salt' ) > 0"
+          ]
+        },
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_SELL",
+            "variables": {
+              "rt_id": "salt",
+              "rt_cents": "2"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_SELL_FOOD"
+      },
+      {
+        "text": "回收 <item_name:sugar> —— 4 点/件",
+        "condition": {
+          "math": [
+            "u_item_count( 'sugar' ) > 0"
+          ]
+        },
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_SELL",
+            "variables": {
+              "rt_id": "sugar",
+              "rt_cents": "4"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_SELL_FOOD"
+      },
+      {
+        "text": "回收 <item_name:flour> —— 10 点/件",
+        "condition": {
+          "math": [
+            "u_item_count( 'flour' ) > 0"
+          ]
+        },
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_SELL",
+            "variables": {
+              "rt_id": "flour",
+              "rt_cents": "10"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_SELL_FOOD"
+      },
+      {
+        "text": "回收 <item_name:popcorn> —— 6 点/件",
+        "condition": {
+          "math": [
+            "u_item_count( 'popcorn' ) > 0"
+          ]
+        },
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_SELL",
+            "variables": {
+              "rt_id": "popcorn",
+              "rt_cents": "6"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_SELL_FOOD"
+      },
+      {
+        "text": "回收 <item_name:carrot> —— 8 点/件",
+        "condition": {
+          "math": [
+            "u_item_count( 'carrot' ) > 0"
+          ]
+        },
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_SELL",
+            "variables": {
+              "rt_id": "carrot",
+              "rt_cents": "8"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_SELL_FOOD"
+      },
+      {
+        "text": "回收 <item_name:cooking_oil> —— 1 点/件",
+        "condition": {
+          "math": [
+            "u_item_count( 'cooking_oil' ) > 0"
+          ]
+        },
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_SELL",
+            "variables": {
+              "rt_id": "cooking_oil",
+              "rt_cents": "1"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_SELL_FOOD"
+      },
+      {
+        "text": "回收 <item_name:apple> —— 40 点/件",
+        "condition": {
+          "math": [
+            "u_item_count( 'apple' ) > 0"
+          ]
+        },
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_SELL",
+            "variables": {
+              "rt_id": "apple",
+              "rt_cents": "40"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_SELL_FOOD"
+      },
+      {
+        "text": "回收 <item_name:cereal> —— 25 点/件",
+        "condition": {
+          "math": [
+            "u_item_count( 'cereal' ) > 0"
+          ]
+        },
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_SELL",
+            "variables": {
+              "rt_id": "cereal",
+              "rt_cents": "25"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_SELL_FOOD"
+      },
+      {
+        "text": "回收 <item_name:mashed_potato> —— 30 点/件",
+        "condition": {
+          "math": [
+            "u_item_count( 'mashed_potato' ) > 0"
+          ]
+        },
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_SELL",
+            "variables": {
+              "rt_id": "mashed_potato",
+              "rt_cents": "30"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_SELL_FOOD"
+      },
+      {
+        "text": "回收 <item_name:bread> —— 50 点/件",
+        "condition": {
+          "math": [
+            "u_item_count( 'bread' ) > 0"
+          ]
+        },
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_SELL",
+            "variables": {
+              "rt_id": "bread",
+              "rt_cents": "50"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_SELL_FOOD"
+      },
+      {
+        "text": "回收 <item_name:tomato> —— 50 点/件",
+        "condition": {
+          "math": [
+            "u_item_count( 'tomato' ) > 0"
+          ]
+        },
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_SELL",
+            "variables": {
+              "rt_id": "tomato",
+              "rt_cents": "50"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_SELL_FOOD"
+      },
+      {
+        "text": "回收 <item_name:cheese> —— 86 点/件",
+        "condition": {
+          "math": [
+            "u_item_count( 'cheese' ) > 0"
+          ]
+        },
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_SELL",
+            "variables": {
+              "rt_id": "cheese",
+              "rt_cents": "86"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_SELL_FOOD"
+      },
+      {
+        "text": "回收 <item_name:meat> —— 50 点/件",
+        "condition": {
+          "math": [
+            "u_item_count( 'meat' ) > 0"
+          ]
+        },
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_SELL",
+            "variables": {
+              "rt_id": "meat",
+              "rt_cents": "50"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_SELL_FOOD"
+      },
+      {
+        "text": "回收 <item_name:fish> —— 50 点/件",
+        "condition": {
+          "math": [
+            "u_item_count( 'fish' ) > 0"
+          ]
+        },
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_SELL",
+            "variables": {
+              "rt_id": "fish",
+              "rt_cents": "50"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_SELL_FOOD"
+      },
+      {
+        "text": "回收 <item_name:noodles_fast> —— 100 点/件",
+        "condition": {
+          "math": [
+            "u_item_count( 'noodles_fast' ) > 0"
+          ]
+        },
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_SELL",
+            "variables": {
+              "rt_id": "noodles_fast",
+              "rt_cents": "100"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_SELL_FOOD"
+      },
+      {
+        "text": "回收 <item_name:rice_cooked> —— 50 点/件",
+        "condition": {
+          "math": [
+            "u_item_count( 'rice_cooked' ) > 0"
+          ]
+        },
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_SELL",
+            "variables": {
+              "rt_id": "rice_cooked",
+              "rt_cents": "50"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_SELL_FOOD"
+      },
+      {
+        "text": "回收 <item_name:coffee> —— 50 点/件",
+        "condition": {
+          "math": [
+            "u_item_count( 'coffee' ) > 0"
+          ]
+        },
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_SELL",
+            "variables": {
+              "rt_id": "coffee",
+              "rt_cents": "50"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_SELL_FOOD"
+      },
+      {
+        "text": "回收 <item_name:milk> —— 50 点/件",
+        "condition": {
+          "math": [
+            "u_item_count( 'milk' ) > 0"
+          ]
+        },
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_SELL",
+            "variables": {
+              "rt_id": "milk",
+              "rt_cents": "50"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_SELL_FOOD"
+      },
+      {
+        "text": "回收 <item_name:oj> —— 50 点/件",
+        "condition": {
+          "math": [
+            "u_item_count( 'oj' ) > 0"
+          ]
+        },
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_SELL",
+            "variables": {
+              "rt_id": "oj",
+              "rt_cents": "50"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_SELL_FOOD"
+      },
+      {
+        "text": "回收 <item_name:creamsoda> —— 50 点/件",
+        "condition": {
+          "math": [
+            "u_item_count( 'creamsoda' ) > 0"
+          ]
+        },
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_SELL",
+            "variables": {
+              "rt_id": "creamsoda",
+              "rt_cents": "50"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_SELL_FOOD"
+      },
+      {
+        "text": "回收 <item_name:lemonlime> —— 50 点/件",
+        "condition": {
+          "math": [
+            "u_item_count( 'lemonlime' ) > 0"
+          ]
+        },
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_SELL",
+            "variables": {
+              "rt_id": "lemonlime",
+              "rt_cents": "50"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_SELL_FOOD"
+      },
+      {
+        "text": "回收 <item_name:chips> —— 66 点/件",
+        "condition": {
+          "math": [
+            "u_item_count( 'chips' ) > 0"
+          ]
+        },
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_SELL",
+            "variables": {
+              "rt_id": "chips",
+              "rt_cents": "66"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_SELL_FOOD"
+      },
+      {
+        "text": "回收 <item_name:chocolate> —— 66 点/件",
+        "condition": {
+          "math": [
+            "u_item_count( 'chocolate' ) > 0"
+          ]
+        },
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_SELL",
+            "variables": {
+              "rt_id": "chocolate",
+              "rt_cents": "66"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_SELL_FOOD"
+      },
+      {
+        "text": "回收 <item_name:crackers> —— 75 点/件",
+        "condition": {
+          "math": [
+            "u_item_count( 'crackers' ) > 0"
+          ]
+        },
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_SELL",
+            "variables": {
+              "rt_id": "crackers",
+              "rt_cents": "75"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_SELL_FOOD"
+      },
+      {
+        "text": "回收 <item_name:banana> —— 100 点/件",
+        "condition": {
+          "math": [
+            "u_item_count( 'banana' ) > 0"
+          ]
+        },
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_SELL",
+            "variables": {
+              "rt_id": "banana",
+              "rt_cents": "100"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_SELL_FOOD"
+      },
+      {
+        "text": "回收 <item_name:granola> —— 112 点/件",
+        "condition": {
+          "math": [
+            "u_item_count( 'granola' ) > 0"
+          ]
+        },
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_SELL",
+            "variables": {
+              "rt_id": "granola",
+              "rt_cents": "112"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_SELL_FOOD"
+      },
+      {
+        "text": "回收 <item_name:beer> —— 100 点/件",
+        "condition": {
+          "math": [
+            "u_item_count( 'beer' ) > 0"
+          ]
+        },
+        "effect": [
+          {
+            "run_eocs": "EOC_RIVTECH_APP_SELL",
+            "variables": {
+              "rt_id": "beer",
+              "rt_cents": "100"
+            }
+          }
+        ],
+        "topic": "TALK_RIVTECH_SELL_FOOD"
+      },
+      {
+        "text": "返回上级",
+        "topic": "TALK_RIVTECH_SELL_MENU"
+      },
+      {
+        "text": "退出 Rivtech_APP",
+        "topic": "TALK_DONE"
+      }
+    ]
+  }
+]
